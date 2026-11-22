@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-15T11:22:35.957660+00:00",
+  "generated_at": "2026-11-22T11:50:06.683443+00:00",
   "queries": 21,
   "raw_unique": 241,
-  "new_candidates": 136,
+  "new_candidates": 137,
   "promoted_from_review": 0,
-  "pending_review": 121,
+  "pending_review": 122,
   "watch": 13,
   "rejected": 2,
   "promoted_repositories": []
