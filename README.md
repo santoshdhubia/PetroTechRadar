@@ -164,11 +164,11 @@ Citation metrics are sourced from **OpenAlex** and repository-health metrics fro
 
 | Paper | Journal | Year | Citations | Cit./yr | Code |
 |---|---|---:|---:|---:|---|
-| [ObsPy: A Python Toolbox for Seismology](https://doi.org/10.1785/gssrl.81.3.530) | Seismological Research Letters | 2010 | **2,034** | 119.7 | [GitHub](https://github.com/obspy/obspy) |
-| Deep-learning inversion: A next-generation seismic velocity model building method | GEOPHYSICS | 2019 | **695** | 86.9 | [GitHub](https://github.com/YangFangShu/FCNVMB-Deep-learning-based-seismic-velocity-model-building) |
-| [pyGIMLi: An open-source library for modelling and inversion in geophysics](https://doi.org/10.1016/j.cageo.2017.07.011) | Computers & Geosciences | 2017 | **610** | 61.0 | [GitHub](https://github.com/gimli-org/pyGIMLi) |
-| [SimPEG: An open source framework for simulation and gradient based parameter estimation in geophysical applications](https://doi.org/10.1016/j.cageo.2015.09.015) | Computers & Geosciences | 2015 | **507** | 42.2 | [GitHub](https://github.com/simpeg/simpeg) |
-| Mitigating local minima in full-waveform inversion by expanding the search space | Geophysical Journal International | 2013 | **382** | 27.3 | [GitHub](https://github.com/slimgroup/PenaltyMethodGJI) |
+| [ObsPy: A Python Toolbox for Seismology](https://doi.org/10.1785/gssrl.81.3.530) | Seismological Research Letters | 2010 | **2,057** | 121.0 | [GitHub](https://github.com/obspy/obspy) |
+| Deep-learning inversion: A next-generation seismic velocity model building method | GEOPHYSICS | 2019 | **724** | 90.5 | [GitHub](https://github.com/YangFangShu/FCNVMB-Deep-learning-based-seismic-velocity-model-building) |
+| [pyGIMLi: An open-source library for modelling and inversion in geophysics](https://doi.org/10.1016/j.cageo.2017.07.011) | Computers & Geosciences | 2017 | **666** | 66.6 | [GitHub](https://github.com/gimli-org/pyGIMLi) |
+| [SimPEG: An open source framework for simulation and gradient based parameter estimation in geophysical applications](https://doi.org/10.1016/j.cageo.2015.09.015) | Computers & Geosciences | 2015 | **538** | 44.8 | [GitHub](https://github.com/simpeg/simpeg) |
+| [SeisBench — A Toolbox for Machine Learning in Seismology](https://doi.org/10.1785/0220210324) | Seismological Research Letters | 2022 | **292** | 58.4 | [GitHub](https://github.com/seisbench/seisbench) |
 
 **[→ View all Papers with Code](catalog/PAPERS_WITH_CODE.md)** · **[Rank by citations](catalog/TOP_CITED_PAPERS.md)**
 
