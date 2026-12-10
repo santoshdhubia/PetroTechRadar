@@ -130,7 +130,7 @@ def classify(f,rlow):
  if f.get('exported'):score+=5;ev.append('package/public export')
  if len(short)>=4 and re.search(rf'(?<!\w){re.escape(short.lower())}(?!\w)',rlow):score+=4;ev.append('mentioned in README')
  if '/include/' in p or p.startswith('include/'):score+=3;ev.append('public header')
- if 'internal use' in d.lower() or '/internal/' in p or '/detail/' in p:score-=5;ev.append('internal hint')
+ if 'internal use' in d.lower() or '/internal/' in p or '/detail/' in p or any(part.startswith('_') and part!='__init__.py' for part in p.split('/')):score-=5;ev.append('internal hint')
  if short.lower() in GENERIC and not d and not f.get('exported'):score-=3
  return ('primary_public' if score>=7 else 'documented_public' if score>=3 else 'internal_or_low_value',score,ev)
 def caps(desc,r):
@@ -159,7 +159,7 @@ def index(repo,previous=None):
  m=meta(repo)
  if m.get('private') or m.get('archived'):raise ValueError('Repository is private or archived')
  branch=m.get('default_branch','main'); revision=resolve_revision(repo,branch)
- if previous and previous.get('upstream_revision')==revision and previous.get('index_schema')==INDEX_SCHEMA and previous.get('refresh_status')=='indexed':
+ if previous and previous.get('upstream_revision')==revision and previous.get('index_schema')==INDEX_SCHEMA and previous.get('refresh_status')=='indexed' and previous.get('scan_file_limit')==MAX_FILES:
   return previous
  tr=tree(repo,revision); rd=readme(repo,revision,tr); rl=rd.lower(); funcs=[]; skipped=[]; paths=candidates(tr)
  blobs={x['path']:x.get('sha') for x in tr if x.get('type')=='blob'}
