@@ -16,7 +16,7 @@ The initial task suite contains eight scientific tasks. A development fixture an
 
 ## Candidate contract
 
-Each task gets its own input.json and task prompt. Candidate returns output.json, plus code and any requested plots or supporting artifacts. Numeric grading reads only JSON, never imports or executes submitted code. Run candidate code separately in a disposable restricted sandbox (no credentials, network off during execution, read-only input, bounded memory/CPU/time). No automated agent-provider calls or sandbox execution are performed by this repository. An operator must run each arm, save output and record evidence. Reference outputs produced by the trusted baseline are a grader smoke check only.
+Each task gets its own input.json and task prompt. Candidate returns output.json, plus code and any requested plots or supporting artifacts. Numeric grading reads only JSON, never imports or executes submitted code. Run candidate code separately in a disposable restricted sandbox (no credentials, network off during execution, read-only input, bounded memory/CPU/time). The v0.9.1 local runner automates provider calls, tool routing, sandbox execution and numerical grading. An operator must still authorize real provider calls and review rubric evidence. CI only uses mock providers and synthetic reference fixtures. Reference outputs produced by the trusted baseline are a grader smoke check only.
 
 ## Scores
 
@@ -52,3 +52,25 @@ python petrobench/bench.py compare --scores scores.json --planned-trials 96
 96 = eight tasks × four arms × three repeats for one model/settings cohort. Comparison reports descriptive paired D−A/B/C differences only for complete matched blocks. Scores and reviewer evidence are operator-recorded and are not automatically published.
 
 CI publishes a reference-only report after all checks pass; no model superiority claims are implied.
+
+## v0.9.1 local experiment runner
+
+Build the sandbox image locally (Docker required), create the evaluation fixtures, and copy the sample configuration outside the repository. Fill in real endpoints, model identifiers and revision/digest identifiers. Set credentials as environment variables, never inline in the configuration.
+
+```bash
+docker build -f petrobench/Dockerfile -t petrobench:0.9.1 .
+python petrobench/bench.py generate --split evaluation --output /tmp/pb-eval
+cp petrobench/runner.example.json /tmp/runner.json
+# Edit /tmp/runner.json with configured endpoints.
+python petrobench/runner.py plan --config /tmp/runner.json
+# Explicitly authorize only a small pilot first:
+python petrobench/runner.py run --config /tmp/runner.json --fixtures /tmp/pb-eval --output /tmp/pb-run --allow-provider-calls --max-trials 4
+```
+
+- Model endpoint: OpenAI-compatible chat/completions API returning text, model identifier, and provider usage fields (prompt_tokens, completion_tokens). Ollama, compatible hosted endpoints and gateways can be configured; native Anthropic/Gemini APIs are not directly implemented. Provider returned model name must match configured model or revision. A reported alias does not prove the underlying immutable weights.
+- Arm A: no retrieval; B/C: separate operator-configured HTTP gateways with POST {"query":"...","mode":"web" or "github_docs"} and response {"results":[...]}; D: Streamable HTTP MCP with allowlisted read-only engineering tools. B/C gateway implementations and provider credentials must be supplied; the runner does not pretend they are connected. Do not configure a gateway that mixes sources or retrieves benchmark answer files.
+- Docker: immutable local image ID recorded; no network, no root, no capabilities, read-only root/input/code mounts, bounded temporary files, memory, CPU, process and output limits. No credentials or host repository mounted. No fallback to host execution. Run on a disposable dedicated VM for adversarial code; Docker alone is not a perfect security boundary. Docker build requires network for dependencies, not candidate execution.
+- Each trial starts a fresh conversation, uses the same task prompt and input schema, collects provider token usage, retrieval evidence, generated scripts, execution logs, output JSON and up to three small PNGs. Expected answers are not mounted or supplied. Invalid trials are retained. Wall time and token ceilings are checked after provider calls; network timeouts are bounded per operation, not a guaranteed global hard cancellation or billing cap.
+- Numerical results are recorded automatically. Method, API and reproducibility rubrics still require an operator review. Fill the rubric and rationale in each valid trial.json, then use the existing score command with that trial's outputs folder. Compare the scored records using the compare command. Invalid trials must not be edited into passing trials. Review output images, scientific reasoning, environment and logs before scoring.
+- This is a local serial runner, not a hosted multi-agent service. No automatic publication of trial evidence. No model trials are run in CI, and no leaderboard is claimed.
+
