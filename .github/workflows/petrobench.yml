@@ -1,0 +1,56 @@
+name: PetroBench reference acceptance
+
+on:
+  pull_request:
+    paths:
+      - "petrobench/**"
+      - "solutions/requirements.txt"
+      - ".github/workflows/petrobench.yml"
+  push:
+    branches: [main]
+    paths:
+      - "petrobench/**"
+      - "solutions/requirements.txt"
+      - ".github/workflows/petrobench.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: petrotechradar-refresh
+  cancel-in-progress: false
+
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install pinned reference environment
+        run: |
+          python -m pip install --only-binary=:all: -r solutions/requirements.txt
+          python -m pip check
+      - name: Run benchmark regression tests
+        run: PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s petrobench -p 'test_*.py'
+      - name: Execute both baseline fixture splits
+        run: PYTHONDONTWRITEBYTECODE=1 python petrobench/publish_baseline.py --report "${{ runner.temp }}/petrobench_results.json"
+      - name: Upload reference evidence
+        uses: actions/upload-artifact@v4
+        with:
+          name: petrobench-reference-evidence
+          path: ${{ runner.temp }}/petrobench_results.json
+      - name: Publish baseline evidence on main only
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+        run: |
+          cp "${{ runner.temp }}/petrobench_results.json" docs/data/petrobench_results.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/petrobench_results.json
+          git diff --cached --quiet || git commit -m "Publish PetroBench reference-only evidence"
+          git push

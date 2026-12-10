@@ -1,0 +1,31 @@
+{
+  "suite": "petrobench-0.9.0",
+  "trial_id": "REPLACE",
+  "model_provider": "REPLACE",
+  "model_revision": "REPLACE",
+  "harness_revision": "REPLACE",
+  "fixture_sha256": "REPLACE_WITH_MANIFEST_SHA256",
+  "settings_id": "REPLACE",
+  "rubric_rationale": "REPLACE",
+  "execution_evidence": "REPLACE",
+  "tool_log": "REPLACE",
+  "arm": "D",
+  "task": "volumetrics",
+  "repeat": 1,
+  "split": "evaluation",
+  "retrieval_sources": [
+    "petrotechradar"
+  ],
+  "retrieval_calls": null,
+  "execution_attempts": null,
+  "input_tokens": null,
+  "output_tokens": null,
+  "total_tokens": null,
+  "wall_seconds": null,
+  "execution_success": null,
+  "rubric": {
+    "method": null,
+    "api": null,
+    "reproducibility": null
+  }
+}
