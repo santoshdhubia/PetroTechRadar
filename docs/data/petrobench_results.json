@@ -2,9 +2,9 @@
   "schema_version": 1,
   "suite": "petrobench-0.9.0",
   "repository": "santoshdhubia/PetroTechRadar",
-  "source_revision": "c62888ce08f6f4ef995c90c056f704751654673b",
-  "ci_run_id": "48467878445",
-  "generated_at": "2026-12-10T03:54:35.200208+00:00",
+  "source_revision": "2f939d8840f63aa036e6b5ba1e9d287d0a4e9731",
+  "ci_run_id": "48469234344",
+  "generated_at": "2026-12-10T04:05:55.690359+00:00",
   "python": "3.11.18",
   "task_count": 8,
   "tasks": {
