@@ -137,6 +137,12 @@ def baseline(fixtures,output):
   else:y={"saturation":((x["a"]*x["rw_ohmm"]/(np.array(x["rt_ohmm"])*np.array(x["phi"])**x["m"]))**(1/x["n"])).tolist()}
   dump(output/task/"output.json",y)
 def numeric_equal(actual,expected):
+ # JSON null is allowed only where the expected value is null; reject booleans and numeric strings.
+ def structure(a,b):
+  if isinstance(b,list):return isinstance(a,list) and len(a)==len(b) and all(structure(x,y) for x,y in zip(a,b))
+  if b is None:return a is None
+  return type(a) in (int,float) and math.isfinite(a)
+ if not structure(actual,expected):return False
  try:
   a=np.asarray(actual,dtype=float);b=np.asarray(expected,dtype=float)
   return bool(a.shape==b.shape and np.array_equal(np.isnan(a),np.isnan(b)) and np.allclose(a,b,rtol=1e-7,atol=1e-8,equal_nan=True))
@@ -152,6 +158,7 @@ def grade_task(task,actual,expected):
    except (TypeError,ValueError):checks["macro_f1_ge_0.95"]=False
   elif task=="permeability":
    try:
+    if not isinstance(pred,list) or not all(type(z) in (int,float) and math.isfinite(z) for z in pred):raise ValueError("Invalid prediction array")
     p=np.asarray(pred,dtype=float);b=np.asarray(v,dtype=float)
     checks["log_rmse_le_0.05"]=bool(p.shape==b.shape and np.all(np.isfinite(p)) and np.all(p>0) and np.sqrt(np.mean((np.log10(p)-np.log10(b))**2))<=.05)
    except (TypeError,ValueError):checks["log_rmse_le_0.05"]=False
@@ -172,15 +179,23 @@ def grade(fixtures,outputs):
    if candidate.stat().st_size>2_000_000:raise ValueError("Output too large")
    actual=read(candidate)
   except (OSError,ValueError):actual=None
-  results[task]=grade_task(task,actual,read(ap))
+  results[task]={**grade_task(task,actual,read(ap)),"output_parseable":isinstance(actual,dict)}
  return results
 def main():
  p=argparse.ArgumentParser();sub=p.add_subparsers(dest="op",required=True)
  g=sub.add_parser("generate");g.add_argument("--split",choices=["development","evaluation"],required=True);g.add_argument("--output",type=Path,required=True)
  b=sub.add_parser("baseline");b.add_argument("--fixtures",type=Path,required=True);b.add_argument("--output",type=Path,required=True)
  g=sub.add_parser("grade");g.add_argument("--fixtures",type=Path,required=True);g.add_argument("--outputs",type=Path,required=True)
+ t=sub.add_parser("score");t.add_argument("--fixtures",type=Path,required=True);t.add_argument("--outputs",type=Path,required=True);t.add_argument("--trial",type=Path,required=True)
  a=p.parse_args()
  if a.op=="generate":generate(a.split,a.output)
  elif a.op=="baseline":baseline(a.fixtures,a.output)
- else:print(json.dumps(grade(a.fixtures,a.outputs),indent=2))
+ elif a.op=="grade":print(json.dumps(grade(a.fixtures,a.outputs),indent=2))
+ else:
+  from scoring import score_trial
+  trial=read(a.trial);task=trial.get("task") if isinstance(trial,dict) else None
+  results=grade(a.fixtures,a.outputs)
+  if task not in TASKS or trial.get("fixture_sha256")!=sha(a.fixtures/"manifest.json") or read(a.fixtures/"manifest.json")["split"]!="evaluation":
+   print(json.dumps({"status":"invalid_trial","reason":"fixture_or_task_mismatch","score":None},indent=2));return
+  print(json.dumps(score_trial(trial,results[task]),indent=2))
 if __name__=="__main__":main()
