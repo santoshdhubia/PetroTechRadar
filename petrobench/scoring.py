@@ -33,9 +33,31 @@ def score_trial(trial,grade):
  execution=25 if trial["execution_success"] else 0
  eligible=execution>0 and scientific>0
  components={"scientific":scientific,"execution":execution,"method":rubric["method"] if eligible else 0,"api":rubric["api"] if eligible else 0,"reproducibility":rubric["reproducibility"] if eligible else 0,"token_efficiency":5*(1-trial["total_tokens"]/BUDGET["total_tokens"]) if eligible else 0,"time_efficiency":5*(1-trial["wall_seconds"]/BUDGET["wall_seconds"]) if eligible else 0}
- return {"status":"scored","trial_id":trial["trial_id"],"arm":trial["arm"],"task":trial["task"],"components":components,"score":round(sum(components.values()),6),"evidence_scope":"operator_recorded_not_independently_attested"}
+ return {"status":"scored","trial_id":trial["trial_id"],"arm":trial["arm"],"task":trial["task"],"repeat":trial["repeat"],"model_provider":trial["model_provider"],"model_revision":trial["model_revision"],"harness_revision":trial["harness_revision"],"fixture_sha256":trial["fixture_sha256"],"settings_id":trial["settings_id"],"components":components,"score":round(sum(components.values()),6),"evidence_scope":"operator_recorded_not_independently_attested"}
 
 def aggregate_trials(scored,expected_count):
  valid=[x for x in scored if x.get("status")=="scored"]
  if len(scored)>expected_count or expected_count<1:raise ValueError("Invalid planned trial count")
  return {"planned_trials":expected_count,"recorded_trials":len(scored),"scored_trials":len(valid),"invalid_trials":len(scored)-len(valid),"missing_trials":expected_count-len(scored),"mean_scored_only":sum(x["score"] for x in valid)/len(valid) if valid else None,"leaderboard_eligible":False}
+
+def paired_summary(scored):
+ """Descriptive matched-arm deltas only; no leaderboard or imputation."""
+ groups={};seen=set()
+ for r in scored:
+  if r.get("status")!="scored":continue
+  key=tuple(r[k] for k in ("model_provider","model_revision","harness_revision","fixture_sha256","settings_id","task","repeat"))
+  arm=r["arm"];ident=key+(arm,)
+  if ident in seen:raise ValueError("Duplicate matched trial")
+  seen.add(ident);groups.setdefault(key,{})[arm]=r["score"]
+ models={}
+ for key,arms in groups.items():
+  cohort=key[:5];m=models.setdefault(cohort,{"complete_pairs":0,"incomplete_pairs":0,"d_minus_a":[],"d_minus_b":[],"d_minus_c":[]})
+  if set(arms)!=set(ARMS):m["incomplete_pairs"]+=1;continue
+  m["complete_pairs"]+=1
+  for arm in ("A","B","C"):m["d_minus_"+arm.lower()].append(arms["D"]-arms[arm])
+ results=[]
+ for cohort,m in models.items():
+  results.append({**dict(zip(("model_provider","model_revision","harness_revision","fixture_sha256","settings_id"),cohort)),
+   "complete_pairs":m["complete_pairs"],"incomplete_pairs":m["incomplete_pairs"],
+   "mean_paired_deltas":{k:sum(v)/len(v) if v else None for k,v in m.items() if isinstance(v,list)}})
+ return {"cohorts":results,"leaderboard_eligible":False,"caveat":"Operator-recorded descriptive deltas on complete four-arm blocks; not independent attestation or statistical significance."}
