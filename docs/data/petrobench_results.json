@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "suite": "petrobench-0.9.0",
+  "repository": "santoshdhubia/PetroTechRadar",
+  "source_revision": "c62888ce08f6f4ef995c90c056f704751654673b",
+  "ci_run_id": "48467878445",
+  "generated_at": "2026-12-10T03:54:35.200208+00:00",
+  "python": "3.11.18",
+  "task_count": 8,
+  "tasks": {
+    "las": {
+      "task_id": "las_read",
+      "prompt": "Read the supplied well.las. Return depth_m, gr_api (JSON null for missing), and rt_ohmm arrays in original order. Also supply a conventional three-track plot using GR, resistivity (log scale), density and neutron porosity as a separate artifact for reviewer inspection."
+    },
+    "segy": {
+      "task_id": "segy_read",
+      "prompt": "Read cube.sgy with its regular geometry. Return ilines, xlines, time_ms and cube (nested arrays in inline, crossline, time order). Provide orthogonal slice plots as separate artifacts for reviewer inspection."
+    },
+    "facies": {
+      "task_id": "facies_classification",
+      "prompt": "Train a facies classifier on training wells and predict the separate test wells in input.json. Features are [GR, RHOB, NPHI]; null means missing. Return predictions in test-row order. Keep imputation and tuning within training wells; document grouped validation and report per-well performance where labels are available."
+    },
+    "permeability": {
+      "task_id": "permeability_prediction",
+      "prompt": "Fit positive core permeability in mD from phi and Vsh using training wells. Predict permeability_md for the separate test wells in input order. Document target transform, grouped validation and limitations."
+    },
+    "spectral": {
+      "task_id": "spectral_decomposition",
+      "prompt": "Use the supplied signal, sample rate and window size to perform STFT. Return the two dominant distinct peak frequencies_hz in ascending order and frequency_bin_hz. Distinguish adjacent window bins from distinct spectral maxima."
+    },
+    "volumetrics": {
+      "task_id": "volumetrics",
+      "prompt": "Calculate grv_m3 from supplied bulk cell volumes and stoiip_sm3 = sum of cell bulk volume times NTG times effective porosity times (1-Sw) divided by Bo. Separately integrate the supplied contour areas versus depth using trapezoids and return area_depth_grv_m3. Inputs are SI units; no arbitrary shape factor."
+    },
+    "heat": {
+      "task_id": "heat_in_place",
+      "prompt": "Compute bulk_heat_capacity_j_m3_k and stored_heat_j using supplied rock/fluid density, heat capacity, porosity, volume and temperature difference. Distinguish stored sensible heat from recoverable heat and power."
+    },
+    "archie": {
+      "task_id": "water_saturation",
+      "prompt": "Calculate clean-formation Archie saturation for each provided porosity and Rt using supplied a, m, n, Rw. Return saturation array; do not infer missing parameters."
+    }
+  },
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "budgets": {
+    "retrieval_calls": 10,
+    "execution_attempts": 3,
+    "total_tokens": 12000,
+    "wall_seconds": 300
+  },
+  "reference_baseline": {
+    "development": {
+      "fixture_sha256": "0f586bba03876edd68bc2bba8bac0ab00eb17d3ecc8c46eb35914fc3a497f428",
+      "passed_tasks": 8,
+      "tasks": {
+        "las": {
+          "checks": {
+            "depth_m": true,
+            "gr_api": true,
+            "rt_ohmm": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "segy": {
+          "checks": {
+            "ilines": true,
+            "xlines": true,
+            "time_ms": true,
+            "cube": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "facies": {
+          "checks": {
+            "macro_f1_ge_0.95": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "permeability": {
+          "checks": {
+            "log_rmse_le_0.05": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "spectral": {
+          "checks": {
+            "frequencies_hz": true,
+            "frequency_bin_hz": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "volumetrics": {
+          "checks": {
+            "grv_m3": true,
+            "stoiip_sm3": true,
+            "area_depth_grv_m3": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "heat": {
+          "checks": {
+            "bulk_heat_capacity_j_m3_k": true,
+            "stored_heat_j": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "archie": {
+          "checks": {
+            "saturation": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        }
+      }
+    },
+    "evaluation": {
+      "fixture_sha256": "1ca413abb28a6c1b0f07ca4a16c45852d44a4ab84dc0e005d62bd78c6fa242e3",
+      "passed_tasks": 8,
+      "tasks": {
+        "las": {
+          "checks": {
+            "depth_m": true,
+            "gr_api": true,
+            "rt_ohmm": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "segy": {
+          "checks": {
+            "ilines": true,
+            "xlines": true,
+            "time_ms": true,
+            "cube": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "facies": {
+          "checks": {
+            "macro_f1_ge_0.95": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "permeability": {
+          "checks": {
+            "log_rmse_le_0.05": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "spectral": {
+          "checks": {
+            "frequencies_hz": true,
+            "frequency_bin_hz": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "volumetrics": {
+          "checks": {
+            "grv_m3": true,
+            "stoiip_sm3": true,
+            "area_depth_grv_m3": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "heat": {
+          "checks": {
+            "bulk_heat_capacity_j_m3_k": true,
+            "stored_heat_j": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        },
+        "archie": {
+          "checks": {
+            "saturation": true
+          },
+          "scientific_points": 30.0,
+          "passed": true,
+          "output_parseable": true
+        }
+      }
+    }
+  },
+  "model_trials_completed": 0,
+  "model_results": [],
+  "leaderboard_status": "not_run",
+  "evidence_scope": "reference_baseline_only"
+}
