@@ -131,7 +131,8 @@ def baseline(fixtures,output):
    f,_,z=stft(x["signal"],fs=x["sample_rate_hz"],nperseg=x["window_samples"]);p=np.mean(abs(z)**2,axis=1);peaks,_=find_peaks(p)
    y={"frequencies_hz":sorted(f[peaks[np.argsort(p[peaks])[-2:]]].tolist()),"frequency_bin_hz":float(f[1]-f[0])}
   elif task=="volumetrics":
-   y={"grv_m3":float(np.sum(x["bulk_cell_m3"])),"stoiip_sm3":float(np.sum(np.array(x["bulk_cell_m3"])*np.array(x["ntg"])*np.array(x["phi"])*(1-np.array(x["sw"]))/np.array(x["bo_rm3_sm3"])),"area_depth_grv_m3":float(np.trapz(x["contour_area_m2"],x["depth_m"]))}
+   oil=np.array(x["bulk_cell_m3"])*np.array(x["ntg"])*np.array(x["phi"])*(1-np.array(x["sw"]))/np.array(x["bo_rm3_sm3"])
+   y={"grv_m3":float(np.sum(x["bulk_cell_m3"])),"stoiip_sm3":float(np.sum(oil)),"area_depth_grv_m3":float(np.trapz(x["contour_area_m2"],x["depth_m"]))}
   elif task=="heat":
    c=(1-x["phi"])*x["rock_density_kg_m3"]*x["rock_cp_j_kg_k"]+x["phi"]*x["fluid_density_kg_m3"]*x["fluid_cp_j_kg_k"];y={"bulk_heat_capacity_j_m3_k":c,"stored_heat_j":c*x["volume_m3"]*x["delta_t_k"]}
   else:y={"saturation":((x["a"]*x["rw_ohmm"]/(np.array(x["rt_ohmm"])*np.array(x["phi"])**x["m"]))**(1/x["n"])).tolist()}
