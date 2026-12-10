@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-21T15:53:03.303084+00:00",
+  "generated_at": "2026-12-10T03:22:07.688620+00:00",
   "repository": "OPM/opm-simulators",
   "language": "C++",
   "function_count": 840,
@@ -10089,5 +10089,13 @@
         "package/public export"
       ]
     }
-  ]
+  ],
+  "index_schema": null,
+  "upstream_revision": null,
+  "indexed_at": null,
+  "refresh_status": null,
+  "repository_license_spdx": null,
+  "license_evidence": null,
+  "files_scanned": null,
+  "scan_file_limit": null
 }

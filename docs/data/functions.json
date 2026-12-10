@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-21T15:53:03.303084+00:00",
+  "generated_at": "2026-12-10T03:22:07.688620+00:00",
   "mode": "all",
   "repository_count": 24,
   "function_count": 5566,
@@ -7,6 +7,7 @@
   "repositories": [
     {
       "repository": "GEOS-DEV/GEOS",
+      "language": "C++",
       "functions": [
         {
           "name": "benchmarks.compareBenchmarks.main",
@@ -3620,6 +3621,7 @@
     },
     {
       "repository": "Loop3D/LoopStructural",
+      "language": "Python",
       "functions": [
         {
           "name": "LoopStructural.LoopStructuralConfig",
@@ -7245,6 +7247,7 @@
     },
     {
       "repository": "OPM/ResInsight",
+      "language": "C++",
       "functions": [
         {
           "name": "grid",
@@ -10851,6 +10854,7 @@
     },
     {
       "repository": "OPM/opm-common",
+      "language": "C++",
       "functions": [
         {
           "name": "format",
@@ -14470,6 +14474,7 @@
     },
     {
       "repository": "OPM/opm-grid",
+      "language": "C++",
       "functions": [
         {
           "name": "Dune",
@@ -18079,6 +18084,7 @@
     },
     {
       "repository": "OPM/opm-simulators",
+      "language": "C++",
       "functions": [
         {
           "name": "contains",
@@ -21689,6 +21695,7 @@
     },
     {
       "repository": "OpendTect/OpendTect",
+      "language": "C++",
       "functions": [
         {
           "name": "Setup",
@@ -25612,6 +25619,7 @@
     },
     {
       "repository": "OpendTect/odpy",
+      "language": "Python",
       "functions": [
         {
           "name": "odpy.common.add_user_dtectdata",
@@ -27237,6 +27245,7 @@
     },
     {
       "repository": "PyLops/pylops",
+      "language": "Python",
       "functions": [
         {
           "name": "pylops.basicoperators.firstderivative.FirstDerivative",
@@ -27898,6 +27907,7 @@
     },
     {
       "repository": "equinor/dlisio",
+      "language": "Python",
       "functions": [
         {
           "name": "read",
@@ -31697,6 +31707,7 @@
     },
     {
       "repository": "equinor/ecalc",
+      "language": "Python",
       "functions": [
         {
           "name": "ecalc_neqsim_wrapper.methods",
@@ -34394,6 +34405,7 @@
     },
     {
       "repository": "equinor/ert",
+      "language": "Python",
       "functions": [
         {
           "name": "ert.config._read_summary.read_summary",
@@ -35738,6 +35750,7 @@
     },
     {
       "repository": "equinor/fmu-dataio",
+      "language": "Python",
       "functions": [
         {
           "name": "docs.ext.pydantic_autosummary.Autosummary",
@@ -39360,6 +39373,7 @@
     },
     {
       "repository": "equinor/neqsim",
+      "language": "Java",
       "functions": [
         {
           "name": "devtools.neqsim_runner.list_jobs",
@@ -43017,6 +43031,7 @@
     },
     {
       "repository": "equinor/osdu-sdk-python",
+      "language": "Python",
       "functions": [
         {
           "name": "osdu.identity._credential.environment.OsduEnvironmentCredential",
@@ -44775,6 +44790,7 @@
     },
     {
       "repository": "equinor/resdata",
+      "language": "C++",
       "functions": [
         {
           "name": "File",
@@ -48681,6 +48697,7 @@
     },
     {
       "repository": "equinor/resfo",
+      "language": "Python",
       "functions": [
         {
           "name": "resfo.format.Format",
@@ -49096,6 +49113,7 @@
     },
     {
       "repository": "equinor/segyio",
+      "language": "Python",
       "functions": [
         {
           "name": "consider",
@@ -52844,6 +52862,7 @@
     },
     {
       "repository": "equinor/webviz",
+      "language": "TypeScript",
       "functions": [
         {
           "name": "backend_py.libs.core_utils.src.webviz_core_utils.b64.b64_encode_float_array_as_float32",
@@ -53593,6 +53612,7 @@
     },
     {
       "repository": "equinor/webviz-subsurface",
+      "language": "Python",
       "functions": [
         {
           "name": "webviz_subsurface._components.color_picker.ColorPicker.layout",
@@ -56735,6 +56755,7 @@
     },
     {
       "repository": "equinor/xtgeo",
+      "language": "Python",
       "functions": [
         {
           "name": "Cube",
@@ -60645,6 +60666,7 @@
     },
     {
       "repository": "gempy-project/gempy",
+      "language": "Python",
       "functions": [
         {
           "name": "examples.tutorials.b_fundamentals.c03_grids.build_model",
@@ -61166,6 +61188,7 @@
     },
     {
       "repository": "gimli-org/gimli",
+      "language": "Python",
       "functions": [
         {
           "name": "Triangle",
@@ -64790,6 +64813,7 @@
     },
     {
       "repository": "simpeg/simpeg",
+      "language": "Python",
       "functions": [
         {
           "name": "simpeg.electromagnetics.analytics.NSEM.MT_LayeredEarth",

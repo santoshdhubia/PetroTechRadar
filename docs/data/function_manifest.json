@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "generated_at": "2026-09-21T15:53:03.303084+00:00",
+  "version": 2,
+  "generated_at": "2026-12-10T03:22:07.688620+00:00",
   "mode": "all",
   "repository_count": 24,
   "function_count": 15303,
@@ -31,5 +31,10 @@
     "simpeg/simpeg": "functions/simpeg__simpeg.json"
   },
   "legacy_functions_file": "functions.json",
-  "search_index": "search_index.json"
+  "search_index": "search_index.json",
+  "target_repository_count": 0,
+  "last_attempts": {},
+  "batch": [],
+  "pinned_repository_count": 0,
+  "errors": []
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-21T15:53:03.303084+00:00",
+  "generated_at": "2026-12-10T03:22:07.688620+00:00",
   "repository": "equinor/dlisio",
   "language": "Python",
   "function_count": 350,
@@ -4398,5 +4398,13 @@
         "documentation"
       ]
     }
-  ]
+  ],
+  "index_schema": null,
+  "upstream_revision": null,
+  "indexed_at": null,
+  "refresh_status": null,
+  "repository_license_spdx": null,
+  "license_evidence": null,
+  "files_scanned": null,
+  "scan_file_limit": null
 }

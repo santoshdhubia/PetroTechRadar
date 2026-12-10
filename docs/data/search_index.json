@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-09-21T15:53:03.303084+00:00",
+  "generated_at": "2026-12-10T03:22:07.688620+00:00",
   "mode": "all",
   "repository_count": 24,
   "repositories": [
@@ -98,7 +98,15 @@
         "gcc",
         "index",
         "schema"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "Loop3D/LoopStructural",
@@ -197,7 +205,15 @@
         "input",
         "topology.py",
         "builder.geologicalfeaturebuilder.get"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "OPM/ResInsight",
@@ -302,7 +318,15 @@
         "blobidfromreply",
         "caf",
         "cartesiantocylindrical"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "OPM/opm-common",
@@ -401,7 +425,15 @@
         "vector2",
         "sparsevector.hpp",
         "commoncode"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "OPM/opm-grid",
@@ -494,7 +526,15 @@
         "outernormal",
         "overlapsize",
         "point"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "OPM/opm-simulators",
@@ -587,7 +627,15 @@
         "initsinglewell",
         "intrinsicpermeability",
         "obstacleproblem.hh"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "OpendTect/OpendTect",
@@ -684,7 +732,15 @@
         "mod",
         "quicksort",
         "sampled1dprobdenfunc"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "OpendTect/odpy",
@@ -781,7 +837,15 @@
         "memory",
         "only",
         "process"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "PyLops/pylops",
@@ -878,7 +942,15 @@
         "raises",
         "reference",
         "reflection"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/dlisio",
@@ -975,7 +1047,15 @@
         "types.hpp",
         "valid",
         "attref"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/ecalc",
@@ -1068,7 +1148,15 @@
         "based",
         "component.energycomponent.is",
         "composition"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/ert",
@@ -1167,7 +1255,15 @@
         "control.py",
         "csv",
         "cube"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/fmu-dataio",
@@ -1260,7 +1356,15 @@
         "configuration",
         "realization",
         "surface"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/neqsim",
@@ -1359,7 +1463,15 @@
         "water",
         "every",
         "java"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/osdu-sdk-python",
@@ -1452,7 +1564,15 @@
         "call",
         "header",
         "headers"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/resdata",
@@ -1545,7 +1665,15 @@
         "iset",
         "name",
         "data.hpp"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/resfo",
@@ -1638,7 +1766,15 @@
         "formatted.read.drop",
         "formatted.read.formattedarray",
         "formatted.write.formatted"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/segyio",
@@ -1737,7 +1873,15 @@
         "call",
         "defaulted",
         "deleter"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/webviz",
@@ -1841,7 +1985,15 @@
         "py.user",
         "records",
         "responses"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/webviz-subsurface",
@@ -1934,7 +2086,15 @@
         "computes",
         "stratigraphy",
         "attribute"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/xtgeo",
@@ -2036,7 +2196,15 @@
         "restart",
         "subgrids",
         "well"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "gempy-project/gempy",
@@ -2140,7 +2308,15 @@
         "python-based",
         "save",
         "software"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "gimli-org/gimli",
@@ -2239,7 +2415,15 @@
         "polynomialfunction",
         "print",
         "line.h"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "simpeg/simpeg",
@@ -2336,7 +2520,15 @@
         "are",
         "byeig",
         "data.py"
-      ]
+      ],
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     }
   ]
 }
