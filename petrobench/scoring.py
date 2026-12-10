@@ -7,6 +7,7 @@ BUDGET={"retrieval_calls":10,"execution_attempts":3,"total_tokens":12000,"wall_s
 def score_trial(trial,grade):
  def invalid(reason):return {"status":"invalid_trial","reason":reason,"score":None}
  if not isinstance(trial,dict):return invalid("trial_not_object")
+ if trial.get("runner_invalid") is True:return invalid("runner_invalid")
  required=("trial_id","model_provider","model_revision","harness_revision","fixture_sha256","rubric_rationale","execution_evidence","tool_log","settings_id")
  if any(not isinstance(trial.get(k),str) or not trial[k].strip() for k in required):return invalid("missing_identity_or_evidence")
  if trial.get("suite")!=SUITE or trial.get("arm") not in ARMS or trial.get("task") not in TASKS:return invalid("unknown_suite_arm_or_task")
