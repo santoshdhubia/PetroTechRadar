@@ -41,4 +41,14 @@ python petrobench/bench.py baseline --fixtures /tmp/pb-eval --output /tmp/pb-bas
 python petrobench/bench.py grade --fixtures /tmp/pb-eval --outputs /tmp/pb-baseline
 python -m unittest discover -s petrobench -p 'test_*.py'
 ```
-For operator use, `grade` reports per-task acceptance results without executing candidate files. `score` consumes a trial record (see trial schema/example) and fixture grading. CI publishes a reference-only report after all checks pass; no model superiority claims are implied.
+For operator use, `grade` reports per-task acceptance results without executing candidate files. `score` consumes a trial record (see trial.example.json) and fixture grading. For scored runs, copy `petrobench/trial.example.json`, replace all placeholders with measured evidence, and record the SHA-256 of the generated fixture manifest. Put the candidate's output.json under the matching task directory.
+
+```bash
+python petrobench/bench.py score --fixtures /tmp/pb-eval --outputs /tmp/candidate --trial trial.json
+# Collect returned score objects (including invalid records) as a JSON array:
+python petrobench/bench.py compare --scores scores.json --planned-trials 96
+```
+
+96 = eight tasks × four arms × three repeats for one model/settings cohort. Comparison reports descriptive paired D−A/B/C differences only for complete matched blocks. Scores and reviewer evidence are operator-recorded and are not automatically published.
+
+CI publishes a reference-only report after all checks pass; no model superiority claims are implied.
