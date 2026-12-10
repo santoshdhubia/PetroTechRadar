@@ -36,8 +36,13 @@ jobs:
         run: |
           python -m pip install --only-binary=:all: -r solutions/requirements.txt
           python -m pip check
-      - name: Run benchmark regression tests
-        run: PYTHONDONTWRITEBYTECODE=1 python -m unittest discover -s petrobench -p 'test_*.py'
+      - name: Build isolated execution image
+        run: docker build -f petrobench/Dockerfile -t petrobench:ci .
+      - name: Run benchmark and sandbox regression tests
+        env:
+          PETROBENCH_TEST_IMAGE: petrobench:ci
+          PYTHONDONTWRITEBYTECODE: '1'
+        run: python -m unittest discover -s petrobench -p 'test_*.py' -v
       - name: Execute both baseline fixture splits
         run: PYTHONDONTWRITEBYTECODE=1 python petrobench/publish_baseline.py --report "${{ runner.temp }}/petrobench_results.json"
       - name: Upload reference evidence
