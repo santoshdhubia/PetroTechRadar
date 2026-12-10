@@ -24,12 +24,12 @@
   "sandbox_image": "petrobench:0.9.1",
   "retrieval": {
     "web": {
-      "url": "http://127.0.0.1:8781/search",
-      "key_env": "PETROBENCH_WEB_KEY"
+      "adapter": "brave",
+      "key_env": "BRAVE_SEARCH_API_KEY"
     },
     "github_docs": {
-      "url": "http://127.0.0.1:8782/search",
-      "key_env": "PETROBENCH_GITHUB_KEY"
+      "adapter": "github_code",
+      "key_env": "GITHUB_TOKEN"
     },
     "petrotechradar": {
       "url": "https://REPLACE_WITH_MCP_HOST/mcp"
