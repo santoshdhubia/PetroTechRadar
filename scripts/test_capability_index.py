@@ -44,6 +44,15 @@ class IndexTests(unittest.TestCase):
    r=json.loads((shards/idx.shard_name(repo)).read_text())
    self.assertEqual(r['functions'],[f]);self.assertEqual(r['refresh_status'],'stale_preserved')
    self.assertIsNone(r['upstream_revision'])
+ def test_catalogue_string_boolean_selection(self):
+  with tempfile.TemporaryDirectory() as tmp:
+   root=Path(tmp)
+   rows=[{'repository':'owner/active','archived':'False','tier':'Core'},{'repository':'owner/archived','archived':'True','tier':'Core'},{'repository':'owner/research','archived':False,'tier':'Research','language':'Python'}]
+   (root/'radar.json').write_text(json.dumps({'repositories':rows}))
+   with patch.object(idx,'OUT_DIR',root),patch.object(idx,'MODE','all'):
+    self.assertEqual(idx.choose(),['owner/active','owner/research'])
+  self.assertFalse(idx.is_archived('False'))
+  self.assertTrue(idx.is_archived('True'))
  def test_candidate_exclusions(self):
   paths=['tests/test.py','examples/demo.py','pkg/api.py','pkg/__init__.py']
   rows=[{'path':p,'type':'blob','size':40} for p in paths]

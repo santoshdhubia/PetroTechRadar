@@ -189,10 +189,12 @@ def index(repo,previous=None):
  'index_schema':INDEX_SCHEMA,'upstream_revision':revision,'indexed_at':datetime.now(timezone.utc).isoformat(),'refresh_status':'indexed',
  'repository_license_spdx':licence,'license_evidence':'github_repository_metadata_not_file_level','files_scanned':len(paths),'scan_file_limit':MAX_FILES,
  'primary_capabilities':pri,'secondary_capabilities':sec,'roles':roles,'not_best_for':infer_not_best_for(roles),'capability_scores':cs,'public_api_count':len(usable),'api_level_counts':counts,'functions':usable}
+def is_archived(value):
+ return str(value).strip().lower() in ('true','1','yes')
 def choose():
  if MODE=='test':return TEST_REPOS
  r=json.loads((OUT_DIR/'radar.json').read_text(encoding='utf-8'))
- rows=[x for x in r.get('repositories',[]) if not x.get('archived') and isinstance(x.get('repository'),str) and re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+',x['repository'])]
+ rows=[x for x in r.get('repositories',[]) if not is_archived(x.get('archived')) and isinstance(x.get('repository'),str) and re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+',x['repository'])]
  priority={x.lower():i for i,x in enumerate(PRIORITY_REPOS)}
  # All active Core repositories plus priority specialists and other active code-bearing tiers.
  rows=[x for x in rows if x.get('tier') in ('Core','Research','Emerging') and (x.get('tier')=='Core' or x.get('language') in ('Python','C','C++','Java','JavaScript','TypeScript','Jupyter Notebook') or x['repository'].lower() in priority)]
@@ -217,6 +219,7 @@ def main():
  try: attempts=json.loads((OUT_DIR/'function_manifest.json').read_text(encoding='utf-8')).get('last_attempts',{}) if MODE!='test' else {}
  except FileNotFoundError: attempts={}
  targets=choose(); now=datetime.now(timezone.utc).isoformat()
+ if not targets:raise RuntimeError('No eligible repositories; refusing empty refresh')
  # Retain existing coverage during migration, including repositories outside the new selection.
  batch=select_batch(targets,existing,attempts,BATCH_SIZE) if MODE!='test' else targets
  indexed=dict(existing)
