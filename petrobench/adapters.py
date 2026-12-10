@@ -91,3 +91,34 @@ class SearchAdapter:
   result,_=request(self.c["url"],{"query":args["query"],"mode":self.kind},bearer(self.c.get("key_env")),timeout)
   if not isinstance(result,dict) or not isinstance(result.get("results"),list):raise ValueError("Retrieval gateway must return results array")
   return result
+
+class BraveAdapter:
+ """Public web search snippets; no arbitrary site fetching."""
+ def __init__(self,config):self.key=token(config["key_env"])
+ def search(self,tool,args,timeout):
+  if tool!="search" or set(args)!={"query"} or not isinstance(args["query"],str) or not 1<=len(args["query"])<=400:raise ValueError("Expected bounded search(query)")
+  q=args["query"]+" -site:github.com/santoshdhubia/PetroTechRadar"
+  result,_=request("https://api.search.brave.com/res/v1/web/search?"+urllib.parse.urlencode({"q":q,"count":5}),headers={"X-Subscription-Token":self.key},timeout=timeout)
+  rows=result.get("web",{}).get("results",[])
+  return {"results":[{"title":r.get("title"),"url":r.get("url"),"description":r.get("description")} for r in rows[:5] if "petrotechradar" not in str(r.get("url","")).lower()]}
+
+class GitHubCodeAdapter:
+ """Authenticated public code search and text-match snippets only."""
+ def __init__(self,config):self.headers={**bearer(config["key_env"]),"Accept":"application/vnd.github.text-match+json"}
+ def search(self,tool,args,timeout):
+  if tool!="search" or set(args)!={"query"} or not isinstance(args["query"],str) or not 1<=len(args["query"])<=350:raise ValueError("Expected bounded search(query)")
+  q=args["query"]+" -repo:santoshdhubia/PetroTechRadar -repo:santoshdhubia/PetroTechRadar-MCP-Private"
+  result,_=request("https://api.github.com/search/code?"+urllib.parse.urlencode({"q":q,"per_page":5}),headers=self.headers,timeout=timeout)
+  rows=[]
+  for r in result.get("items",[])[:5]:
+   repo=r.get("repository",{});name=str(repo.get("full_name",""))
+   if repo.get("private") is not False or "petrotechradar" in name.lower():continue
+   rows.append({"repository":name,"path":r.get("path"),"url":r.get("html_url"),"blob_sha":r.get("sha"),"snippets":[str(t.get("fragment",""))[:1500] for t in r.get("text_matches",[])[:3]]})
+  return {"results":rows,"incomplete_results":result.get("incomplete_results",False)}
+
+def make_search_adapter(config,kind):
+ adapter=config.get("adapter","gateway")
+ if adapter=="gateway":return SearchAdapter(config,kind)
+ if adapter=="brave" and kind=="web":return BraveAdapter(config)
+ if adapter=="github_code" and kind=="github_docs":return GitHubCodeAdapter(config)
+ raise ValueError("Retrieval adapter incompatible with arm")
