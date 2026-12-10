@@ -7,7 +7,7 @@ from unittest.mock import patch
 from bench import generate,read
 from runner import plan,run_trial,parse_action
 from sandbox import DockerSandbox
-from adapters import ChatAdapter,MCPAdapter,SearchAdapter,endpoint
+from adapters import ChatAdapter,MCPAdapter,SearchAdapter,BraveAdapter,GitHubCodeAdapter,endpoint
 
 CODE="""import json
 from pathlib import Path
@@ -60,6 +60,16 @@ class RunnerTests(unittest.TestCase):
    self.assertEqual(m.search("get_task_knowledge",{"task_id":"water_saturation"},2),{"content":[]})
    self.assertEqual(call.call_args_list[2].args[2]["Mcp-Session-Id"],"test")
   with self.assertRaises(ValueError):m.search("get_benchmark_results",{},1)
+ def test_native_search_adapters(self):
+  with patch.dict(os.environ,{"TEST_KEY":"fake"}):
+   with patch("adapters.request",return_value=({"web":{"results":[{"title":"docs","url":"https://example.com","description":"sample"},{"url":"https://github.com/santoshdhubia/PetroTechRadar"}]}},{})) as req:
+    result=BraveAdapter({"key_env":"TEST_KEY"}).search("search",{"query":"LAS parsing"},1)
+    self.assertEqual(len(result["results"]),1)
+    self.assertIn("X-Subscription-Token",req.call_args.kwargs["headers"])
+   with patch("adapters.request",return_value=({"items":[{"repository":{"private":False,"full_name":"owner/repo"},"path":"api.py","sha":"abc","text_matches":[{"fragment":"def read():"}]},{"repository":{"private":True,"full_name":"owner/private"}}]},{})):
+    result=GitHubCodeAdapter({"key_env":"TEST_KEY"}).search("search",{"query":"read las"},1)
+    self.assertEqual(len(result["results"]),1)
+    self.assertEqual(result["results"][0]["snippets"],["def read():"])
  @unittest.skipUnless(os.environ.get("PETROBENCH_TEST_IMAGE"),"Docker integration enabled separately")
  def test_real_sandbox(self):
   with tempfile.TemporaryDirectory() as tmp:
