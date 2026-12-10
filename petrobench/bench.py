@@ -187,10 +187,15 @@ def main():
  b=sub.add_parser("baseline");b.add_argument("--fixtures",type=Path,required=True);b.add_argument("--output",type=Path,required=True)
  g=sub.add_parser("grade");g.add_argument("--fixtures",type=Path,required=True);g.add_argument("--outputs",type=Path,required=True)
  t=sub.add_parser("score");t.add_argument("--fixtures",type=Path,required=True);t.add_argument("--outputs",type=Path,required=True);t.add_argument("--trial",type=Path,required=True)
+ c=sub.add_parser("compare");c.add_argument("--scores",type=Path,required=True);c.add_argument("--planned-trials",type=int,required=True)
  a=p.parse_args()
  if a.op=="generate":generate(a.split,a.output)
  elif a.op=="baseline":baseline(a.fixtures,a.output)
  elif a.op=="grade":print(json.dumps(grade(a.fixtures,a.outputs),indent=2))
+ elif a.op=="compare":
+  from scoring import aggregate_trials,paired_summary
+  records=read(a.scores)
+  print(json.dumps({**aggregate_trials(records,a.planned_trials),**paired_summary(records)},indent=2))
  else:
   from scoring import score_trial
   trial=read(a.trial);task=trial.get("task") if isinstance(trial,dict) else None
