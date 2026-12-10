@@ -1,0 +1,282 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-10T03:46:34.565475+00:00",
+  "source_revision": "b166a990d4191aead97f12caa6f2160ce6d1883d",
+  "repository": "santoshdhubia/PetroTechRadar",
+  "ci_run_id": "48466878128",
+  "python": "3.11.18",
+  "platform": "Linux-7.0.0-1024-azure-x86_64-with-glibc2.43",
+  "environment_dependencies": {
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "scikit-learn": "1.5.2",
+    "joblib": "1.4.2",
+    "threadpoolctl": "3.5.0",
+    "lasio": "0.31",
+    "segyio": "1.9.13",
+    "matplotlib": "3.9.2",
+    "contourpy": "1.3.0",
+    "cycler": "0.12.1",
+    "fonttools": "4.54.1",
+    "kiwisolver": "1.4.7",
+    "packaging": "24.1",
+    "pillow": "10.4.0",
+    "pyparsing": "3.1.4",
+    "python-dateutil": "2.9.0.post0",
+    "six": "1.16.0"
+  },
+  "workflow_count": 8,
+  "workflows": [
+    {
+      "id": "las_triple_combo",
+      "task_ids": [
+        "las_read",
+        "triple_combo"
+      ],
+      "title": "LAS reading and triple-combo plotting",
+      "dependencies": {
+        "lasio": "0.31",
+        "matplotlib": "3.9.2",
+        "numpy": "1.26.4"
+      },
+      "acceptance_criteria": "Four synthetic depth samples; one missing GR; correct density/neutron values; PNG produced.",
+      "limitations": "Synthetic LAS only; no real-world LAS dialect or plotting-layout validation.",
+      "metrics": {
+        "depth_samples": 4,
+        "null_values": 1,
+        "tracks": 3
+      },
+      "evidence_status": "synthetic_execution_verified",
+      "dataset": "generated_synthetic_fixture",
+      "source_revision": "b166a990d4191aead97f12caa6f2160ce6d1883d",
+      "source_file": "solutions/reference_workflows.py",
+      "source_sha256": "e9b23e1c6b9f1caa4d5314657594b1970c7b5aeeb2b20e0870d303f5cf43bbbc",
+      "runner_sha256": "df99a5b68271b2a1019a630fe0f2cb81225decc4a070e975f27cdd376dbd512d",
+      "requirements_sha256": "8f3d94f39f3d5f23af69d979595fb44c8873a03b556dd4795513b2e7460211fb",
+      "artifacts": [
+        "synthetic.las",
+        "triple_combo.png"
+      ]
+    },
+    {
+      "id": "segy_slices",
+      "task_ids": [
+        "segy_read",
+        "segy_geometry_qc",
+        "seismic_3d_view"
+      ],
+      "title": "SEG-Y regular cube and orthogonal slice QC",
+      "dependencies": {
+        "segyio": "1.9.13",
+        "matplotlib": "3.9.2",
+        "numpy": "1.26.4"
+      },
+      "acceptance_criteria": "Exact 3x4x5 cube round trip, geometry and time coordinates; PNG produced.",
+      "limitations": "Regular synthetic cube only; not interactive 3D visualization, irregular geometry or field validation.",
+      "metrics": {
+        "cube_shape": [
+          3,
+          4,
+          5
+        ],
+        "max_absolute_error": 0.0,
+        "slice_count": 3
+      },
+      "evidence_status": "synthetic_execution_verified",
+      "dataset": "generated_synthetic_fixture",
+      "source_revision": "b166a990d4191aead97f12caa6f2160ce6d1883d",
+      "source_file": "solutions/reference_workflows.py",
+      "source_sha256": "e9b23e1c6b9f1caa4d5314657594b1970c7b5aeeb2b20e0870d303f5cf43bbbc",
+      "runner_sha256": "df99a5b68271b2a1019a630fe0f2cb81225decc4a070e975f27cdd376dbd512d",
+      "requirements_sha256": "8f3d94f39f3d5f23af69d979595fb44c8873a03b556dd4795513b2e7460211fb",
+      "artifacts": [
+        "orthogonal_slices.png",
+        "synthetic.sgy"
+      ]
+    },
+    {
+      "id": "facies_classification",
+      "task_ids": [
+        "facies_classification"
+      ],
+      "title": "Well-grouped facies classification",
+      "dependencies": {
+        "scikit-learn": "1.5.2",
+        "numpy": "1.26.4"
+      },
+      "acceptance_criteria": "Six synthetic wells, three classes, disjoint groups, fold-local imputation; macro F1 >= 0.95.",
+      "limitations": "Deliberately separable synthetic classes; no estimate of real-data prediction quality.",
+      "metrics": {
+        "macro_f1": 1.0,
+        "samples": 270,
+        "wells": 6,
+        "folds": 3,
+        "class_count": 3,
+        "confusion_matrix": [
+          [
+            90,
+            0,
+            0
+          ],
+          [
+            0,
+            90,
+            0
+          ],
+          [
+            0,
+            0,
+            90
+          ]
+        ]
+      },
+      "evidence_status": "synthetic_execution_verified",
+      "dataset": "generated_synthetic_fixture",
+      "source_revision": "b166a990d4191aead97f12caa6f2160ce6d1883d",
+      "source_file": "solutions/reference_workflows.py",
+      "source_sha256": "e9b23e1c6b9f1caa4d5314657594b1970c7b5aeeb2b20e0870d303f5cf43bbbc",
+      "runner_sha256": "df99a5b68271b2a1019a630fe0f2cb81225decc4a070e975f27cdd376dbd512d",
+      "requirements_sha256": "8f3d94f39f3d5f23af69d979595fb44c8873a03b556dd4795513b2e7460211fb",
+      "artifacts": [
+        "facies_confusion.csv"
+      ]
+    },
+    {
+      "id": "permeability_regression",
+      "task_ids": [
+        "permeability_prediction"
+      ],
+      "title": "Core-calibrated log-target permeability regression",
+      "dependencies": {
+        "scikit-learn": "1.5.2",
+        "numpy": "1.26.4"
+      },
+      "acceptance_criteria": "Six synthetic wells, disjoint groups, exact noiseless law; log10 RMSE < 1e-10.",
+      "limitations": "Synthetic noiseless relationship; does not establish field generalization or bias correction.",
+      "metrics": {
+        "log10_rmse": 3.2463346493679536e-16,
+        "max_relative_error": 1.9984014443252818e-15,
+        "wells": 6,
+        "folds": 3,
+        "samples": 240
+      },
+      "evidence_status": "synthetic_execution_verified",
+      "dataset": "generated_synthetic_fixture",
+      "source_revision": "b166a990d4191aead97f12caa6f2160ce6d1883d",
+      "source_file": "solutions/reference_workflows.py",
+      "source_sha256": "e9b23e1c6b9f1caa4d5314657594b1970c7b5aeeb2b20e0870d303f5cf43bbbc",
+      "runner_sha256": "df99a5b68271b2a1019a630fe0f2cb81225decc4a070e975f27cdd376dbd512d",
+      "requirements_sha256": "8f3d94f39f3d5f23af69d979595fb44c8873a03b556dd4795513b2e7460211fb",
+      "artifacts": [
+        "permeability_predictions.csv"
+      ]
+    },
+    {
+      "id": "spectral_decomposition",
+      "task_ids": [
+        "spectral_decomposition"
+      ],
+      "title": "STFT spectral decomposition baseline",
+      "dependencies": {
+        "scipy": "1.13.1",
+        "numpy": "1.26.4"
+      },
+      "acceptance_criteria": "Recover exact 25 and 50 Hz peaks with 1 Hz frequency bins.",
+      "limitations": "Stationary bin-centered tones; no thin-bed, nonstationary, CWT or seismic RGB validation.",
+      "metrics": {
+        "peak_frequencies_hz": [
+          25.0,
+          50.0
+        ],
+        "frequency_bin_hz": 1.0,
+        "window_samples": 250
+      },
+      "evidence_status": "synthetic_execution_verified",
+      "dataset": "generated_synthetic_fixture",
+      "source_revision": "b166a990d4191aead97f12caa6f2160ce6d1883d",
+      "source_file": "solutions/reference_workflows.py",
+      "source_sha256": "e9b23e1c6b9f1caa4d5314657594b1970c7b5aeeb2b20e0870d303f5cf43bbbc",
+      "runner_sha256": "df99a5b68271b2a1019a630fe0f2cb81225decc4a070e975f27cdd376dbd512d",
+      "requirements_sha256": "8f3d94f39f3d5f23af69d979595fb44c8873a03b556dd4795513b2e7460211fb",
+      "artifacts": [
+        "spectral_stft.npz"
+      ]
+    },
+    {
+      "id": "volumetrics",
+      "task_ids": [
+        "volumetrics"
+      ],
+      "title": "Hydrocarbon volumetrics reference",
+      "dependencies": {
+        "numpy": "1.26.4"
+      },
+      "acceptance_criteria": "GRV 400000 m3; matching area-depth integration; STOIIP 40000 sm3.",
+      "limitations": "Synthetic simple geometry and constant properties; no contacts, uncertainty or reserves certification.",
+      "metrics": {
+        "grv_m3": 400000.0,
+        "area_depth_grv_m3": 400000.0,
+        "stoiip_sm3": 40000.0
+      },
+      "evidence_status": "synthetic_execution_verified",
+      "dataset": "generated_synthetic_fixture",
+      "source_revision": "b166a990d4191aead97f12caa6f2160ce6d1883d",
+      "source_file": "solutions/reference_workflows.py",
+      "source_sha256": "e9b23e1c6b9f1caa4d5314657594b1970c7b5aeeb2b20e0870d303f5cf43bbbc",
+      "runner_sha256": "df99a5b68271b2a1019a630fe0f2cb81225decc4a070e975f27cdd376dbd512d",
+      "requirements_sha256": "8f3d94f39f3d5f23af69d979595fb44c8873a03b556dd4795513b2e7460211fb",
+      "artifacts": []
+    },
+    {
+      "id": "heat_in_place",
+      "task_ids": [
+        "heat_in_place"
+      ],
+      "title": "Geothermal sensible heat in place",
+      "dependencies": {},
+      "acceptance_criteria": "Bulk heat capacity 2526000 J/m3/K; stored heat 252.6 PJ.",
+      "limitations": "Stored sensible heat only; not recoverable resource, production or net power.",
+      "metrics": {
+        "bulk_heat_capacity_j_m3_k": 2526000.0,
+        "stored_heat_j": 2.526e+17,
+        "stored_heat_pj": 252.6
+      },
+      "evidence_status": "synthetic_execution_verified",
+      "dataset": "generated_synthetic_fixture",
+      "source_revision": "b166a990d4191aead97f12caa6f2160ce6d1883d",
+      "source_file": "solutions/reference_workflows.py",
+      "source_sha256": "e9b23e1c6b9f1caa4d5314657594b1970c7b5aeeb2b20e0870d303f5cf43bbbc",
+      "runner_sha256": "df99a5b68271b2a1019a630fe0f2cb81225decc4a070e975f27cdd376dbd512d",
+      "requirements_sha256": "8f3d94f39f3d5f23af69d979595fb44c8873a03b556dd4795513b2e7460211fb",
+      "artifacts": []
+    },
+    {
+      "id": "water_saturation",
+      "task_ids": [
+        "water_saturation"
+      ],
+      "title": "Archie water saturation reference",
+      "dependencies": {
+        "numpy": "1.26.4"
+      },
+      "acceptance_criteria": "Recover Sw 0.25, 0.50, 0.75 within 1e-12 absolute tolerance.",
+      "limitations": "Clean formation reference with known inputs; no shale or uncertain exponent calibration.",
+      "metrics": {
+        "saturation": [
+          0.25,
+          0.5,
+          0.7499999999999999
+        ],
+        "max_absolute_error": 1.1102230246251565e-16
+      },
+      "evidence_status": "synthetic_execution_verified",
+      "dataset": "generated_synthetic_fixture",
+      "source_revision": "b166a990d4191aead97f12caa6f2160ce6d1883d",
+      "source_file": "solutions/reference_workflows.py",
+      "source_sha256": "e9b23e1c6b9f1caa4d5314657594b1970c7b5aeeb2b20e0870d303f5cf43bbbc",
+      "runner_sha256": "df99a5b68271b2a1019a630fe0f2cb81225decc4a070e975f27cdd376dbd512d",
+      "requirements_sha256": "8f3d94f39f3d5f23af69d979595fb44c8873a03b556dd4795513b2e7460211fb",
+      "artifacts": []
+    }
+  ]
+}
