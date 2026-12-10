@@ -82,6 +82,7 @@ def run_trial(config,model,spec,fixtures,dest,provider,sandbox,retriever=None,cl
    if it+ot>BUDGET["total_tokens"] or clock()>deadline:reason="budget_exceeded";break
    if reported!=model["model"] and reported!=model["revision"]:
     reason="provider_model_identity_mismatch";break
+   events.append({"type":"model_completion","input_tokens":i,"output_tokens":o,"reported_model":reported})
    messages.append({"role":"assistant","content":content})
   except Exception as e:
    known_usage=False;reason="provider_error:"+type(e).__name__;break
@@ -117,6 +118,7 @@ def run_trial(config,model,spec,fixtures,dest,provider,sandbox,retriever=None,cl
  settings_id=canonical({"model":model,"image":sandbox.image,"runner":RUNNER_VERSION,"budgets":BUDGET,"retrieval_config":config.get("retrieval",{}),"order_seed":config.get("order_seed",2026)})
  trial={"suite":SUITE,"trial_id":dest.name,"model_provider":model["provider"],"model_revision":model["revision"],"harness_revision":config["harness_revision"],"fixture_sha256":sha(fixtures/"manifest.json"),"settings_id":settings_id,"arm":arm,"task":task,"repeat":spec["repeat"],"split":"evaluation","retrieval_sources":[kind] if calls else [],"retrieval_calls":calls,"execution_attempts":attempts,"input_tokens":it if known_usage else None,"output_tokens":ot if known_usage else None,"total_tokens":it+ot if known_usage else None,"wall_seconds":elapsed,"execution_success":success,"execution_evidence":str(dest/"events.json"),"tool_log":str(dest/"events.json"),"rubric_rationale":"","rubric":{"method":None,"api":None,"reproducibility":None}}
  invalid=reason in ("arm_retrieval_violation","provider_model_identity_mismatch","budget_exceeded","retrieval_error") or not known_usage or elapsed>BUDGET["wall_seconds"] or attempts==0
+ trial["runner_invalid"]=invalid;trial["runner_reason"]=reason
  dump(dest/"events.json",events);dump(dest/"trial.json",trial);dump(dest/"grade.json",result)
  summary={"trial_id":dest.name,"model_id":model["id"],**spec,"reason":reason,"status":"invalid_trial" if invalid else "awaiting_review","scientific_points":result["scientific_points"] if success else 0,"execution_success":success,"wall_seconds":elapsed,"total_tokens":trial["total_tokens"],"provider_reported_models":provider_models,"sandbox_image":sandbox.image,"score":None}
  dump(dest/"summary.json",summary)
@@ -130,7 +132,7 @@ def main():
  # Validate fixture integrity before paid calls.
  grade(a.fixtures,a.output/"nonexistent")
  c["harness_revision"]=subprocess.check_output(["git","rev-parse","HEAD"],cwd=ROOT,text=True).strip()
- if subprocess.check_output(["git","status","--porcelain","--untracked-files=no","--","petrobench","solutions/requirements.txt"],cwd=ROOT,text=True).strip():raise ValueError("Commit harness source before trials")
+ if subprocess.check_output(["git","status","--porcelain","--untracked-files=normal","--","petrobench","solutions/requirements.txt"],cwd=ROOT,text=True).strip():raise ValueError("Commit harness source before trials")
  a.output.mkdir(parents=True,exist_ok=False);sandbox=DockerSandbox(c["sandbox_image"])
  dump(a.output/"plan.json",{"runner_version":RUNNER_VERSION,"planned_trials":len(rows),"authorized_trials":a.max_trials,"order":rows,"sandbox_image":sandbox.image,"fixture_sha256":sha(a.fixtures/"manifest.json")})
  results=[]
