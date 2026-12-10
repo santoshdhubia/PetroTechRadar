@@ -10,7 +10,7 @@ import re
 import subprocess
 import time
 import uuid
-from adapters import ChatAdapter,MCPAdapter,SearchAdapter,ALLOWED_MCP,endpoint
+from adapters import ChatAdapter,MCPAdapter,make_search_adapter,ALLOWED_MCP,endpoint
 from sandbox import DockerSandbox
 from bench import TASKS,SUITE,read,dump,sha,grade,ROOT
 from scoring import BUDGET,ARMS
@@ -30,7 +30,10 @@ def plan(config):
   if "temperature" in model and (type(model["temperature"]) not in (float,int) or not 0<=model["temperature"]<=2):raise ValueError("Invalid temperature")
  for arm in arms:
   kind=ARM_KIND[arm]
-  if kind:endpoint(config["retrieval"][kind]["url"])
+  if kind:
+   rc=config["retrieval"][kind];adapter=rc.get("adapter","gateway")
+   if kind=="petrotechradar" or adapter=="gateway":endpoint(rc["url"])
+   elif (kind,adapter) not in (("web","brave"),("github_docs","github_code")) or not rc.get("key_env"):raise ValueError("Invalid retrieval adapter")
  rng=random.Random(config.get("order_seed",2026));rows=[]
  for model in models:
   for task in tasks:
@@ -42,7 +45,7 @@ def plan(config):
 def retrieval(config,arm):
  kind=ARM_KIND[arm]
  if kind=="petrotechradar":return MCPAdapter(config["retrieval"][kind])
- if kind:return SearchAdapter(config["retrieval"][kind],kind)
+ if kind:return make_search_adapter(config["retrieval"][kind],kind)
  return None
 def schema(x,depth=0):
  if depth>=4:return type(x).__name__
