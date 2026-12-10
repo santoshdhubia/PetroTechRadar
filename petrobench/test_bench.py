@@ -3,7 +3,7 @@ import tempfile
 import unittest
 from pathlib import Path
 from bench import TASKS,SUITE,generate,baseline,grade,grade_task,sha,read
-from scoring import score_trial,aggregate_trials
+from scoring import score_trial,aggregate_trials,paired_summary
 
 def trial():
  return {"suite":SUITE,"trial_id":"example","model_provider":"example","model_revision":"example-revision","harness_revision":"h1","fixture_sha256":"a"*64,"settings_id":"fixed","rubric_rationale":"reviewed","execution_evidence":"local log","tool_log":"local log","arm":"D","task":"volumetrics","repeat":1,"split":"evaluation","retrieval_sources":["petrotechradar"],"retrieval_calls":2,"execution_attempts":1,"input_tokens":1000,"output_tokens":1000,"total_tokens":2000,"wall_seconds":60,"execution_success":True,"rubric":{"method":15,"api":10,"reproducibility":10}}
@@ -41,4 +41,13 @@ class BenchmarkTests(unittest.TestCase):
   failed=score_trial({**trial(),"execution_success":False},g)
   self.assertEqual(failed["score"],0)
   self.assertEqual(aggregate_trials([r,failed],12)["missing_trials"],10)
+ def test_matched_arm_comparison(self):
+  records=[]
+  for arm,score in zip("ABCD",[70,75,80,90]):
+   r=score_trial(trial(),{"scientific_points":30,"output_parseable":True})
+   records.append({**r,"arm":arm,"score":score})
+  result=paired_summary(records)["cohorts"][0]
+  self.assertEqual(result["mean_paired_deltas"],{"d_minus_a":20,"d_minus_b":15,"d_minus_c":10})
+  self.assertEqual(paired_summary(records[:3])["cohorts"][0]["complete_pairs"],0)
+  with self.assertRaises(ValueError):paired_summary(records+records)
 if __name__=="__main__":unittest.main()
