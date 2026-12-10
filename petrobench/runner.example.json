@@ -1,0 +1,38 @@
+{
+  "models": [
+    {
+      "id": "local-qwen",
+      "provider": "ollama",
+      "model": "REPLACE_WITH_LOCAL_MODEL",
+      "revision": "REPLACE_WITH_MODEL_DIGEST_OR_SNAPSHOT",
+      "url": "http://127.0.0.1:11434/v1/chat/completions",
+      "temperature": 0
+    }
+  ],
+  "tasks": [
+    "archie",
+    "volumetrics"
+  ],
+  "arms": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "repeats": 3,
+  "order_seed": 2026,
+  "sandbox_image": "petrobench:0.9.1",
+  "retrieval": {
+    "web": {
+      "url": "http://127.0.0.1:8781/search",
+      "key_env": "PETROBENCH_WEB_KEY"
+    },
+    "github_docs": {
+      "url": "http://127.0.0.1:8782/search",
+      "key_env": "PETROBENCH_GITHUB_KEY"
+    },
+    "petrotechradar": {
+      "url": "https://REPLACE_WITH_MCP_HOST/mcp"
+    }
+  }
+}
