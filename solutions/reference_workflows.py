@@ -115,11 +115,15 @@ def permeability_regression(out: Path):
 
 def spectral_decomposition(out: Path):
     """Windowed FFT baseline tested on bin-centered synthetic frequencies."""
-    from scipy.signal import stft
+    from scipy.signal import stft, find_peaks
     fs=250.;t=np.arange(1000)/fs;signal=np.sin(2*np.pi*25*t)+.5*np.sin(2*np.pi*50*t)
     f,tt,z=stft(signal,fs=fs,nperseg=250,noverlap=125,boundary=None,padded=False)
-    power=np.mean(np.abs(z)**2,axis=1);peaks=f[np.argsort(power)[-2:]]
-    assert set(peaks.tolist())=={25.,50.}
+    power=np.mean(np.abs(z)**2,axis=1)
+    # Rank distinct local maxima, not adjacent bins in the Hann-window main lobe.
+    indices,_=find_peaks(power)
+    peaks=f[indices[np.argsort(power[indices])[-2:]]]
+    assert len(peaks)==2 and np.allclose(sorted(peaks),[25.,50.],atol=1e-12,rtol=0)
+    assert np.isclose(f[1]-f[0],1.,atol=1e-12,rtol=0)
     np.savez(out/"spectral_stft.npz",frequency_hz=f,time_s=tt,amplitude=np.abs(z))
     return {"peak_frequencies_hz":sorted(peaks.tolist()),"frequency_bin_hz":float(f[1]-f[0]),"window_samples":250}
 
