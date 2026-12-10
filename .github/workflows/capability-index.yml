@@ -7,12 +7,14 @@ on:
     paths:
       - "scripts/build_capability_index.py"
       - "scripts/benchmark_function_search.py"
+      - "scripts/test_capability_index.py"
       - "docs/data/radar.json"
       - ".github/workflows/capability-index.yml"
   pull_request:
     paths:
       - "scripts/build_capability_index.py"
       - "scripts/benchmark_function_search.py"
+      - "scripts/test_capability_index.py"
       - ".github/workflows/capability-index.yml"
   workflow_dispatch:
     inputs:
@@ -24,28 +26,45 @@ on:
         options:
           - test
           - all
+      batch_size:
+        description: "Repositories to attempt (1–24)"
+        default: "8"
+        type: string
   schedule:
     - cron: "35 3 * * 0"
 
 permissions:
-  contents: write
+  contents: read
+
+concurrency:
+  group: petrotechradar-refresh
+  cancel-in-progress: false
 
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Offline provenance and refresh regression tests
+        run: python -m unittest discover -s scripts -p test_capability_index.py
       - name: Build function and capability index
+        if: github.event_name != 'pull_request'
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          CAPABILITY_MODE: ${{ github.event_name == 'pull_request' && 'test' || (github.event_name == 'workflow_dispatch' && inputs.mode || 'all') }}
+          CAPABILITY_MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'all' }}
+          CAPABILITY_BATCH_SIZE: ${{ github.event_name == 'workflow_dispatch' && inputs.batch_size || '8' }}
         run: python scripts/build_capability_index.py
       - name: Benchmark function search usability
+        if: github.event_name != 'pull_request'
         run: python scripts/benchmark_function_search.py
       - name: Show summary
+        if: github.event_name != 'pull_request'
         run: |
           python - <<'PY'
           import json
@@ -56,6 +75,8 @@ jobs:
           print('Mode:', c['mode'])
           print('Repositories:', c['repository_count'])
           print('Sharded public API symbols:', m['function_count'])
+          print('Pinned repositories:', m.get('pinned_repository_count', 0))
+          print('Target repositories:', m.get('target_repository_count', 0))
           print('Legacy compatibility symbols:', f['function_count'])
           print('Errors:', len(c['errors']))
           print('Repository Top-5 accuracy:', b['summary']['repository_top5_accuracy'])
