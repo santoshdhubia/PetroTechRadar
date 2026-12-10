@@ -28,6 +28,7 @@ def score_trial(trial,grade):
  if not isinstance(rubric,dict) or any(type(rubric.get(k)) is not int or rubric[k] not in allowed for k,allowed in [("method",[0,5,10,15]),("api",[0,5,10]),("reproducibility",[0,5,10])]):return invalid("invalid_reviewer_rubric")
  scientific=grade.get("scientific_points") if isinstance(grade,dict) else None
  if type(scientific) not in (int,float) or not math.isfinite(scientific) or not 0<=scientific<=30:return invalid("missing_grader_result")
+ if trial["execution_success"] and grade.get("output_parseable") is not True:return invalid("execution_output_mismatch")
  if not trial["execution_success"]:scientific=0
  execution=25 if trial["execution_success"] else 0
  eligible=execution>0 and scientific>0
