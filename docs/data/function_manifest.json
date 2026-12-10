@@ -1,9 +1,9 @@
 {
   "version": 2,
-  "generated_at": "2026-12-10T03:22:07.688620+00:00",
+  "generated_at": "2026-12-10T03:23:39.687861+00:00",
   "mode": "all",
-  "repository_count": 24,
-  "function_count": 15303,
+  "repository_count": 32,
+  "function_count": 16078,
   "shards": {
     "GEOS-DEV/GEOS": "functions/geos-dev__geos.json",
     "Loop3D/LoopStructural": "functions/loop3d__loopstructural.json",
@@ -28,13 +28,39 @@
     "equinor/xtgeo": "functions/equinor__xtgeo.json",
     "gempy-project/gempy": "functions/gempy-project__gempy.json",
     "gimli-org/gimli": "functions/gimli-org__gimli.json",
-    "simpeg/simpeg": "functions/simpeg__simpeg.json"
+    "simpeg/simpeg": "functions/simpeg__simpeg.json",
+    "kinverarity1/lasio": "functions/kinverarity1__lasio.json",
+    "agilescientific/welly": "functions/agilescientific__welly.json",
+    "trhallam/segysak": "functions/trhallam__segysak.json",
+    "JintaoLee-Roger/cigvis": "functions/jintaolee-roger__cigvis.json",
+    "toddheitmann/PetroPy": "functions/toddheitmann__petropy.json",
+    "DivyyaM/AI-BasedPermeability-Prediction": "functions/divyyam__ai-basedpermeability-prediction.json",
+    "Accenture/OSDU-Ontology": "functions/accenture__osdu-ontology.json",
+    "agilescientific/bruges": "functions/agilescientific__bruges.json"
   },
   "legacy_functions_file": "functions.json",
   "search_index": "search_index.json",
-  "target_repository_count": 0,
-  "last_attempts": {},
-  "batch": [],
-  "pinned_repository_count": 0,
+  "target_repository_count": 130,
+  "last_attempts": {
+    "kinverarity1/lasio": "2026-12-10T03:23:39.687861+00:00",
+    "agilescientific/welly": "2026-12-10T03:23:39.687861+00:00",
+    "trhallam/segysak": "2026-12-10T03:23:39.687861+00:00",
+    "JintaoLee-Roger/cigvis": "2026-12-10T03:23:39.687861+00:00",
+    "toddheitmann/PetroPy": "2026-12-10T03:23:39.687861+00:00",
+    "DivyyaM/AI-BasedPermeability-Prediction": "2026-12-10T03:23:39.687861+00:00",
+    "Accenture/OSDU-Ontology": "2026-12-10T03:23:39.687861+00:00",
+    "agilescientific/bruges": "2026-12-10T03:23:39.687861+00:00"
+  },
+  "batch": [
+    "kinverarity1/lasio",
+    "agilescientific/welly",
+    "trhallam/segysak",
+    "JintaoLee-Roger/cigvis",
+    "toddheitmann/PetroPy",
+    "DivyyaM/AI-BasedPermeability-Prediction",
+    "Accenture/OSDU-Ontology",
+    "agilescientific/bruges"
+  ],
+  "pinned_repository_count": 8,
   "errors": []
 }

@@ -1,0 +1,1899 @@
+{
+  "generated_at": "2026-12-10T03:23:39.687861+00:00",
+  "repository": "kinverarity1/lasio",
+  "language": "Lasso",
+  "function_count": 98,
+  "functions": [
+    {
+      "name": "lasio.read",
+      "kind": "function",
+      "signature": "read(file_ref, **kwargs)",
+      "description": "Read a LAS file.",
+      "source_file": "lasio/__init__.py",
+      "source_line_start": 67,
+      "source_line_end": 149,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "7120de40d325492213310af74e4ed2f0095e48fa",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 12,
+      "evidence": [
+        "documentation",
+        "package/public export",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.add_logging_level",
+      "kind": "function",
+      "signature": "add_logging_level(levelName, levelNum, methodName=None)",
+      "description": "Add a new logging level to current logger.",
+      "source_file": "lasio/__init__.py",
+      "source_line_start": 7,
+      "source_line_end": 55,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "7120de40d325492213310af74e4ed2f0095e48fa",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "lasio.excel.ExcelConverter.write",
+      "kind": "method",
+      "signature": "write(self, xlsxfn)",
+      "description": "Write the Excel workbook to an ``.xlsx`` file.",
+      "source_file": "lasio/excel.py",
+      "source_line_start": 89,
+      "source_line_end": 98,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "b6d24b413397ae92f48e6c093fc7a6fec596cc13",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/excel.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.curves",
+      "kind": "method",
+      "signature": "curves(self)",
+      "description": "Curve information and data from the Curves (~C) and data section..",
+      "source_file": "lasio/las.py",
+      "source_line_start": 840,
+      "source_line_end": 847,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.index",
+      "kind": "method",
+      "signature": "index(self)",
+      "description": "Return data from the first column of the LAS file data (depth/time).",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1068,
+      "source_line_end": 1070,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.other",
+      "kind": "method",
+      "signature": "other(self)",
+      "description": "Header information from the Other (~O) section.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 881,
+      "source_line_end": 888,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.params",
+      "kind": "method",
+      "signature": "params(self)",
+      "description": "Header information from the Parameter (~P) section.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 867,
+      "source_line_end": 874,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.version",
+      "kind": "method",
+      "signature": "version(self)",
+      "description": "Header information from the Version (~V) section.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 812,
+      "source_line_end": 819,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.well",
+      "kind": "method",
+      "signature": "well(self)",
+      "description": "Header information from the Well (~W) section.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 826,
+      "source_line_end": 833,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las_items.CurveItem",
+      "kind": "class",
+      "signature": "CurveItem",
+      "description": "Dictionary/namedtuple-style object for a LAS curve.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 154,
+      "source_line_end": 206,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las_items.HeaderItem",
+      "kind": "class",
+      "signature": "HeaderItem",
+      "description": "Dictionary/namedtuple-style object for a LAS header line.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 17,
+      "source_line_end": 151,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las_items.SectionItems.keys",
+      "kind": "method",
+      "signature": "keys(self)",
+      "description": "Return mnemonics of all the HeaderItems in the section.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 270,
+      "source_line_end": 272,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.reader.SectionParser.metadata",
+      "kind": "method",
+      "signature": "metadata(self, **keys)",
+      "description": "Return HeaderItem correctly formatted according to the order\nprescribed for LAS v 1.2 or 2.0 for the ~W section.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 831,
+      "source_line_end": 863,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.reader.SectionParser.params",
+      "kind": "method",
+      "signature": "params(self, **keys)",
+      "description": "Return HeaderItem for ~P section (the same between 1.2 and 2.0 specs)",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 880,
+      "source_line_end": 892,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.header",
+      "kind": "method",
+      "signature": "header(self)",
+      "description": "All header information.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 895,
+      "source_line_end": 902,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.keys",
+      "kind": "method",
+      "signature": "keys(self)",
+      "description": "Return curve mnemonics.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 790,
+      "source_line_end": 792,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.read",
+      "kind": "method",
+      "signature": "read(self, file_ref, ignore_header_errors=False, ignore_comments=('#',), ignore_data_comments='#', mnemonic_case='upper', ignore_data=False, engine='numpy', use_normal_engine_for_wrapped=True, read_policy='default', null_policy='strict', accept_regexp_sub_recommendations=True, index_unit=None, dtypes='auto', **kwargs)",
+      "description": "Read a LAS file.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 114,
+      "source_line_end": 552,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.write",
+      "kind": "method",
+      "signature": "write(self, file_ref, **kwargs)",
+      "description": "Write LAS file to disk.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 608,
+      "source_line_end": 632,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.reader.SectionParser.curves",
+      "kind": "method",
+      "signature": "curves(self, **keys)",
+      "description": "Return CurveItem.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 865,
+      "source_line_end": 878,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.writer.write",
+      "kind": "function",
+      "signature": "write(las, file_object, version=None, wrap=None, STRT=None, STOP=None, STEP=None, fmt='%.5f', column_fmt=None, len_numeric_field=None, lhs_spacer=' ', spacer=' ', data_width=79, header_width=60, data_section_header='~ASCII', mnemonics_header=False)",
+      "description": "Write a LAS files.",
+      "source_file": "lasio/writer.py",
+      "source_line_start": 13,
+      "source_line_end": 321,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "9422306d109ded189d58435389760b0481a007b4",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/writer.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.examples.get_local_examples_path",
+      "kind": "function",
+      "signature": "get_local_examples_path()",
+      "description": "Return the path to the examples from lasio's test suite, if it is\ninstalled locally.",
+      "source_file": "lasio/examples.py",
+      "source_line_start": 94,
+      "source_line_end": 105,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "b64c4c055479c5b71bf45c77972a82acea437f71",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/examples.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.examples.open",
+      "kind": "function",
+      "signature": "open(filename, **kwargs)",
+      "description": "Open an example LAS file from lasio's test suite.",
+      "source_file": "lasio/examples.py",
+      "source_line_start": 10,
+      "source_line_end": 30,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "b64c4c055479c5b71bf45c77972a82acea437f71",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/examples.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.examples.open_github_example",
+      "kind": "function",
+      "signature": "open_github_example(filename, url_prefix='https://raw.githubusercontent.com/kinverarity1/lasio/master/tests/examples/', **kwargs)",
+      "description": "Open an example LAS file from lasio's test suite on GitHub",
+      "source_file": "lasio/examples.py",
+      "source_line_start": 33,
+      "source_line_end": 73,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "b64c4c055479c5b71bf45c77972a82acea437f71",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/examples.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.examples.open_local_example",
+      "kind": "function",
+      "signature": "open_local_example(filename, **kwargs)",
+      "description": "Open an example LAS file from lasio's test suite.",
+      "source_file": "lasio/examples.py",
+      "source_line_start": 76,
+      "source_line_end": 91,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "b64c4c055479c5b71bf45c77972a82acea437f71",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/examples.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.excel.ExcelConverter",
+      "kind": "class",
+      "signature": "ExcelConverter",
+      "description": "Provide ability to export LAS data into an Excel spreadsheet.",
+      "source_file": "lasio/excel.py",
+      "source_line_start": 13,
+      "source_line_end": 98,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "b6d24b413397ae92f48e6c093fc7a6fec596cc13",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/excel.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.exceptions.LASDataError",
+      "kind": "class",
+      "signature": "LASDataError",
+      "description": "Error during reading of numerical data from LAS file.",
+      "source_file": "lasio/exceptions.py",
+      "source_line_start": 1,
+      "source_line_end": 5,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "111ee9748fea8c9cd62f93bce2ee365998afadd0",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/exceptions.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.exceptions.LASHeaderError",
+      "kind": "class",
+      "signature": "LASHeaderError",
+      "description": "Error during reading of header data from LAS file.",
+      "source_file": "lasio/exceptions.py",
+      "source_line_start": 8,
+      "source_line_end": 12,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "111ee9748fea8c9cd62f93bce2ee365998afadd0",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/exceptions.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.JSONEncoder",
+      "kind": "class",
+      "signature": "JSONEncoder",
+      "description": "Extend json.JSONEncoder for LAS specific Json output.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1235,
+      "source_line_end": 1254,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.curvesdict",
+      "kind": "method",
+      "signature": "curvesdict(self)",
+      "description": "Curve information and data from the Curves (~C) and data section..",
+      "source_file": "lasio/las.py",
+      "source_line_start": 854,
+      "source_line_end": 864,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.df",
+      "kind": "method",
+      "signature": "df(self, include_units: bool=False)",
+      "description": "Return data as a :class:`pandas.DataFrame` structure.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 904,
+      "source_line_end": 944,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.items",
+      "kind": "method",
+      "signature": "items(self)",
+      "description": "Return mnemonics and data for all curves.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 798,
+      "source_line_end": 800,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.json",
+      "kind": "method",
+      "signature": "json(self)",
+      "description": "Return object contents as a JSON string.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1213,
+      "source_line_end": 1215,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.match_raw_section",
+      "kind": "method",
+      "signature": "match_raw_section(self, pattern, re_func='match', flags=re.IGNORECASE)",
+      "description": "Find raw section with a regular expression.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 700,
+      "source_line_end": 725,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.set_data",
+      "kind": "method",
+      "signature": "set_data(self, array_like, names=None, truncate=False)",
+      "description": "Set the data for the LAS; actually sets data on individual curves.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 954,
+      "source_line_end": 1003,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.set_data_from_df",
+      "kind": "method",
+      "signature": "set_data_from_df(self, df, **kwargs)",
+      "description": "Set the LAS file data from a :class:`pandas.DataFrame`.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1005,
+      "source_line_end": 1021,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.stack_curves",
+      "kind": "method",
+      "signature": "stack_curves(self, mnemonic, sort_curves=True)",
+      "description": "Stack multi-channel curve data to a numpy 2D ndarray.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1023,
+      "source_line_end": 1065,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.to_excel",
+      "kind": "method",
+      "signature": "to_excel(self, filename)",
+      "description": "Export LAS file to a Microsoft Excel workbook.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 634,
+      "source_line_end": 645,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.update_start_stop_step",
+      "kind": "method",
+      "signature": "update_start_stop_step(self, STRT=None, STOP=None, STEP=None, fmt='%.5f')",
+      "description": "Configure or change STRT, STOP, and STEP values on the LASFile object.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 554,
+      "source_line_end": 591,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.update_units_from_index_curve",
+      "kind": "method",
+      "signature": "update_units_from_index_curve(self)",
+      "description": "Align STRT/STOP/STEP header item units with the index curve's units.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 593,
+      "source_line_end": 606,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las_items.SectionItems",
+      "kind": "class",
+      "signature": "SectionItems",
+      "description": "Variant of a ``list`` which is used to represent a LAS section.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 209,
+      "source_line_end": 549,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las_items.SectionItems.assign_duplicate_suffixes",
+      "kind": "method",
+      "signature": "assign_duplicate_suffixes(self, test_mnemonic=None)",
+      "description": "Check and re-assign suffixes for duplicate mnemonics.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 509,
+      "source_line_end": 532,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las_items.SectionItems.get",
+      "kind": "method",
+      "signature": "get(self, mnemonic, default='', add=False)",
+      "description": "Get an item, with a default value for the situation when it is missing.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 315,
+      "source_line_end": 379,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las_items.SectionItems.items",
+      "kind": "method",
+      "signature": "items(self)",
+      "description": "Return pairs of (mnemonic, HeaderItem) from the section.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 278,
+      "source_line_end": 280,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las_items.SectionItems.set_item",
+      "kind": "method",
+      "signature": "set_item(self, key, newitem)",
+      "description": "Replace an item by comparison of session mnemonics.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 466,
+      "source_line_end": 486,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.check_for_path_obj",
+      "kind": "function",
+      "signature": "check_for_path_obj(file_ref)",
+      "description": "Check if file_ref is a pathlib.Path object.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 54,
+      "source_line_end": 71,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.configure_metadata_patterns",
+      "kind": "function",
+      "signature": "configure_metadata_patterns(line, section_name)",
+      "description": "Configure regular-expression patterns to parse section meta-data lines.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 950,
+      "source_line_end": 1030,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.determine_section_type",
+      "kind": "function",
+      "signature": "determine_section_type(section_title)",
+      "description": "Return the type of the LAS section based on its title",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 275,
+      "source_line_end": 297,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.get_encoding",
+      "kind": "function",
+      "signature": "get_encoding(auto, raw)",
+      "description": "Automatically detect character encoding.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 198,
+      "source_line_end": 235,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.get_substitutions",
+      "kind": "function",
+      "signature": "get_substitutions(read_policy, null_policy)",
+      "description": "Parse read and null policy definitions into a list of regexp and value\nsubstitutions.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 554,
+      "source_line_end": 630,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.identify_dtypes_from_data",
+      "kind": "function",
+      "signature": "identify_dtypes_from_data(row)",
+      "description": "Identify which columns should be 'str' and which 'float'.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 493,
+      "source_line_end": 514,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.inspect_data_section",
+      "kind": "function",
+      "signature": "inspect_data_section(file_obj, line_nos, regexp_subs, ignore_data_comments='#')",
+      "description": "Determine how many columns there are in the data section.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 300,
+      "source_line_end": 365,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.parse_header_items_section",
+      "kind": "function",
+      "signature": "parse_header_items_section(file_obj, line_nos, version, ignore_header_errors=False, mnemonic_case='preserve', ignore_comments=('#',))",
+      "description": "Parse a header section dict into a SectionItems containing HeaderItems.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 633,
+      "source_line_end": 709,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.writer.get_formatter_function",
+      "kind": "function",
+      "signature": "get_formatter_function(order, left_width=None, middle_width=None)",
+      "description": "Create function to format a LAS header item for output.",
+      "source_file": "lasio/writer.py",
+      "source_line_start": 348,
+      "source_line_end": 389,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "9422306d109ded189d58435389760b0481a007b4",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/writer.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.writer.get_section_order_function",
+      "kind": "function",
+      "signature": "get_section_order_function(section, version, order_definitions=defaults.ORDER_DEFINITIONS)",
+      "description": "Get a function that returns the order per the mnemonic and section.",
+      "source_file": "lasio/writer.py",
+      "source_line_start": 392,
+      "source_line_end": 415,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "9422306d109ded189d58435389760b0481a007b4",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/writer.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.writer.get_section_widths",
+      "kind": "function",
+      "signature": "get_section_widths(section_name, items, version, order_func)",
+      "description": "Find minimum section widths fitting the content in *items*.",
+      "source_file": "lasio/writer.py",
+      "source_line_start": 418,
+      "source_line_end": 441,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "9422306d109ded189d58435389760b0481a007b4",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/writer.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.writer.standardize_value",
+      "kind": "function",
+      "signature": "standardize_value(value, unit=None)",
+      "description": "Ensure that 0 is written instead of 'None' for numeric header lines.",
+      "source_file": "lasio/writer.py",
+      "source_line_start": 324,
+      "source_line_end": 345,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "9422306d109ded189d58435389760b0481a007b4",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/writer.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.curves",
+      "kind": "method",
+      "signature": "curves(self, section)",
+      "description": "",
+      "source_file": "lasio/las.py",
+      "source_line_start": 850,
+      "source_line_end": 851,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.data",
+      "kind": "method",
+      "signature": "data(self)",
+      "description": "",
+      "source_file": "lasio/las.py",
+      "source_line_start": 947,
+      "source_line_end": 948,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.data",
+      "kind": "method",
+      "signature": "data(self, value)",
+      "description": "",
+      "source_file": "lasio/las.py",
+      "source_line_start": 951,
+      "source_line_end": 952,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.other",
+      "kind": "method",
+      "signature": "other(self, section)",
+      "description": "",
+      "source_file": "lasio/las.py",
+      "source_line_start": 891,
+      "source_line_end": 892,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.params",
+      "kind": "method",
+      "signature": "params(self, section)",
+      "description": "",
+      "source_file": "lasio/las.py",
+      "source_line_start": 877,
+      "source_line_end": 878,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.version",
+      "kind": "method",
+      "signature": "version(self, section)",
+      "description": "",
+      "source_file": "lasio/las.py",
+      "source_line_start": 822,
+      "source_line_end": 823,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.well",
+      "kind": "method",
+      "signature": "well(self, section)",
+      "description": "",
+      "source_file": "lasio/las.py",
+      "source_line_start": 836,
+      "source_line_end": 837,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.las_version.version",
+      "kind": "function",
+      "signature": "version()",
+      "description": "",
+      "source_file": "lasio/las_version.py",
+      "source_line_start": 14,
+      "source_line_end": 56,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "deb36d367043cbf8da0f5b426f491fe08981f1e7",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_version.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "lasio.excel.ExcelConverter.generate_workbook",
+      "kind": "method",
+      "signature": "generate_workbook(self)",
+      "description": "Generate the Excel workbook object.",
+      "source_file": "lasio/excel.py",
+      "source_line_start": 36,
+      "source_line_end": 87,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "b6d24b413397ae92f48e6c093fc7a6fec596cc13",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/excel.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.excel.ExcelConverter.set_las",
+      "kind": "method",
+      "signature": "set_las(self, las)",
+      "description": "Set LASFile object.",
+      "source_file": "lasio/excel.py",
+      "source_line_start": 25,
+      "source_line_end": 34,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "b6d24b413397ae92f48e6c093fc7a6fec596cc13",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/excel.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.exceptions.LASUnknownUnitError",
+      "kind": "class",
+      "signature": "LASUnknownUnitError",
+      "description": "Error of unknown unit in LAS file.",
+      "source_file": "lasio/exceptions.py",
+      "source_line_start": 15,
+      "source_line_end": 19,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "111ee9748fea8c9cd62f93bce2ee365998afadd0",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/exceptions.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile",
+      "kind": "class",
+      "signature": "LASFile",
+      "description": "LAS file object.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 19,
+      "source_line_end": 1222,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.append_curve",
+      "kind": "method",
+      "signature": "append_curve(self, mnemonic, data, unit='', descr='', value='')",
+      "description": "Add a curve.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1135,
+      "source_line_end": 1148,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.append_curve_item",
+      "kind": "method",
+      "signature": "append_curve_item(self, curve_item)",
+      "description": "Add a CurveItem.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1104,
+      "source_line_end": 1111,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.delete_curve",
+      "kind": "method",
+      "signature": "delete_curve(self, mnemonic=None, ix=None)",
+      "description": "Delete a curve.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1167,
+      "source_line_end": 1179,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.depth_ft",
+      "kind": "method",
+      "signature": "depth_ft(self)",
+      "description": "Return the index as feet.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1085,
+      "source_line_end": 1094,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.depth_m",
+      "kind": "method",
+      "signature": "depth_m(self)",
+      "description": "Return the index as metres.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1073,
+      "source_line_end": 1082,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.get_curve",
+      "kind": "method",
+      "signature": "get_curve(self, mnemonic)",
+      "description": "Return CurveItem object.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 727,
+      "source_line_end": 739,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.insert_curve",
+      "kind": "method",
+      "signature": "insert_curve(self, ix, mnemonic, data, unit='', descr='', value='')",
+      "description": "Insert a curve.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1150,
+      "source_line_end": 1165,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.insert_curve_item",
+      "kind": "method",
+      "signature": "insert_curve_item(self, ix, curve_item)",
+      "description": "Insert a CurveItem.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1113,
+      "source_line_end": 1122,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.replace_curve_item",
+      "kind": "method",
+      "signature": "replace_curve_item(self, ix, curve_item)",
+      "description": "Replace a CurveItem.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1124,
+      "source_line_end": 1133,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.to_csv",
+      "kind": "method",
+      "signature": "to_csv(self, file_ref, mnemonics=True, units=True, units_loc='line', **kwargs)",
+      "description": "Export to a CSV file.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 647,
+      "source_line_end": 698,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.update_curve",
+      "kind": "method",
+      "signature": "update_curve(self, mnemonic=None, data=False, **kwargs)",
+      "description": "Update a curve.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1181,
+      "source_line_end": 1210,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.LASFile.values",
+      "kind": "method",
+      "signature": "values(self)",
+      "description": "Return data for each curve.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 794,
+      "source_line_end": 796,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las.Las",
+      "kind": "class",
+      "signature": "Las",
+      "description": "LAS file object.",
+      "source_file": "lasio/las.py",
+      "source_line_start": 1225,
+      "source_line_end": 1232,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "06414d375356bd200ad906eb0eaec97963c3f778",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las_items.CurveItem.API_code",
+      "kind": "method",
+      "signature": "API_code(self)",
+      "description": "Equivalent to the ``value`` attribute.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 172,
+      "source_line_end": 174,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las_items.HeaderItem.set_session_mnemonic_only",
+      "kind": "method",
+      "signature": "set_session_mnemonic_only(self, value)",
+      "description": "Set the mnemonic for session use.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 74,
+      "source_line_end": 81,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las_items.SectionItems.append",
+      "kind": "method",
+      "signature": "append(self, newitem)",
+      "description": "Append a new HeaderItem to the object.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 499,
+      "source_line_end": 502,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las_items.SectionItems.dictview",
+      "kind": "method",
+      "signature": "dictview(self)",
+      "description": "View of mnemonics and values as a dict.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 534,
+      "source_line_end": 541,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las_items.SectionItems.insert",
+      "kind": "method",
+      "signature": "insert(self, i, newitem)",
+      "description": "Insert a new HeaderItem to the object.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 504,
+      "source_line_end": 507,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las_items.SectionItems.set_item_value",
+      "kind": "method",
+      "signature": "set_item_value(self, key, value)",
+      "description": "Set the ``value`` attribute of an item.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 488,
+      "source_line_end": 497,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.las_items.SectionItems.values",
+      "kind": "method",
+      "signature": "values(self)",
+      "description": "Return HeaderItems in the section.",
+      "source_file": "lasio/las_items.py",
+      "source_line_start": 274,
+      "source_line_end": 276,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "3e77095fbd2db9c0d8be16c8e604b72944241c33",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/las_items.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.SectionParser",
+      "kind": "class",
+      "signature": "SectionParser",
+      "description": "Parse lines from header sections.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 712,
+      "source_line_end": 892,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.SectionParser.num",
+      "kind": "method",
+      "signature": "num(self, x, default=None)",
+      "description": "Attempt to parse a number.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 791,
+      "source_line_end": 822,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.define_line_splitter",
+      "kind": "function",
+      "signature": "define_line_splitter(provisional_delimiter)",
+      "description": "Define multiple line splitters",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 21,
+      "source_line_end": 51,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.find_sections_in_file",
+      "kind": "function",
+      "signature": "find_sections_in_file(file_obj)",
+      "description": "Find LAS sections in a file.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 238,
+      "source_line_end": 272,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.open_file",
+      "kind": "function",
+      "signature": "open_file(file_ref, **encoding_kwargs)",
+      "description": "Open a file if necessary.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 74,
+      "source_line_end": 103,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.open_with_codecs",
+      "kind": "function",
+      "signature": "open_with_codecs(filename, encoding=None, encoding_errors='replace', autodetect_encoding=True, autodetect_encoding_chars=4000)",
+      "description": "Read Unicode data from file.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 106,
+      "source_line_end": 180,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.read_data_section_iterative_normal_engine",
+      "kind": "function",
+      "signature": "read_data_section_iterative_normal_engine(file_obj, line_nos, regexp_subs, value_null_subs, ignore_data_comments, n_columns, dtypes, line_splitter)",
+      "description": "Read data section into memory.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 368,
+      "source_line_end": 490,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.read_data_section_iterative_numpy_engine",
+      "kind": "function",
+      "signature": "read_data_section_iterative_numpy_engine(file_obj, line_nos)",
+      "description": "Read data section into memory.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 517,
+      "source_line_end": 551,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.read_header_line",
+      "kind": "function",
+      "signature": "read_header_line(line, pattern=None, section_name=None)",
+      "description": "Read a line from a LAS header section.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 904,
+      "source_line_end": 947,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "lasio.reader.read_line",
+      "kind": "function",
+      "signature": "read_line(*args, **kwargs)",
+      "description": "Retained for backwards-compatibility.",
+      "source_file": "lasio/reader.py",
+      "source_line_start": 895,
+      "source_line_end": 901,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "source_blob_sha": "6d2d729cf8d6b6f6d00a582e0616ce8f0edaf0d2",
+      "source_url": "https://github.com/kinverarity1/lasio/blob/fbbe9dd64e0168e4ad02166e4cf2485e3d705602/lasio/reader.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    }
+  ],
+  "index_schema": 2,
+  "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+  "indexed_at": "2026-12-10T03:23:42.507208+00:00",
+  "refresh_status": "indexed",
+  "repository_license_spdx": "MIT",
+  "license_evidence": "github_repository_metadata_not_file_level",
+  "files_scanned": 11,
+  "scan_file_limit": 60
+}

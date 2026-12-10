@@ -1,0 +1,4103 @@
+{
+  "generated_at": "2026-12-10T03:23:39.687861+00:00",
+  "repository": "agilescientific/bruges",
+  "language": "Python",
+  "function_count": 215,
+  "functions": [
+    {
+      "name": "bruges.filters.wavelets.ormsby",
+      "kind": "function",
+      "signature": "ormsby(duration, dt, f, t=None, return_t=True, sym=True)",
+      "description": "The Ormsby wavelet requires four frequencies which together define a\ntrapezoid shape in the spectrum. The Ormsby wavelet has several sidelobes,\nunlike Ricker wavelets.",
+      "source_file": "bruges/filters/wavelets.py",
+      "source_line_start": 414,
+      "source_line_end": 469,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9da9bec51d5f4314bddada888a7e4ce4f748cc53",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/wavelets.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.zoeppritz",
+      "kind": "function",
+      "signature": "zoeppritz(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0)",
+      "description": "Returns the PP reflection coefficients from the Zoeppritz\nscattering matrix. Wraps zoeppritz_element().",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 362,
+      "source_line_end": 382,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "bruges.attribute.complex.instantaneous_amplitude",
+      "kind": "function",
+      "signature": "instantaneous_amplitude(traces)",
+      "description": "Compute instantaneous amplitude, also known as the envelope or\nreflection strength.",
+      "source_file": "bruges/attribute/complex.py",
+      "source_line_start": 11,
+      "source_line_end": 25,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "84929ba514c836977e86c3530429bef4836e2bb6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/complex.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.complex.instantaneous_frequency",
+      "kind": "function",
+      "signature": "instantaneous_frequency(traces, dt, kind='so', percentile_clip=99)",
+      "description": "Compute instantaneous frequency with a discrete approximation.",
+      "source_file": "bruges/attribute/complex.py",
+      "source_line_start": 114,
+      "source_line_end": 149,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "84929ba514c836977e86c3530429bef4836e2bb6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/complex.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.complex.instantaneous_phase",
+      "kind": "function",
+      "signature": "instantaneous_phase(traces)",
+      "description": "Compute the instantaneous phase of the data.",
+      "source_file": "bruges/attribute/complex.py",
+      "source_line_start": 48,
+      "source_line_end": 65,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "84929ba514c836977e86c3530429bef4836e2bb6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/complex.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.dipsteer.dipsteer",
+      "kind": "function",
+      "signature": "dipsteer(data, window_length, stepout, maxlag, overlap=1, dt=1, return_correlation=False)",
+      "description": "Calculates a dip field by finding the maximum correlation between\nadjacent traces.",
+      "source_file": "bruges/attribute/dipsteer.py",
+      "source_line_start": 13,
+      "source_line_end": 129,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "2f0dfc710ccff8cb5eb1c1a43da5ea509d7d407f",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/dipsteer.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.discontinuity.discontinuity",
+      "kind": "function",
+      "signature": "discontinuity(traces, duration, dt, step_out=1, kind='gst', sigma=1)",
+      "description": "Compute discontinuity for a seismic section using one of various methods.",
+      "source_file": "bruges/attribute/discontinuity.py",
+      "source_line_start": 92,
+      "source_line_end": 127,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9af1976d6b85beddd521c88b4bc2e32f7f92910e",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/discontinuity.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.discontinuity.gersztenkorn",
+      "kind": "function",
+      "signature": "gersztenkorn(traces)",
+      "description": "Gersztenkorn, A., and K. J. Marfurt, 1999, Eigenstructure‐based coherence\ncomputations as an aid to 3-D structural and stratigraphic mapping:\nGEOPHYSICS, 64, 1468-1479. doi:10.1190/1.1444651",
+      "source_file": "bruges/attribute/discontinuity.py",
+      "source_line_start": 36,
+      "source_line_end": 48,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9af1976d6b85beddd521c88b4bc2e32f7f92910e",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/discontinuity.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.discontinuity.gst_discontinuity",
+      "kind": "function",
+      "signature": "gst_discontinuity(seismic, window, sigma=1)",
+      "description": "Gradient structure tensor discontinuity.",
+      "source_file": "bruges/attribute/discontinuity.py",
+      "source_line_start": 80,
+      "source_line_end": 89,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9af1976d6b85beddd521c88b4bc2e32f7f92910e",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/discontinuity.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.discontinuity.marfurt",
+      "kind": "function",
+      "signature": "marfurt(traces)",
+      "description": "Marfurt, K., V. Sudhaker, A. Gersztenkorn, K. D. Crawford, and S. E. Nissen, 1999,\nCoherency calculations in the presence of structural dip: GEOPHYSICS, 64, 104-111.\ndoi:10.1190/1.1444508",
+      "source_file": "bruges/attribute/discontinuity.py",
+      "source_line_start": 22,
+      "source_line_end": 33,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9af1976d6b85beddd521c88b4bc2e32f7f92910e",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/discontinuity.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.discontinuity.moving_window",
+      "kind": "function",
+      "signature": "moving_window(traces, func, window)",
+      "description": "Helper function for multi-trace attribute generation.\nThis function applies a 3D function func to process a\nregion of shape `window` over a dataset `data`.",
+      "source_file": "bruges/attribute/discontinuity.py",
+      "source_line_start": 12,
+      "source_line_end": 19,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9af1976d6b85beddd521c88b4bc2e32f7f92910e",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/discontinuity.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.discontinuity.moving_window4d",
+      "kind": "function",
+      "signature": "moving_window4d(grad, window, func)",
+      "description": "Applies the given function *func* over a moving *window*, reducing \nthe input *grad* array from 4D to 3D.",
+      "source_file": "bruges/attribute/discontinuity.py",
+      "source_line_start": 59,
+      "source_line_end": 70,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9af1976d6b85beddd521c88b4bc2e32f7f92910e",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/discontinuity.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.energy.energy",
+      "kind": "function",
+      "signature": "energy(traces, duration, dt=1)",
+      "description": "Compute an mean-squared energy measurement on seismic data.",
+      "source_file": "bruges/attribute/energy.py",
+      "source_line_start": 11,
+      "source_line_end": 31,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "360b5789455756efb53fb98e87ba2a618f2804df",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/energy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.spectraldecomp.spectraldecomp",
+      "kind": "function",
+      "signature": "spectraldecomp(data, f=(0.1, 0.25, 0.4), window_length=32, dt=1, window_type='hann', overlap=1, normalize=False)",
+      "description": "Uses the STFT to decompose traces into normalized spectra. Only\nfrequencies defined by the user will be output. Using 3\nfrequencies will work for RGB color plots.",
+      "source_file": "bruges/attribute/spectraldecomp.py",
+      "source_line_start": 11,
+      "source_line_end": 79,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d58fc898426dd4ec8d6b2c79c50909b7f8676c12",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/spectraldecomp.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.spectrogram.spectrogram",
+      "kind": "function",
+      "signature": "spectrogram(data, window_length, dt=1.0, window_type='boxcar', overlap=0.5, normalize=False, zero_padding=0)",
+      "description": "Calculates a spectrogram using windowed STFTs.",
+      "source_file": "bruges/attribute/spectrogram.py",
+      "source_line_start": 15,
+      "source_line_end": 83,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "1ee6b10cc5a7eddb3260f8690f50d3bd9d968f1f",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/spectrogram.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.convolve.convolve",
+      "kind": "function",
+      "signature": "convolve(arr, v, axis=-1, verbose=False)",
+      "description": "Convolve n-dimensional arr with a 1D wavelet or 2D wavelet bank.",
+      "source_file": "bruges/filters/convolve.py",
+      "source_line_start": 11,
+      "source_line_end": 50,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9950db7ddd096b64e7ff05171abcf460d702a397",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/convolve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.filters.conservative",
+      "kind": "function",
+      "signature": "conservative(arr, size=5, supercon=False)",
+      "description": "Conservative, a nonlinear n-D despiking filter. Very conservative! Only\nchanges centre value if it is outside the range of all the other values\nin the kernel. Read http://subsurfwiki.org/wiki/Conservative_filter",
+      "source_file": "bruges/filters/filters.py",
+      "source_line_start": 194,
+      "source_line_end": 236,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "24ec6539169810261eda8d4e03d7af39d42f5b0d",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/filters.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.filters.kuwahara",
+      "kind": "function",
+      "signature": "kuwahara(arr, size=5)",
+      "description": "Kuwahara, a nonlinear 2D smoothing filter.\nhttp://subsurfwiki.org/wiki/Kuwahara_filter",
+      "source_file": "bruges/filters/filters.py",
+      "source_line_start": 150,
+      "source_line_end": 191,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "24ec6539169810261eda8d4e03d7af39d42f5b0d",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/filters.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.filters.mean",
+      "kind": "function",
+      "signature": "mean(arr, size=5)",
+      "description": "A linear n-D smoothing filter. Can be used as a moving average on 1D data.",
+      "source_file": "bruges/filters/filters.py",
+      "source_line_start": 17,
+      "source_line_end": 34,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "24ec6539169810261eda8d4e03d7af39d42f5b0d",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/filters.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.filters.median",
+      "kind": "function",
+      "signature": "median(arr, size=5)",
+      "description": "A nonlinear n-D edge-preserving smoothing filter.",
+      "source_file": "bruges/filters/filters.py",
+      "source_line_start": 57,
+      "source_line_end": 74,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "24ec6539169810261eda8d4e03d7af39d42f5b0d",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/filters.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.filters.mode",
+      "kind": "function",
+      "signature": "mode(arr, size=5, tie='smallest')",
+      "description": "A nonlinear n-D categorical smoothing filter. Use this to filter non-\ncontinuous variables, such as categorical integers, e.g. to label facies.",
+      "source_file": "bruges/filters/filters.py",
+      "source_line_start": 77,
+      "source_line_end": 107,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "24ec6539169810261eda8d4e03d7af39d42f5b0d",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/filters.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.filters.rms",
+      "kind": "function",
+      "signature": "rms(arr, size=5)",
+      "description": "A linear n-D smoothing filter. Can be used as a moving average on 1D data.",
+      "source_file": "bruges/filters/filters.py",
+      "source_line_start": 37,
+      "source_line_end": 54,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "24ec6539169810261eda8d4e03d7af39d42f5b0d",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/filters.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.filters.rotate_phase",
+      "kind": "function",
+      "signature": "rotate_phase(s, phi, degrees=False)",
+      "description": "Performs a phase rotation of wavelet or wavelet bank using:",
+      "source_file": "bruges/filters/filters.py",
+      "source_line_start": 239,
+      "source_line_end": 286,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "24ec6539169810261eda8d4e03d7af39d42f5b0d",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/filters.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.filters.snn",
+      "kind": "function",
+      "signature": "snn(arr, size=5, include=True)",
+      "description": "Symmetric nearest neighbour, a nonlinear 2D smoothing filter.\nhttp://subsurfwiki.org/wiki/Symmetric_nearest_neighbour_filter",
+      "source_file": "bruges/filters/filters.py",
+      "source_line_start": 110,
+      "source_line_end": 147,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "24ec6539169810261eda8d4e03d7af39d42f5b0d",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/filters.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.wavelets.berlage",
+      "kind": "function",
+      "signature": "berlage(duration, dt, f, n=2, alpha=180, phi=-np.pi / 2, t=None, return_t=True, sym=True)",
+      "description": "Generates a Berlage wavelet with a peak frequency f. Implements",
+      "source_file": "bruges/filters/wavelets.py",
+      "source_line_start": 547,
+      "source_line_end": 612,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9da9bec51d5f4314bddada888a7e4ce4f748cc53",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/wavelets.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.wavelets.cosine",
+      "kind": "function",
+      "signature": "cosine(duration, dt, f, t=None, return_t=True, taper='gaussian', sigma=None, sym=True)",
+      "description": "With the default Gaussian window, equivalent to a 'modified Morlet'\nalso sometimes called a 'Gabor' wavelet. The `bruges.filters.gabor`\nfunction returns a similar shape, but with a higher mean frequancy,\nsomewhere between a Ricker and a cosine (pure tone).",
+      "source_file": "bruges/filters/wavelets.py",
+      "source_line_start": 154,
+      "source_line_end": 202,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9da9bec51d5f4314bddada888a7e4ce4f748cc53",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/wavelets.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.wavelets.gabor",
+      "kind": "function",
+      "signature": "gabor(duration, dt, f, t=None, return_t=True, sym=True)",
+      "description": "Generates a Gabor wavelet with a peak frequency f0 at time t.",
+      "source_file": "bruges/filters/wavelets.py",
+      "source_line_start": 205,
+      "source_line_end": 239,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9da9bec51d5f4314bddada888a7e4ce4f748cc53",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/wavelets.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.wavelets.generalized",
+      "kind": "function",
+      "signature": "generalized(duration, dt, f, u=2, t=None, return_t=True, imag=False, sym=True)",
+      "description": "Wang's generalized wavelet, of which the Ricker is a special case where\nu = 2. The parameter u is the order of the time-domain derivative, which\ncan be a fractional derivative.",
+      "source_file": "bruges/filters/wavelets.py",
+      "source_line_start": 615,
+      "source_line_end": 702,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9da9bec51d5f4314bddada888a7e4ce4f748cc53",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/wavelets.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.wavelets.klauder",
+      "kind": "function",
+      "signature": "klauder(duration, dt, f, autocorrelate=True, t=None, return_t=True, taper='blackman', sym=True, **kwargs)",
+      "description": "By default, gives the autocorrelation of a linear frequency modulated\nwavelet (sweep). Uses scipy.signal.chirp, adding dimensions as necessary.",
+      "source_file": "bruges/filters/wavelets.py",
+      "source_line_start": 301,
+      "source_line_end": 391,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9da9bec51d5f4314bddada888a7e4ce4f748cc53",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/wavelets.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.wavelets.ormsby_fft",
+      "kind": "function",
+      "signature": "ormsby_fft(duration, dt, f, P=(0, 0), return_t=True, sym=True)",
+      "description": "Non-white Ormsby, with arbitary amplitudes.",
+      "source_file": "bruges/filters/wavelets.py",
+      "source_line_start": 491,
+      "source_line_end": 544,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9da9bec51d5f4314bddada888a7e4ce4f748cc53",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/wavelets.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.wavelets.ricker",
+      "kind": "function",
+      "signature": "ricker(duration, dt, f, t=None, return_t=True, sym=True)",
+      "description": "Also known as the mexican hat wavelet, models the function:",
+      "source_file": "bruges/filters/wavelets.py",
+      "source_line_start": 242,
+      "source_line_end": 298,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9da9bec51d5f4314bddada888a7e4ce4f748cc53",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/wavelets.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.wavelets.sinc",
+      "kind": "function",
+      "signature": "sinc(duration, dt, f, t=None, return_t=True, taper='blackman', sym=True)",
+      "description": "sinc function centered on t=0, with a dominant frequency of f Hz.",
+      "source_file": "bruges/filters/wavelets.py",
+      "source_line_start": 114,
+      "source_line_end": 151,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "9da9bec51d5f4314bddada888a7e4ce4f748cc53",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/wavelets.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.models.panel.interpolate",
+      "kind": "function",
+      "signature": "interpolate(*arrays, num=50, dists=None, kind='linear')",
+      "description": "Linear interpolation between 1D arrays of the same length.",
+      "source_file": "bruges/models/panel.py",
+      "source_line_start": 36,
+      "source_line_end": 66,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "472970d0711fffa085c6ee8d708388184015e9d1",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/models/panel.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.models.panel.panel",
+      "kind": "function",
+      "signature": "panel(*arrays, num=50, dists=None, order=0, kind='linear')",
+      "description": "Interpolate an arbitrary collection of 1D arrays.",
+      "source_file": "bruges/models/panel.py",
+      "source_line_start": 122,
+      "source_line_end": 147,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "472970d0711fffa085c6ee8d708388184015e9d1",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/models/panel.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.models.panel.reconcile",
+      "kind": "function",
+      "signature": "reconcile(*arrays, order=0)",
+      "description": "Make sure 1D arrays are the same length. If not, stretch them to match\nthe longest.",
+      "source_file": "bruges/models/panel.py",
+      "source_line_start": 6,
+      "source_line_end": 33,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "472970d0711fffa085c6ee8d708388184015e9d1",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/models/panel.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.models.panel.unreconcile",
+      "kind": "function",
+      "signature": "unreconcile(arr, sizes, dists=None, order=0)",
+      "description": "Opposite of reconcile. Restores the various profiles (the reference arrays,\ne.g. wells) to their original lengths.",
+      "source_file": "bruges/models/panel.py",
+      "source_line_start": 69,
+      "source_line_end": 119,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "472970d0711fffa085c6ee8d708388184015e9d1",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/models/panel.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.models.wedge.get_conforming",
+      "kind": "function",
+      "signature": "get_conforming(strat, thickness, conformance)",
+      "description": "Function to deal with top and bottom conforming wedges.",
+      "source_file": "bruges/models/wedge.py",
+      "source_line_start": 64,
+      "source_line_end": 83,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "867ad2eeb6d550cce54a8770e1275ba7cd79ba34",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/models/wedge.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.models.wedge.get_strat",
+      "kind": "function",
+      "signature": "get_strat(strat, thickness, kind='nearest', position=1, wedge=None, zoom_mode='nearest')",
+      "description": "Take a 'stratigraphy' (either an int, a tuple of ints, or a list-like of\nfloats) and expand or compress it to the required thickness.",
+      "source_file": "bruges/models/wedge.py",
+      "source_line_start": 22,
+      "source_line_end": 61,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "867ad2eeb6d550cce54a8770e1275ba7cd79ba34",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/models/wedge.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.models.wedge.get_subwedges",
+      "kind": "function",
+      "signature": "get_subwedges(target, breadth)",
+      "description": "For a binary target (the reference trace of a wedge),\ncreate the range of net:gross subwedges. We do this\nwith binary morphologies in the following way:",
+      "source_file": "bruges/models/wedge.py",
+      "source_line_start": 86,
+      "source_line_end": 151,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "867ad2eeb6d550cce54a8770e1275ba7cd79ba34",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/models/wedge.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.models.wedge.pad_func",
+      "kind": "function",
+      "signature": "pad_func(before, after)",
+      "description": "Padding function. Operates on vector *in place*, per the np.pad\ndocumentation.",
+      "source_file": "bruges/models/wedge.py",
+      "source_line_start": 10,
+      "source_line_end": 19,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "867ad2eeb6d550cce54a8770e1275ba7cd79ba34",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/models/wedge.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.noise.noise.noise_db",
+      "kind": "function",
+      "signature": "noise_db(a, snr)",
+      "description": "Takes an array of seismic amplitudes and SNR in dB.",
+      "source_file": "bruges/noise/noise.py",
+      "source_line_start": 13,
+      "source_line_end": 37,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "b18277aeedbe2dadc5d117e1cccd0c5157da531f",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/noise/noise.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.petrophysics.petrophysics.archie_sw",
+      "kind": "function",
+      "signature": "archie_sw(phi, rw, rt, a=1, m=2, n=2)",
+      "description": "Computes Archie water (fluid) saturation\nArgs:\n    a   (float): Cementation exponet, generally 1, \n          can range from ~0.5 to ~4 (empirical)\n    m   (float): Cementation factor, commonly 2,\n          decreases with more clay content (empirical)\n    n   (float): Saturation exponet, commonly 2,\n          generally ranges from 1.5 to 2.5 (empirical)\n    rw  (float): Formation water (fluid) resistivity in ohmm\n    rt  (float): Formation resistivity in ohmm\n    phi (float): porosity, ranging fr",
+      "source_file": "bruges/petrophysics/petrophysics.py",
+      "source_line_start": 203,
+      "source_line_end": 221,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "16101323193db186fe2973e0ddeb85981ea55e61",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/petrophysics/petrophysics.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.petrophysics.petrophysics.density_to_porosity",
+      "kind": "function",
+      "signature": "density_to_porosity(rho, rho_matrix, rho_fluid)",
+      "description": "Get density from a porosity log. Typical values:",
+      "source_file": "bruges/petrophysics/petrophysics.py",
+      "source_line_start": 86,
+      "source_line_end": 109,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "16101323193db186fe2973e0ddeb85981ea55e61",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/petrophysics/petrophysics.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.petrophysics.petrophysics.error_flag",
+      "kind": "function",
+      "signature": "error_flag(pred, actual, dev=1.0, method=1)",
+      "description": "Calculate the difference between a predicted and an actual curve \nand return a log flagging large differences based on a user-defined distance \n(in standard deviation units) from the mean difference",
+      "source_file": "bruges/petrophysics/petrophysics.py",
+      "source_line_start": 147,
+      "source_line_end": 180,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "16101323193db186fe2973e0ddeb85981ea55e61",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/petrophysics/petrophysics.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.petrophysics.petrophysics.gardner",
+      "kind": "function",
+      "signature": "gardner(vp, alpha=310, beta=0.25, fps=False)",
+      "description": "Computes Gardner's density prediction from P-wave velocity.",
+      "source_file": "bruges/petrophysics/petrophysics.py",
+      "source_line_start": 14,
+      "source_line_end": 30,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "16101323193db186fe2973e0ddeb85981ea55e61",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/petrophysics/petrophysics.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.petrophysics.petrophysics.gardner_param",
+      "kind": "function",
+      "signature": "gardner_param(vp, rhob)",
+      "description": "Finds optimal alpha and beta parameters for the gardner",
+      "source_file": "bruges/petrophysics/petrophysics.py",
+      "source_line_start": 129,
+      "source_line_end": 144,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "16101323193db186fe2973e0ddeb85981ea55e61",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/petrophysics/petrophysics.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.petrophysics.petrophysics.inverse_gardner",
+      "kind": "function",
+      "signature": "inverse_gardner(rho, alpha=310, beta=0.25, fps=False)",
+      "description": "Computes Gardner's density prediction from P-wave velocity.",
+      "source_file": "bruges/petrophysics/petrophysics.py",
+      "source_line_start": 33,
+      "source_line_end": 51,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "16101323193db186fe2973e0ddeb85981ea55e61",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/petrophysics/petrophysics.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.petrophysics.petrophysics.optimize_inverse_gardner",
+      "kind": "function",
+      "signature": "optimize_inverse_gardner(rho, alpha, beta)",
+      "description": "Wrapper function to pass inverse_gardner to scipy.curve_fit\nto get optimal alpha and beta parameters",
+      "source_file": "bruges/petrophysics/petrophysics.py",
+      "source_line_start": 183,
+      "source_line_end": 200,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "16101323193db186fe2973e0ddeb85981ea55e61",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/petrophysics/petrophysics.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.petrophysics.petrophysics.porosity_to_density",
+      "kind": "function",
+      "signature": "porosity_to_density(phi, rho_matrix, rho_fluid)",
+      "description": "Get density from a porosity log. Typical values:",
+      "source_file": "bruges/petrophysics/petrophysics.py",
+      "source_line_start": 60,
+      "source_line_end": 83,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "16101323193db186fe2973e0ddeb85981ea55e61",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/petrophysics/petrophysics.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.petrophysics.petrophysics.slowness_to_velocity",
+      "kind": "function",
+      "signature": "slowness_to_velocity(slowness)",
+      "description": "Convert a slowness log in µs per unit depth, to velocity in unit depth\nper second.",
+      "source_file": "bruges/petrophysics/petrophysics.py",
+      "source_line_start": 112,
+      "source_line_end": 123,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "16101323193db186fe2973e0ddeb85981ea55e61",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/petrophysics/petrophysics.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.acoustic_reflectivity",
+      "kind": "function",
+      "signature": "acoustic_reflectivity(vp=None, rho=None, axis=0, mode='same')",
+      "description": "The acoustic reflectivity, given Vp and RHOB logs. You can also pass\neither `vp` or `rho` and get velocity or density reflectivity; if you only\nhave an impedance log or dataset, pass it as `vp`.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 62,
+      "source_line_end": 108,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.akirichards",
+      "kind": "function",
+      "signature": "akirichards(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0, terms=False)",
+      "description": "The Aki-Richards approximation to the reflectivity.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 439,
+      "source_line_end": 497,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.akirichards_alt",
+      "kind": "function",
+      "signature": "akirichards_alt(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0, terms=False)",
+      "description": "This is another formulation of the Aki-Richards solution.\nSee http://subsurfwiki.org/wiki/Aki-Richards_equation",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 502,
+      "source_line_end": 549,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.blangy",
+      "kind": "function",
+      "signature": "blangy(vp1, vs1, rho1, vp2, vs2, rho2, d1=0, e1=0, d2=0, e2=0, theta1=0)",
+      "description": "Implements the Blangy equation with the same interface as the other\nreflectivity equations. Wraps bruges.anisotropy.blangy(), which you may\nprefer to use directly.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 830,
+      "source_line_end": 857,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.bortfeld",
+      "kind": "function",
+      "signature": "bortfeld(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0, terms=False)",
+      "description": "Compute Bortfeld approximation with three terms.\nhttp://sepwww.stanford.edu/public/docs/sep111/marie2/paper_html/node2.html\nReal numbers only.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 687,
+      "source_line_end": 735,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.bortfeld2",
+      "kind": "function",
+      "signature": "bortfeld2(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0, terms=False)",
+      "description": "The 2-term Bortfeld approximation for ava analysis. Wraps `shuey()`.\nDeprecated, use `bortfeld()` instead.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 739,
+      "source_line_end": 772,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.fatti",
+      "kind": "function",
+      "signature": "fatti(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0, terms=False)",
+      "description": "Compute reflectivities with Fatti's formulation of the Aki-Richards\nequation, which does not account for the critical angle. See Fatti et al.\n(1994), Geophysics 59 (9). Real numbers only.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 554,
+      "source_line_end": 601,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.hilterman",
+      "kind": "function",
+      "signature": "hilterman(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0, terms=False)",
+      "description": "Not recommended, only seems to match Zoeppritz to about 10 deg.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 782,
+      "source_line_end": 827,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.preprocess",
+      "kind": "function",
+      "signature": "preprocess(func)",
+      "description": "Decorator to preprocess arguments for the reflectivity equations.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 234,
+      "source_line_end": 261,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.reflection_phase",
+      "kind": "function",
+      "signature": "reflection_phase(reflectivity)",
+      "description": "Compute the phase of the reflectivity. Returns an array (or float) of\nthe phase, in positive multiples of 180 deg or pi rad. So 1 is opposite\nphase. A value of 1.1 would be +1.1         imes \\pi rad.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 44,
+      "source_line_end": 59,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.reflectivity",
+      "kind": "function",
+      "signature": "reflectivity(vp, vs, rho, theta=0, method='zoeppritz_rpp', axis=0, mode='same')",
+      "description": "Offset reflectivity, given Vp, Vs, rho, and offset.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 111,
+      "source_line_end": 203,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.scattering_matrix",
+      "kind": "function",
+      "signature": "scattering_matrix(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0)",
+      "description": "Full Zoeppritz solution, considered the definitive solution.\nCalculates the angle dependent p-wave reflectivity of an interface\nbetween two mediums.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 266,
+      "source_line_end": 324,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.shuey",
+      "kind": "function",
+      "signature": "shuey(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0, terms=False, return_gradient=False)",
+      "description": "Compute Shuey approximation with 3 terms.\nhttp://subsurfwiki.org/wiki/Shuey_equation",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 606,
+      "source_line_end": 663,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.shuey2",
+      "kind": "function",
+      "signature": "shuey2(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0)",
+      "description": "Compute Shuey approximation with 2 terms. Wraps `shuey()`. Deprecated,\nuse `shuey()` instead.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 667,
+      "source_line_end": 673,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.shuey3",
+      "kind": "function",
+      "signature": "shuey3(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0, terms=False)",
+      "description": "Compute Shuey approximation with 3 terms. Wraps `shuey()`. Deprecated,\nuse `shuey()` instead.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 677,
+      "source_line_end": 682,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.vectorize",
+      "kind": "function",
+      "signature": "vectorize(func)",
+      "description": "Decorator to make sure the inputs are arrays. We also add a dimension\nto theta to make the functions work in an 'outer product' way.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 206,
+      "source_line_end": 231,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.zoeppritz_element",
+      "kind": "function",
+      "signature": "zoeppritz_element(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0, element='PdPu')",
+      "description": "Returns any mode reflection coefficients from the Zoeppritz\nscattering matrix. Pass in the mode as element, e.g. 'PdSu' for PS.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 327,
+      "source_line_end": 359,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.anisotropy.backus",
+      "kind": "function",
+      "signature": "backus(vp, vs, rho, lb, dz)",
+      "description": "Backus averaging. Using Liner's algorithm (2014; see Notes).",
+      "source_file": "bruges/rockphysics/anisotropy.py",
+      "source_line_start": 80,
+      "source_line_end": 109,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d610b9c72a8bb98c9e1ea5d784a91e445f15d03b",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/anisotropy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.anisotropy.backus_parameters",
+      "kind": "function",
+      "signature": "backus_parameters(vp, vs, rho, lb, dz)",
+      "description": "Intermediate parameters for Backus averaging. This is expected to be a\nprivate function. You probably want backus() and not this.",
+      "source_file": "bruges/rockphysics/anisotropy.py",
+      "source_line_start": 20,
+      "source_line_end": 57,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d610b9c72a8bb98c9e1ea5d784a91e445f15d03b",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/anisotropy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.anisotropy.backus_quality_factor",
+      "kind": "function",
+      "signature": "backus_quality_factor(vp, vs, rho, lb, dz)",
+      "description": "Compute Qp and Qs from Liner (2014) equation 10.",
+      "source_file": "bruges/rockphysics/anisotropy.py",
+      "source_line_start": 112,
+      "source_line_end": 135,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d610b9c72a8bb98c9e1ea5d784a91e445f15d03b",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/anisotropy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.anisotropy.blangy",
+      "kind": "function",
+      "signature": "blangy(vp1, vs1, rho1, d1, e1, vp0, vs0, rho0, d0, e0, theta)",
+      "description": "Blangy, JP, 1994, AVO in transversely isotropic media-An overview.\nGeophysics 59 (5), 775-781. DOI: 10.1190/1.1443635",
+      "source_file": "bruges/rockphysics/anisotropy.py",
+      "source_line_start": 173,
+      "source_line_end": 241,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d610b9c72a8bb98c9e1ea5d784a91e445f15d03b",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/anisotropy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.anisotropy.crack_density",
+      "kind": "function",
+      "signature": "crack_density(porosity, aspect)",
+      "description": "Returns crack density from porosity and aspect ratio, phi and alpha\nrespectively in the unnumbered equation between 15.40 and 15.41 in\nDvorkin et al. 2014.",
+      "source_file": "bruges/rockphysics/anisotropy.py",
+      "source_line_start": 292,
+      "source_line_end": 308,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d610b9c72a8bb98c9e1ea5d784a91e445f15d03b",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/anisotropy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.anisotropy.dispersion_parameter",
+      "kind": "function",
+      "signature": "dispersion_parameter(qp)",
+      "description": "Kjartansson (1979). Journal of Geophysical Research, 84 (B9),\n4737-4748. DOI: 10.1029/JB084iB09p04737.",
+      "source_file": "bruges/rockphysics/anisotropy.py",
+      "source_line_start": 165,
+      "source_line_end": 170,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d610b9c72a8bb98c9e1ea5d784a91e445f15d03b",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/anisotropy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.anisotropy.hudson_delta_G",
+      "kind": "function",
+      "signature": "hudson_delta_G(porosity, aspect, mu, lam=None, pmod=None)",
+      "description": "The approximate reduction in shear modulus G (or mu) in the direction\nnormal to a set of aligned cracks. Eqn 15.42 in Dvorkin et al (2014).",
+      "source_file": "bruges/rockphysics/anisotropy.py",
+      "source_line_start": 333,
+      "source_line_end": 352,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d610b9c72a8bb98c9e1ea5d784a91e445f15d03b",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/anisotropy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.anisotropy.hudson_delta_M",
+      "kind": "function",
+      "signature": "hudson_delta_M(porosity, aspect, mu, lam=None, pmod=None)",
+      "description": "The approximate reduction in compressional modulus M in the direction\nnormal to a set of aligned cracks. Eqn 15.40 in Dvorkin et al (2014).",
+      "source_file": "bruges/rockphysics/anisotropy.py",
+      "source_line_start": 311,
+      "source_line_end": 330,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d610b9c72a8bb98c9e1ea5d784a91e445f15d03b",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/anisotropy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.anisotropy.hudson_inverse_Q_ratio",
+      "kind": "function",
+      "signature": "hudson_inverse_Q_ratio(mu=None, pmod=None, pr=None, vp=None, vs=None, aligned=True)",
+      "description": "Dvorkin et al. (2014), Eq 15.44 (aligned) and 15.48 (not aligned). You must\nprovide one of the following: `pr`, or `vp` and `vs`, or `mu` and `pmod`.",
+      "source_file": "bruges/rockphysics/anisotropy.py",
+      "source_line_start": 376,
+      "source_line_end": 412,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d610b9c72a8bb98c9e1ea5d784a91e445f15d03b",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/anisotropy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.anisotropy.hudson_quality_factor",
+      "kind": "function",
+      "signature": "hudson_quality_factor(porosity, aspect, mu, lam=None, pmod=None)",
+      "description": "Returns Q_p and Q_s for cracked media. Equations 15.41 and 15.43 in\nDvorkin et al. (2014).",
+      "source_file": "bruges/rockphysics/anisotropy.py",
+      "source_line_start": 355,
+      "source_line_end": 373,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d610b9c72a8bb98c9e1ea5d784a91e445f15d03b",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/anisotropy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.anisotropy.ruger",
+      "kind": "function",
+      "signature": "ruger(vp1, vs1, rho1, d1, e1, vp2, vs2, rho2, d2, e2, theta)",
+      "description": "Coded by Alessandro Amato del Monte and (c) 2016 by him\nhttps://github.com/aadm/avo_explorer/blob/master/avo_explorer_v2.ipynb",
+      "source_file": "bruges/rockphysics/anisotropy.py",
+      "source_line_start": 244,
+      "source_line_end": 289,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d610b9c72a8bb98c9e1ea5d784a91e445f15d03b",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/anisotropy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.anisotropy.thomsen_parameters",
+      "kind": "function",
+      "signature": "thomsen_parameters(vp, vs, rho, lb, dz)",
+      "description": "Liner, C, and T Fei (2006). Layer-induced seismic anisotropy from\nfull-wave sonic logs: Theory, application, and validation.\nGeophysics 71 (6), p D183–D190. DOI:10.1190/1.2356997",
+      "source_file": "bruges/rockphysics/anisotropy.py",
+      "source_line_start": 138,
+      "source_line_end": 162,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d610b9c72a8bb98c9e1ea5d784a91e445f15d03b",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/anisotropy.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.bounds.hashin_shtrikman",
+      "kind": "function",
+      "signature": "hashin_shtrikman(f, k, mu, modulus='bulk')",
+      "description": "Hashin-Shtrikman bounds for a mixture of two constituents.\nThe best bounds for an isotropic elastic mixture, which give\nthe narrowest possible range of elastic modulus without\nspecifying anything about the geometries of the constituents.",
+      "source_file": "bruges/rockphysics/bounds.py",
+      "source_line_start": 82,
+      "source_line_end": 128,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "e9524941fe4d17f057210295b3c2cc3c86e5de02",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/bounds.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.bounds.hill_average",
+      "kind": "function",
+      "signature": "hill_average(f, m)",
+      "description": "The Hill average effective elastic modulus, mh of a\nmixture of N material phases. This is defined as the simple\naverage of the Reuss (lower) and Voigt (upper) bounds.",
+      "source_file": "bruges/rockphysics/bounds.py",
+      "source_line_start": 62,
+      "source_line_end": 79,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "e9524941fe4d17f057210295b3c2cc3c86e5de02",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/bounds.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.bounds.reuss_bound",
+      "kind": "function",
+      "signature": "reuss_bound(f, m)",
+      "description": "The lower bound on the effective elastic modulus of a\nmixture of N material phases. This is defined at the harmonic\naverage of the constituents. Same as Wood's equation for homogeneous mixed fluids.",
+      "source_file": "bruges/rockphysics/bounds.py",
+      "source_line_start": 37,
+      "source_line_end": 59,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "e9524941fe4d17f057210295b3c2cc3c86e5de02",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/bounds.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.bounds.voigt_bound",
+      "kind": "function",
+      "signature": "voigt_bound(f, m)",
+      "description": "The upper bound on the effective elastic modulus, mv of a\nmixture of N material phases. This is defined at the arithmetic\naverage of the constituents.",
+      "source_file": "bruges/rockphysics/bounds.py",
+      "source_line_start": 11,
+      "source_line_end": 34,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "e9524941fe4d17f057210295b3c2cc3c86e5de02",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/bounds.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.elastic.elastic_impedance",
+      "kind": "function",
+      "signature": "elastic_impedance(vp, vs, rho, theta1, k=None, normalize=False, constants=None, use_sin=False, rho_term=False)",
+      "description": "Returns the elastic impedance as defined by Connolly, 1999; we are using\nthe formulation reported in Whitcombe et al. (2001). Inputs should be\nshape m x 1, angles should be n x 1. The result will be m x n.",
+      "source_file": "bruges/rockphysics/elastic.py",
+      "source_line_start": 10,
+      "source_line_end": 79,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "f1d135afb43bb0546af7b0a70c28f36cb13146b4",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/elastic.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluids.rho_brine",
+      "kind": "function",
+      "signature": "rho_brine(temperature, pressure, salinity)",
+      "description": "The density of NaCl brine, given temperature, pressure, and salinity.\nThe density of pure water is computed from rho_water(). Implements\nequation 27b from Batzle and Wang (1992).",
+      "source_file": "bruges/rockphysics/fluids.py",
+      "source_line_start": 42,
+      "source_line_end": 67,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "7be81f6f28e9831fb34223b30bb85575325464e1",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluids.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluids.rho_gas",
+      "kind": "function",
+      "signature": "rho_gas(temperature, pressure, molecular_weight)",
+      "description": "Gas density, given temperature (in deg C), pressure (in Pa), and molecular\nweight.",
+      "source_file": "bruges/rockphysics/fluids.py",
+      "source_line_start": 70,
+      "source_line_end": 88,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "7be81f6f28e9831fb34223b30bb85575325464e1",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluids.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluids.rho_water",
+      "kind": "function",
+      "signature": "rho_water(temperature, pressure)",
+      "description": "The density of pure water, as a function of temperature and pressure.\nImplements equation 27a from Batzle and Wang (1992).",
+      "source_file": "bruges/rockphysics/fluids.py",
+      "source_line_start": 19,
+      "source_line_end": 39,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "7be81f6f28e9831fb34223b30bb85575325464e1",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluids.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluids.v_brine",
+      "kind": "function",
+      "signature": "v_brine(temperature, pressure, salinity)",
+      "description": "The acoustic velocity of brine, as a function of temperature (deg C),\npressure (Pa), and salinity (weight fraction). Implements equation 29\nfrom Batzle and Wang (1992).",
+      "source_file": "bruges/rockphysics/fluids.py",
+      "source_line_start": 118,
+      "source_line_end": 147,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "7be81f6f28e9831fb34223b30bb85575325464e1",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluids.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluids.v_water",
+      "kind": "function",
+      "signature": "v_water(temperature, pressure)",
+      "description": "The acoustic velocity of pure water, as a function of temperature\nand pressure. Implements equation 28 from Batzle and Wang (1992), using\nthe coefficients in Table 1.",
+      "source_file": "bruges/rockphysics/fluids.py",
+      "source_line_start": 91,
+      "source_line_end": 115,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "7be81f6f28e9831fb34223b30bb85575325464e1",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluids.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluids.wood",
+      "kind": "function",
+      "signature": "wood(Kf1, Kf2, Sf1)",
+      "description": "Wood's equation, per equation 35b in Batzle and Wang (1992).",
+      "source_file": "bruges/rockphysics/fluids.py",
+      "source_line_start": 12,
+      "source_line_end": 16,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "7be81f6f28e9831fb34223b30bb85575325464e1",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluids.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluidsub.avseth_fluidsub",
+      "kind": "function",
+      "signature": "avseth_fluidsub(vp, vs, rho, phi, rhof1, rhof2, kmin, kf1, kf2)",
+      "description": "Naive fluid substitution from Avseth et al, section 1.3.1. Bulk modulus of\nfluid 1 and fluid 2 are already known, and the bulk modulus of the dry\nframe, Kmin, is known. Use SI units.",
+      "source_file": "bruges/rockphysics/fluidsub.py",
+      "source_line_start": 135,
+      "source_line_end": 174,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "c627b49e8d3fc8656fcf2a63038f9bc69e382b30",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluidsub.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluidsub.avseth_gassmann",
+      "kind": "function",
+      "signature": "avseth_gassmann(ksat1, kf1, kf2, k0, phi)",
+      "description": "Applies the inverse Gassmann's equation to calculate the rock bulk modulus\nsaturated with fluid with bulk modulus. Requires as inputs the insitu\nfluid bulk modulus, the insitu saturated rock bulk modulus, the mineral\nmatrix bulk modulus and the porosity.",
+      "source_file": "bruges/rockphysics/fluidsub.py",
+      "source_line_start": 30,
+      "source_line_end": 53,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "c627b49e8d3fc8656fcf2a63038f9bc69e382b30",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluidsub.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluidsub.rhogas",
+      "kind": "function",
+      "signature": "rhogas(gravity, temp, pressure)",
+      "description": "From http://www.spgindia.org/geohorizon/jan_2006/dhananjay_paper.pdf",
+      "source_file": "bruges/rockphysics/fluidsub.py",
+      "source_line_start": 103,
+      "source_line_end": 121,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "c627b49e8d3fc8656fcf2a63038f9bc69e382b30",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluidsub.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluidsub.smith_fluidsub",
+      "kind": "function",
+      "signature": "smith_fluidsub(vp, vs, rho, phi, rhow, rhohc, sw, swnew, kw, khc, kclay, kqtz, vclay, rhownew=None, rhohcnew=None, kwnew=None, khcnew=None)",
+      "description": "Naive fluid substitution from Smith et al. 2003. No pressure/temperature\ncorrection. Only works for SI units right now.",
+      "source_file": "bruges/rockphysics/fluidsub.py",
+      "source_line_start": 177,
+      "source_line_end": 269,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "c627b49e8d3fc8656fcf2a63038f9bc69e382b30",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluidsub.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluidsub.smith_gassmann",
+      "kind": "function",
+      "signature": "smith_gassmann(kdry, k0, kf, phi)",
+      "description": "Applies the direct Gassmann's equation to calculate the saturated rock\nbulk modulus from porosity and the dry-rock, mineral and fluid bulk moduli.",
+      "source_file": "bruges/rockphysics/fluidsub.py",
+      "source_line_start": 56,
+      "source_line_end": 75,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "c627b49e8d3fc8656fcf2a63038f9bc69e382b30",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluidsub.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluidsub.vels",
+      "kind": "function",
+      "signature": "vels(Kdry, Gdry, K0, D0, Kf, Df, phi)",
+      "description": "Calculate velocities and densities of saturated rock via Gassmann equation.\nProvide all quantities in SI units.",
+      "source_file": "bruges/rockphysics/fluidsub.py",
+      "source_line_start": 272,
+      "source_line_end": 303,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "c627b49e8d3fc8656fcf2a63038f9bc69e382b30",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluidsub.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluidsub.vrh",
+      "kind": "function",
+      "signature": "vrh(kclay, kqtz, vclay)",
+      "description": "Voigt-Reuss-Hill average to find Kmatrix from clay and qtz components.\nWorks for any two components, they don't have to be clay and quartz.",
+      "source_file": "bruges/rockphysics/fluidsub.py",
+      "source_line_start": 78,
+      "source_line_end": 100,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "c627b49e8d3fc8656fcf2a63038f9bc69e382b30",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluidsub.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.moduli.bulk",
+      "kind": "function",
+      "signature": "bulk(vp=None, vs=None, rho=None, mu=None, lam=None, youngs=None, pr=None, pmod=None)",
+      "description": "Computes bulk modulus given either Vp, Vs, and rho, or\nany two elastic moduli (e.g. lambda and mu, or Young's\nand P moduli). SI units only.",
+      "source_file": "bruges/rockphysics/moduli.py",
+      "source_line_start": 57,
+      "source_line_end": 100,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d79365bf99f60628b291ef5c8ef88f5425c70ad5",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/moduli.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.moduli.lam",
+      "kind": "function",
+      "signature": "lam(vp=None, vs=None, rho=None, pr=None, mu=None, youngs=None, bulk=None, pmod=None)",
+      "description": "Computes lambda given either Vp, Vs, and rho, or\nany two elastic moduli (e.g. bulk and mu, or Young's\nand P moduli). SI units only.",
+      "source_file": "bruges/rockphysics/moduli.py",
+      "source_line_start": 195,
+      "source_line_end": 231,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d79365bf99f60628b291ef5c8ef88f5425c70ad5",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/moduli.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.moduli.moduli_dict",
+      "kind": "function",
+      "signature": "moduli_dict(vp, vs, rho)",
+      "description": "Computes elastic moduli given Vp, Vs, and rho. SI units only.",
+      "source_file": "bruges/rockphysics/moduli.py",
+      "source_line_start": 349,
+      "source_line_end": 370,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d79365bf99f60628b291ef5c8ef88f5425c70ad5",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/moduli.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.moduli.mu",
+      "kind": "function",
+      "signature": "mu(vp=None, vs=None, rho=None, pr=None, lam=None, youngs=None, bulk=None, pmod=None)",
+      "description": "Computes shear modulus given either Vp, Vs, and rho, or\nany two elastic moduli (e.g. lambda and bulk, or Young's\nand P moduli). SI units only.",
+      "source_file": "bruges/rockphysics/moduli.py",
+      "source_line_start": 149,
+      "source_line_end": 192,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d79365bf99f60628b291ef5c8ef88f5425c70ad5",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/moduli.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.moduli.pmod",
+      "kind": "function",
+      "signature": "pmod(vp=None, vs=None, rho=None, pr=None, mu=None, lam=None, youngs=None, bulk=None)",
+      "description": "Computes P-wave modulus given either Vp, Vs, and rho, or\nany two elastic moduli (e.g. lambda and mu, or Young's\nand bulk moduli). SI units only.",
+      "source_file": "bruges/rockphysics/moduli.py",
+      "source_line_start": 234,
+      "source_line_end": 289,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d79365bf99f60628b291ef5c8ef88f5425c70ad5",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/moduli.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.moduli.pr",
+      "kind": "function",
+      "signature": "pr(vp=None, vs=None, rho=None, mu=None, lam=None, youngs=None, bulk=None, pmod=None)",
+      "description": "Computes Poisson ratio given either Vp, Vs, and rho, or\nany two elastic moduli (e.g. lambda and mu, or Young's\nand P moduli). SI units only.",
+      "source_file": "bruges/rockphysics/moduli.py",
+      "source_line_start": 103,
+      "source_line_end": 146,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d79365bf99f60628b291ef5c8ef88f5425c70ad5",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/moduli.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.moduli.vp",
+      "kind": "function",
+      "signature": "vp(youngs=None, vs=None, rho=None, mu=None, lam=None, bulk=None, pr=None, pmod=None)",
+      "description": "Computes Vp given bulk density and any two elastic moduli\n(e.g. lambda and mu, or Young's and P moduli). SI units only.",
+      "source_file": "bruges/rockphysics/moduli.py",
+      "source_line_start": 292,
+      "source_line_end": 327,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d79365bf99f60628b291ef5c8ef88f5425c70ad5",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/moduli.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.moduli.vs",
+      "kind": "function",
+      "signature": "vs(youngs=None, vp=None, rho=None, mu=None, lam=None, bulk=None, pr=None, pmod=None)",
+      "description": "Computes Vs given bulk density and shear modulus. SI units only.",
+      "source_file": "bruges/rockphysics/moduli.py",
+      "source_line_start": 330,
+      "source_line_end": 346,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d79365bf99f60628b291ef5c8ef88f5425c70ad5",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/moduli.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.moduli.youngs",
+      "kind": "function",
+      "signature": "youngs(vp=None, vs=None, rho=None, mu=None, lam=None, bulk=None, pr=None, pmod=None)",
+      "description": "Computes Young's modulus given either Vp, Vs, and rho, or\nany two elastic moduli (e.g. lambda and mu, or bulk and P\nmoduli). SI units only.",
+      "source_file": "bruges/rockphysics/moduli.py",
+      "source_line_start": 18,
+      "source_line_end": 54,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "d79365bf99f60628b291ef5c8ef88f5425c70ad5",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/moduli.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rockphysicsmodels.constant_cement",
+      "kind": "function",
+      "signature": "constant_cement(K0, G0, phi, phi_cem=0.38, phi_c=0.4, Cn=8.6, Kc=37, Gc=45, scheme=2)",
+      "description": "Constant cement model, Avseth et al. (2000).\nThis model describes the elastic behaviour (K=bulk and G=shear moduli)\nof high porosity dry sand with a certain initial cementation\nby interpolating with the lower Hashin-Shtrikman bound\nthe two end members at zero porosity and critical porosity.\nThe zero porosity end member has K and G equal to mineral.\nThe high porosity end member has K and G given by the Contact Cement model.\nIt is assumed that the porosity reduction is due to\nnon-cementing materia",
+      "source_file": "bruges/rockphysics/rockphysicsmodels.py",
+      "source_line_start": 242,
+      "source_line_end": 301,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "99d77835e3cb7bbea987f3442087904524afc112",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rockphysicsmodels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rockphysicsmodels.contact_cement",
+      "kind": "function",
+      "signature": "contact_cement(K0, G0, phi, phi_c=0.4, Cn=8.6, Kc=37, Gc=45, scheme=2)",
+      "description": "Contact cement or cemented sand model,.\nThis model describes the elastic behaviour (K=bulk and G=shear moduli)\nof dry sand where cement is deposited at grain contacts.\nThe cement properties can be modified as well as the type of \ncementation scheme.",
+      "source_file": "bruges/rockphysics/rockphysicsmodels.py",
+      "source_line_start": 180,
+      "source_line_end": 239,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "99d77835e3cb7bbea987f3442087904524afc112",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rockphysicsmodels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rockphysicsmodels.critical_porosity",
+      "kind": "function",
+      "signature": "critical_porosity(K0, G0, phi, phi_c=0.4)",
+      "description": "Critical porosity model.\nThis model describes the elastic behaviour (K=bulk and G=shear moduli)\nof dry sand for porosities below the critical porosity (phi_c).\nAbove phi_c, the fluid phase is load-bearing, below phi_c the\nsolid phase (mineral grains) is load-bearing.\nThe equations here describe the variation of K and G\nfor porosities below phi_c as straight lines.\nCritical porosity is usually 0.4 for sandstone,\n0.7 for chalk, 0.02-0.03 for granites.",
+      "source_file": "bruges/rockphysics/rockphysicsmodels.py",
+      "source_line_start": 15,
+      "source_line_end": 47,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "99d77835e3cb7bbea987f3442087904524afc112",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rockphysicsmodels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rockphysicsmodels.hertz_mindlin",
+      "kind": "function",
+      "signature": "hertz_mindlin(K0, G0, sigma, phi_c=0.4, Cn=8.6, f=1)",
+      "description": "Hertz-Mindlin model.\nThis model describes the elastic behaviour (K=bulk and G=shear moduli)\nof a dry pack of spheres subject to a hydrostatic confining pressure.",
+      "source_file": "bruges/rockphysics/rockphysicsmodels.py",
+      "source_line_start": 50,
+      "source_line_end": 89,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "99d77835e3cb7bbea987f3442087904524afc112",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rockphysicsmodels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rockphysicsmodels.increasing_cement",
+      "kind": "function",
+      "signature": "increasing_cement(K0, G0, phi, phi_cem=0.38, phi_c=0.4, Cn=8.6, Kc=37, Gc=45, scheme=2)",
+      "description": "Increasing cement model (Modified Hashin-Shtrikman upper bound).\nThis model describes the elastic behaviour (K=bulk and G=shear moduli)\nof a dry sand with a certain initial cementation\nby interpolating with the upper Hashin-Shtrikman bound\nthe two end members at zero porosity and critical porosity.\nThe zero porosity end member has K and G equal to mineral.\nThe high porosity end member has K and G given by the Contact Cement model.\nProbably best to avoid using if for porosities>phi_cem.\nNeed to c",
+      "source_file": "bruges/rockphysics/rockphysicsmodels.py",
+      "source_line_start": 304,
+      "source_line_end": 347,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "99d77835e3cb7bbea987f3442087904524afc112",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rockphysicsmodels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rockphysicsmodels.soft_sand",
+      "kind": "function",
+      "signature": "soft_sand(K0, G0, phi, sigma, phi_c=0.4, Cn=8.6, f=1)",
+      "description": "Soft sand, or friable sand or uncemented sand model.\nThis model describes the elastic behaviour (K=bulk and G=shear moduli)\nof poorly sorted dry sand by interpolating with the lower Hashin-Shtrikman bound\nthe two end members at zero porosity and critical porosity.\nThe zero porosity end member has K and G equal to mineral.\nThe end member at critical porosity has K and G given by Hertz-Mindlin model.",
+      "source_file": "bruges/rockphysics/rockphysicsmodels.py",
+      "source_line_start": 92,
+      "source_line_end": 133,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "99d77835e3cb7bbea987f3442087904524afc112",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rockphysicsmodels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rockphysicsmodels.stiff_sand",
+      "kind": "function",
+      "signature": "stiff_sand(K0, G0, phi, sigma, phi_c=0.4, Cn=8.6, f=1)",
+      "description": "Stiff sand model.\nThis model describes the elastic behaviour (K=bulk and G=shear moduli)\nof stiff dry sands by interpolating with the upper Hashin-Shtrikman bound\nthe two end members at zero porosity and critical porosity.\nThe zero porosity end member has K and G equal to mineral.\nThe end member at critical porosity has K and G given by Hertz-Mindlin model.",
+      "source_file": "bruges/rockphysics/rockphysicsmodels.py",
+      "source_line_start": 136,
+      "source_line_end": 177,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "99d77835e3cb7bbea987f3442087904524afc112",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rockphysicsmodels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rockphysicsmodels.vernik_consol_sand",
+      "kind": "function",
+      "signature": "vernik_consol_sand(K0, G0, phi, sigma, b=10)",
+      "description": "Vernik & Kachanov Consolidated Sand Model.\nThis model describes the elastic behaviour (K=bulk and G=shear moduli)\nof consolidated dry sand subject to a hydrostatic confining pressure\nas a continuous solid containing pores and cracks.",
+      "source_file": "bruges/rockphysics/rockphysicsmodels.py",
+      "source_line_start": 350,
+      "source_line_end": 402,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "99d77835e3cb7bbea987f3442087904524afc112",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rockphysicsmodels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rockphysicsmodels.vernik_sand_diagenesis",
+      "kind": "function",
+      "signature": "vernik_sand_diagenesis(K0, G0, phi, sigma, phi_c=0.36, phi_con=0.26, b=10, n=2.0, m=2.05)",
+      "description": "Vernik & Kachanov Sandstone Diagenesis Model.\nThis model describes the elastic behaviour (K=bulk and G=shear moduli)\nof dry sand modeled as a continuous solid containing pores and cracks\nfor porosities below phi_con (consolidation porosity)\nusing Vernik's Consolidated Sand Model,  and as a granular material\nfor porosities above phi_con using Vernik's Soft Sand Model 1.",
+      "source_file": "bruges/rockphysics/rockphysicsmodels.py",
+      "source_line_start": 493,
+      "source_line_end": 540,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "99d77835e3cb7bbea987f3442087904524afc112",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rockphysicsmodels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rockphysicsmodels.vernik_shale",
+      "kind": "function",
+      "signature": "vernik_shale(vclay, phi, rhom=2.73, rhob=1, Mqz=96, c33_clay=33.4, A=0.00284)",
+      "description": "Vernik & Kachanov Shale Model.\nThis model describes the elastic behaviour in terms of velocities\nand density of inorganic shales.",
+      "source_file": "bruges/rockphysics/rockphysicsmodels.py",
+      "source_line_start": 543,
+      "source_line_end": 593,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "99d77835e3cb7bbea987f3442087904524afc112",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rockphysicsmodels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rockphysicsmodels.vernik_soft_sand_1",
+      "kind": "function",
+      "signature": "vernik_soft_sand_1(K0, G0, phi, sigma, phi_c=0.36, phi_con=0.26, b=10, n=2.0, m=2.05)",
+      "description": "Vernik & Kachanov Soft Sand Model 1.\nThis model describes the elastic behaviour (K=bulk and G=shear moduli)\nof dry sand modeled as a granular material.\nOnly applicable for porosities between the low-porosity end-member\n(at the consolidation porosity phi_con) and the high-porosity\nend-member (at the critical porosity phi_c).\nThe low-porosity end member is calculated with Vernik's\nConsolidated Sand Model.",
+      "source_file": "bruges/rockphysics/rockphysicsmodels.py",
+      "source_line_start": 405,
+      "source_line_end": 457,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "99d77835e3cb7bbea987f3442087904524afc112",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rockphysicsmodels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rockphysicsmodels.vernik_soft_sand_2",
+      "kind": "function",
+      "signature": "vernik_soft_sand_2(K0, G0, phi, p=20, q=20)",
+      "description": "Vernik & Kachanov Soft Sand Model 2.\nThis model describes the elastic behaviour (K=bulk and G=shear moduli)\nof dry sand modeled as a granular material.\nApplicable in the entire porosity range.",
+      "source_file": "bruges/rockphysics/rockphysicsmodels.py",
+      "source_line_start": 460,
+      "source_line_end": 490,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "99d77835e3cb7bbea987f3442087904524afc112",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rockphysicsmodels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rpm.contactcement",
+      "kind": "function",
+      "signature": "contactcement(K0, G0, phi, phic=0.4, Cn=8.6, Kc=37, Gc=45, scheme=2)",
+      "description": "Contact cement (cemented sand) model, Dvorkin-Nur (1996)\nwritten by Alessandro Amato del Monte (2015)\nfrom Mavko et al., Rock Physics Handbook, p.255",
+      "source_file": "bruges/rockphysics/rpm.py",
+      "source_line_start": 101,
+      "source_line_end": 135,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "4d1df10f71b4c48fa1e639e337cab21aa294e2f3",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rpm.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rpm.critpor",
+      "kind": "function",
+      "signature": "critpor(K0, G0, phi, phic=0.4)",
+      "description": "Critical porosity, Nur et al. (1991, 1995) written by Alessandro Amato\ndel Monte (2015) from Mavko et al., Rock Physics Handbook, p.353.",
+      "source_file": "bruges/rockphysics/rpm.py",
+      "source_line_start": 11,
+      "source_line_end": 29,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "4d1df10f71b4c48fa1e639e337cab21aa294e2f3",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rpm.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rpm.hertzmindlin",
+      "kind": "function",
+      "signature": "hertzmindlin(K0, G0, phi, phic=0.4, Cn=8.6, P=10, f=1)",
+      "description": "Hertz-Mindlin model\nwritten by Alessandro Amato del Monte (2015)\nfrom Mavko et al., Rock Physics Handbook, p.246",
+      "source_file": "bruges/rockphysics/rpm.py",
+      "source_line_start": 32,
+      "source_line_end": 53,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "4d1df10f71b4c48fa1e639e337cab21aa294e2f3",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rpm.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rpm.softsand",
+      "kind": "function",
+      "signature": "softsand(K0, G0, phi, phic=0.4, Cn=8.6, P=10, f=1)",
+      "description": "Soft-sand (uncemented) model\nwritten by Alessandro Amato del Monte (2015)\nfrom Mavko et al., Rock Physics Handbook, p.258",
+      "source_file": "bruges/rockphysics/rpm.py",
+      "source_line_start": 55,
+      "source_line_end": 76,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "4d1df10f71b4c48fa1e639e337cab21aa294e2f3",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rpm.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rpm.stiffsand",
+      "kind": "function",
+      "signature": "stiffsand(K0, G0, phi, phic=0.4, Cn=8.6, P=10, f=1)",
+      "description": "Stiff-sand model\nwritten by Alessandro Amato del Monte (2015)\nfrom Mavko et al., Rock Physics Handbook, p.260",
+      "source_file": "bruges/rockphysics/rpm.py",
+      "source_line_start": 78,
+      "source_line_end": 99,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "4d1df10f71b4c48fa1e639e337cab21aa294e2f3",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rpm.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.transform.coordinates.CoordTransform",
+      "kind": "class",
+      "signature": "CoordTransform",
+      "description": "A class for converting between seismic survey inline-xline\ncoordinates and real-world UTM coordinates.",
+      "source_file": "bruges/transform/coordinates.py",
+      "source_line_start": 14,
+      "source_line_end": 78,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "82e7c4d1501dddf84b7974a2b0efcf067ed3183d",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/transform/coordinates.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.transform.cumavg.v_avg",
+      "kind": "function",
+      "signature": "v_avg(v, depth=None, time=None)",
+      "description": "Cumulative average of a velocity log. You must provide either\na depth or a time basis for the log.",
+      "source_file": "bruges/transform/cumavg.py",
+      "source_line_start": 33,
+      "source_line_end": 52,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "ade2286e63e8e7f27f6b121ee9cf202f8f713caa",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/transform/cumavg.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.transform.cumavg.v_bac",
+      "kind": "function",
+      "signature": "v_bac(v, rho, depth)",
+      "description": "Cumulative Backus average of a velocity log. You must provide\neither a depth or a time basis for the log.",
+      "source_file": "bruges/transform/cumavg.py",
+      "source_line_start": 55,
+      "source_line_end": 73,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "ade2286e63e8e7f27f6b121ee9cf202f8f713caa",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/transform/cumavg.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.transform.cumavg.v_rms",
+      "kind": "function",
+      "signature": "v_rms(v, depth=None, time=None)",
+      "description": "Cumulative RMS mean of a velocity log. You must provide either\na depth or a time basis for the log.",
+      "source_file": "bruges/transform/cumavg.py",
+      "source_line_start": 11,
+      "source_line_end": 30,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "ade2286e63e8e7f27f6b121ee9cf202f8f713caa",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/transform/cumavg.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.transform.nmo.nmo_correction",
+      "kind": "function",
+      "signature": "nmo_correction(cmp, dt, offsets, velocities)",
+      "description": "Performs NMO correction on the given CMP.",
+      "source_file": "bruges/transform/nmo.py",
+      "source_line_start": 62,
+      "source_line_end": 91,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "45cf7b62023f34ee69f1cbd3d65fadebedb690d7",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/transform/nmo.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.transform.nmo.reflection_time",
+      "kind": "function",
+      "signature": "reflection_time(t0, x, vnmo)",
+      "description": "Calculate the travel-time of a reflected wave. Doesn't consider\nrefractions or changes in velocity.",
+      "source_file": "bruges/transform/nmo.py",
+      "source_line_start": 12,
+      "source_line_end": 29,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "45cf7b62023f34ee69f1cbd3d65fadebedb690d7",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/transform/nmo.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.transform.nmo.sample_trace",
+      "kind": "function",
+      "signature": "sample_trace(trace, time, dt)",
+      "description": "Sample an amplitude at a given time using interpolation.",
+      "source_file": "bruges/transform/nmo.py",
+      "source_line_start": 32,
+      "source_line_end": 59,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "45cf7b62023f34ee69f1cbd3d65fadebedb690d7",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/transform/nmo.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.transform.timedepthconv.depth_to_time",
+      "kind": "function",
+      "signature": "depth_to_time(data, vmodel, dz, dt, twt=True, mode='nearest', return_t=False)",
+      "description": "Converts data from the depth domain to the time domain given a\nvelocity model.",
+      "source_file": "bruges/transform/timedepthconv.py",
+      "source_line_start": 121,
+      "source_line_end": 152,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "aafb90d27cd4ec74b5afcd0a8951f85bc3a166ce",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/transform/timedepthconv.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.transform.timedepthconv.time_to_depth",
+      "kind": "function",
+      "signature": "time_to_depth(data, vmodel, dt, dz, twt=True, mode='nearest', return_z=False)",
+      "description": "Converts data from the time domain to the depth domain given a\nvelocity model.",
+      "source_file": "bruges/transform/timedepthconv.py",
+      "source_line_start": 84,
+      "source_line_end": 118,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "aafb90d27cd4ec74b5afcd0a8951f85bc3a166ce",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/transform/timedepthconv.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.Arcball.down",
+      "kind": "method",
+      "signature": "down(self, point)",
+      "description": "Set initial cursor window coordinates and pick constrain-axis.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1591,
+      "source_line_end": 1599,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.Arcball.drag",
+      "kind": "method",
+      "signature": "drag(self, point)",
+      "description": "Update current cursor window coordinates.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1601,
+      "source_line_end": 1612,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.Arcball.next",
+      "kind": "method",
+      "signature": "next(self, acceleration=0.0)",
+      "description": "Continue rotation in direction of last drag.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1614,
+      "source_line_end": 1617,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.Arcball.place",
+      "kind": "method",
+      "signature": "place(self, center, radius)",
+      "description": "Place Arcball, e.g. when window size changes.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1561,
+      "source_line_end": 1572,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.affine_matrix_from_points",
+      "kind": "function",
+      "signature": "affine_matrix_from_points(v0, v1, shear=True, scale=True, usesvd=True)",
+      "description": "Return affine transform matrix to register two point sets.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 887,
+      "source_line_end": 993,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.arcball_constrain_to_axis",
+      "kind": "function",
+      "signature": "arcball_constrain_to_axis(point, axis)",
+      "description": "Return sphere point perpendicular to axis.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1637,
+      "source_line_end": 1650,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.arcball_map_to_sphere",
+      "kind": "function",
+      "signature": "arcball_map_to_sphere(point, center, radius)",
+      "description": "Return unit sphere coordinates from window coordinates.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1624,
+      "source_line_end": 1634,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.arcball_nearest_axis",
+      "kind": "function",
+      "signature": "arcball_nearest_axis(point, axes)",
+      "description": "Return axis, which arc is nearest to point.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1653,
+      "source_line_end": 1663,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.clip_matrix",
+      "kind": "function",
+      "signature": "clip_matrix(left, right, bottom, top, near, far, perspective=False)",
+      "description": "Return matrix to obtain normalized device coordinates from frustum.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 594,
+      "source_line_end": 643,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.compose_matrix",
+      "kind": "function",
+      "signature": "compose_matrix(scale=None, shear=None, angles=None, translate=None, perspective=None)",
+      "description": "Return transformation matrix from sequence of transformations.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 807,
+      "source_line_end": 857,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.concatenate_matrices",
+      "kind": "function",
+      "signature": "concatenate_matrices(*matrices)",
+      "description": "Return concatenation of series of transformation matrices.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1852,
+      "source_line_end": 1865,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.decompose_matrix",
+      "kind": "function",
+      "signature": "decompose_matrix(matrix)",
+      "description": "Return sequence of transformations from transformation matrix.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 722,
+      "source_line_end": 804,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.euler_from_matrix",
+      "kind": "function",
+      "signature": "euler_from_matrix(matrix, axes='sxyz')",
+      "description": "Return Euler angles from rotation matrix for specified axis sequence.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1110,
+      "source_line_end": 1165,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.euler_from_quaternion",
+      "kind": "function",
+      "signature": "euler_from_quaternion(quaternion, axes='sxyz')",
+      "description": "Return Euler angles from quaternion for specified axis sequence.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1168,
+      "source_line_end": 1176,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.euler_matrix",
+      "kind": "function",
+      "signature": "euler_matrix(ai, aj, ak, axes='sxyz')",
+      "description": "Return homogeneous rotation matrix from Euler angles and axis sequence.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1047,
+      "source_line_end": 1107,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.inverse_matrix",
+      "kind": "function",
+      "signature": "inverse_matrix(matrix)",
+      "description": "Return inverse of square transformation matrix.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1836,
+      "source_line_end": 1849,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.is_same_quaternion",
+      "kind": "function",
+      "signature": "is_same_quaternion(q0, q1)",
+      "description": "Return True if two quaternions are equal.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1884,
+      "source_line_end": 1888,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.is_same_transform",
+      "kind": "function",
+      "signature": "is_same_transform(matrix0, matrix1)",
+      "description": "Return True if two matrices perform same transformation.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1868,
+      "source_line_end": 1881,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.orthogonalization_matrix",
+      "kind": "function",
+      "signature": "orthogonalization_matrix(lengths, angles)",
+      "description": "Return orthogonalization matrix for crystallographic cell coordinates.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 860,
+      "source_line_end": 884,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.projection_from_matrix",
+      "kind": "function",
+      "signature": "projection_from_matrix(matrix, pseudo=False)",
+      "description": "Return projection plane and perspective point from projection matrix.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 521,
+      "source_line_end": 591,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.projection_matrix",
+      "kind": "function",
+      "signature": "projection_matrix(point, normal, direction=None, perspective=None, pseudo=False)",
+      "description": "Return matrix to project onto plane defined by point and normal.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 459,
+      "source_line_end": 518,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.quaternion_about_axis",
+      "kind": "function",
+      "signature": "quaternion_about_axis(angle, axis)",
+      "description": "Return quaternion for rotation about axis.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1236,
+      "source_line_end": 1249,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.quaternion_from_euler",
+      "kind": "function",
+      "signature": "quaternion_from_euler(ai, aj, ak, axes='sxyz')",
+      "description": "Return quaternion from Euler angles and axis sequence.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1179,
+      "source_line_end": 1233,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.quaternion_matrix",
+      "kind": "function",
+      "signature": "quaternion_matrix(quaternion)",
+      "description": "Return homogeneous rotation matrix from quaternion.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1252,
+      "source_line_end": 1276,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.quaternion_multiply",
+      "kind": "function",
+      "signature": "quaternion_multiply(quaternion1, quaternion0)",
+      "description": "Return multiplication of two quaternions.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1364,
+      "source_line_end": 1378,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.quaternion_slerp",
+      "kind": "function",
+      "signature": "quaternion_slerp(quat0, quat1, fraction, spin=0, shortestpath=True)",
+      "description": "Return spherical linear interpolation between two quaternions.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1429,
+      "source_line_end": 1467,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.random_vector",
+      "kind": "function",
+      "signature": "random_vector(size)",
+      "description": "Return array of random doubles in the half-open interval [0.0, 1.0).",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1769,
+      "source_line_end": 1781,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.reflection_from_matrix",
+      "kind": "function",
+      "signature": "reflection_from_matrix(matrix)",
+      "description": "Return mirror plane point and normal vector from reflection matrix.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 271,
+      "source_line_end": 297,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.reflection_matrix",
+      "kind": "function",
+      "signature": "reflection_matrix(point, normal)",
+      "description": "Return matrix to mirror at plane defined by point and normal vector.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 245,
+      "source_line_end": 268,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.rotation_from_matrix",
+      "kind": "function",
+      "signature": "rotation_from_matrix(matrix)",
+      "description": "Return rotation angle and axis from rotation matrix.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 344,
+      "source_line_end": 381,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.rotation_matrix",
+      "kind": "function",
+      "signature": "rotation_matrix(angle, direction, point=None)",
+      "description": "Return matrix to rotate about axis defined by point and direction.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 300,
+      "source_line_end": 341,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.scale_from_matrix",
+      "kind": "function",
+      "signature": "scale_from_matrix(matrix)",
+      "description": "Return scaling factor, origin and direction from scaling matrix.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 418,
+      "source_line_end": 456,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.scale_matrix",
+      "kind": "function",
+      "signature": "scale_matrix(factor, origin=None, direction=None)",
+      "description": "Return matrix to scale by factor around origin in direction.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 384,
+      "source_line_end": 415,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.shear_from_matrix",
+      "kind": "function",
+      "signature": "shear_from_matrix(matrix)",
+      "description": "Return shear angle, direction and plane from shear matrix.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 677,
+      "source_line_end": 719,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.shear_matrix",
+      "kind": "function",
+      "signature": "shear_matrix(angle, direction, point, normal)",
+      "description": "Return matrix to shear by angle along direction vector on shear plane.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 646,
+      "source_line_end": 674,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.superimposition_matrix",
+      "kind": "function",
+      "signature": "superimposition_matrix(v0, v1, scale=False, usesvd=True)",
+      "description": "Return matrix to transform given 3D point set into second point set.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 996,
+      "source_line_end": 1044,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.translation_from_matrix",
+      "kind": "function",
+      "signature": "translation_from_matrix(matrix)",
+      "description": "Return translation vector from translation matrix.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 233,
+      "source_line_end": 242,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.translation_matrix",
+      "kind": "function",
+      "signature": "translation_matrix(direction)",
+      "description": "Return matrix to translate by direction vector.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 220,
+      "source_line_end": 230,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.unit_vector",
+      "kind": "function",
+      "signature": "unit_vector(data, axis=None, out=None)",
+      "description": "Return ndarray normalized by length, i.e. Euclidean norm, along axis.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1725,
+      "source_line_end": 1766,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.vector_norm",
+      "kind": "function",
+      "signature": "vector_norm(data, axis=None, out=None)",
+      "description": "Return length, i.e. Euclidean norm, of ndarray along axis.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1686,
+      "source_line_end": 1722,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.apply_along_axis",
+      "kind": "function",
+      "signature": "apply_along_axis(func_1d, arr, *args, **kwargs)",
+      "description": "Apply 1D function across 2D slice as efficiently as possible.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 266,
+      "source_line_end": 281,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.deprecated",
+      "kind": "function",
+      "signature": "deprecated(instructions)",
+      "description": "Flags a method as deprecated. This decorator can be used to mark functions\nas deprecated. It will result in a warning being emitted when the function\nis used.\nArgs:\n    instructions (str): A human-friendly string of instructions, such\n    as: 'Please migrate to add_proxy() ASAP.'\nReturns:\n    The decorated function.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 15,
+      "source_line_end": 42,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.error_flag",
+      "kind": "function",
+      "signature": "error_flag(pred, actual, dev=1.0, method=1)",
+      "description": "Calculate the difference between a predicted and an actual curve\nand return a log flagging large differences based on a user-defined\ndistance (in standard deviation units) from the mean difference.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 235,
+      "source_line_end": 263,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.extrapolate",
+      "kind": "function",
+      "signature": "extrapolate(a)",
+      "description": "Extrapolate up and down an array from the first and last non-NaN samples.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 215,
+      "source_line_end": 232,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.moving_average",
+      "kind": "function",
+      "signature": "moving_average(a, length, mode='same')",
+      "description": "Computes the mean in a moving window using convolution. For an alternative,\nas well as other kinds of average (median, mode, etc.), see bruges.filters.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 112,
+      "source_line_end": 126,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.moving_avg_conv",
+      "kind": "function",
+      "signature": "moving_avg_conv(a, length, mode='same')",
+      "description": "Moving average via convolution. Keeping it for now for compatibility.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 130,
+      "source_line_end": 135,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.moving_avg_fft",
+      "kind": "function",
+      "signature": "moving_avg_fft(a, length, mode='same')",
+      "description": "Moving average via FFT convolution. Keeping it for now for compatibility.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 139,
+      "source_line_end": 145,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.nearest",
+      "kind": "function",
+      "signature": "nearest(a, num)",
+      "description": "Finds the array's nearest value to a given num.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 165,
+      "source_line_end": 177,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.next_pow2",
+      "kind": "function",
+      "signature": "next_pow2(num)",
+      "description": "Calculates the next nearest power of 2 to the input. Uses\n  2**ceil( log2( num ) ).",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 180,
+      "source_line_end": 192,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.normalize",
+      "kind": "function",
+      "signature": "normalize(a, new_min=0.0, new_max=1.0)",
+      "description": "Normalize an array to [0,1] or to arbitrary new min and max.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 148,
+      "source_line_end": 162,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.power",
+      "kind": "function",
+      "signature": "power(start, stop, num)",
+      "description": "Nonlinear space following a power function.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 305,
+      "source_line_end": 311,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.root",
+      "kind": "function",
+      "signature": "root(start, stop, num)",
+      "description": "Nonlinear space following a sqrt function.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 296,
+      "source_line_end": 302,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.sigmoid",
+      "kind": "function",
+      "signature": "sigmoid(start, stop, num)",
+      "description": "Nonlinear space following a logistic function.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 284,
+      "source_line_end": 293,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.top_and_tail",
+      "kind": "function",
+      "signature": "top_and_tail(*arrays)",
+      "description": "Top and tail all arrays to the non-NaN extent of the first array.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 195,
+      "source_line_end": 212,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.attribute.complex.quadrature",
+      "kind": "function",
+      "signature": "quadrature(traces)",
+      "description": "Compute the quadrature trace.",
+      "source_file": "bruges/attribute/complex.py",
+      "source_line_start": 32,
+      "source_line_end": 45,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "84929ba514c836977e86c3530429bef4836e2bb6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/attribute/complex.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.bruges.BrugesError",
+      "kind": "class",
+      "signature": "BrugesError",
+      "description": "Generic error class.",
+      "source_file": "bruges/bruges.py",
+      "source_line_start": 10,
+      "source_line_end": 14,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "98cd10c553b44797c557e7defab06850375dab19",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/bruges.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.anisodiff.anisodiff",
+      "kind": "function",
+      "signature": "anisodiff(img, niter=1, kappa=50, gamma=0.1, step=(1.0, 1.0), option=1)",
+      "description": "Anisotropic diffusion.",
+      "source_file": "bruges/filters/anisodiff.py",
+      "source_line_start": 31,
+      "source_line_end": 113,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "04d783e52ed3e2d4d946a089d51cbe69976565f4",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/anisodiff.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.anisodiff.anisodiff3",
+      "kind": "function",
+      "signature": "anisodiff3(stack, niter=1, kappa=50, gamma=0.1, step=(1.0, 1.0, 1.0), option=1)",
+      "description": "3D Anisotropic diffusion.",
+      "source_file": "bruges/filters/anisodiff.py",
+      "source_line_start": 116,
+      "source_line_end": 207,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "04d783e52ed3e2d4d946a089d51cbe69976565f4",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/anisodiff.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.filters.kernels.gaussian",
+      "kind": "function",
+      "signature": "gaussian(size, size_y=None)",
+      "description": "2D Gaussian Kernel",
+      "source_file": "bruges/filters/kernels.py",
+      "source_line_start": 10,
+      "source_line_end": 28,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "6208c1333e3fd10ab454f6044519d1cea1019a58",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/filters/kernels.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.models.polarity.polarity_cartoon",
+      "kind": "function",
+      "signature": "polarity_cartoon(layer='hard', polarity='normal', freq='med', phase=0, style='vd', cmap=None, fmt='png')",
+      "description": "Plot a polarity cartoon.",
+      "source_file": "bruges/models/polarity.py",
+      "source_line_start": 36,
+      "source_line_end": 118,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "6d5b929d166338437f5e995475ab045af88d5134",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/models/polarity.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.models.wedge.wedge",
+      "kind": "function",
+      "signature": "wedge(depth=(30, 40, 30), width=(10, 80, 10), breadth=None, strat=(0, 1, 2), thickness=(0.0, 1.0), mode='linear', conformance='both')",
+      "description": "Generate a wedge model.",
+      "source_file": "bruges/models/wedge.py",
+      "source_line_start": 154,
+      "source_line_end": 311,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "867ad2eeb6d550cce54a8770e1275ba7cd79ba34",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/models/wedge.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.critical_angles",
+      "kind": "function",
+      "signature": "critical_angles(vp1, vp2, vs2=None)",
+      "description": "Compute critical angle at an interface",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 18,
+      "source_line_end": 41,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.reflection.reflection.zoeppritz_rpp",
+      "kind": "function",
+      "signature": "zoeppritz_rpp(vp1, vs1, rho1, vp2, vs2, rho2, theta1=0)",
+      "description": "Exact Zoeppritz from expression.",
+      "source_file": "bruges/reflection/reflection.py",
+      "source_line_start": 387,
+      "source_line_end": 434,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "0509e1218f55b14eaa5db26ee12e06b749892659",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/reflection/reflection.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.fluidsub.rhosat",
+      "kind": "function",
+      "signature": "rhosat(phi, sw, rhomin, rhow, rhohc)",
+      "description": "Density of partially saturated rock.",
+      "source_file": "bruges/rockphysics/fluidsub.py",
+      "source_line_start": 124,
+      "source_line_end": 132,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "c627b49e8d3fc8656fcf2a63038f9bc69e382b30",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/fluidsub.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.rockphysics.rpt.vrh",
+      "kind": "function",
+      "signature": "vrh(volumes, k, mu)",
+      "description": "Calculates Voigt-Reuss-Hill bounds.",
+      "source_file": "bruges/rockphysics/rpt.py",
+      "source_line_start": 16,
+      "source_line_end": 40,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "405bfd18f88e673a12126db97d08d9f0333d81f2",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/rockphysics/rpt.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.transform.coordinates.CoordTransform.forward",
+      "kind": "method",
+      "signature": "forward(self, p)",
+      "description": "Convert inline-xline to UTMx-UTM-y.",
+      "source_file": "bruges/transform/coordinates.py",
+      "source_line_start": 57,
+      "source_line_end": 66,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "82e7c4d1501dddf84b7974a2b0efcf067ed3183d",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/transform/coordinates.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.transform.coordinates.CoordTransform.reverse",
+      "kind": "method",
+      "signature": "reverse(self, q)",
+      "description": "Convert UTMx-UTM-y to inline-xline.",
+      "source_file": "bruges/transform/coordinates.py",
+      "source_line_start": 69,
+      "source_line_end": 78,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "82e7c4d1501dddf84b7974a2b0efcf067ed3183d",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/transform/coordinates.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.Arcball",
+      "kind": "class",
+      "signature": "Arcball",
+      "description": "Virtual Trackball Control.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1513,
+      "source_line_end": 1621,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.Arcball.constrain",
+      "kind": "method",
+      "signature": "constrain(self)",
+      "description": "Return state of constrain to axis mode.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1582,
+      "source_line_end": 1584,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.Arcball.constrain",
+      "kind": "method",
+      "signature": "constrain(self, value)",
+      "description": "Set state of constrain to axis mode.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1587,
+      "source_line_end": 1589,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.Arcball.matrix",
+      "kind": "method",
+      "signature": "matrix(self)",
+      "description": "Return homogeneous rotation matrix.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1619,
+      "source_line_end": 1621,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.Arcball.setaxes",
+      "kind": "method",
+      "signature": "setaxes(self, *axes)",
+      "description": "Set axes to constrain rotations.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1574,
+      "source_line_end": 1579,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.angle_between_vectors",
+      "kind": "function",
+      "signature": "angle_between_vectors(v0, v1, directed=True, axis=0)",
+      "description": "Return angle between vectors.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1805,
+      "source_line_end": 1833,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.identity_matrix",
+      "kind": "function",
+      "signature": "identity_matrix()",
+      "description": "Return 4x4 identity/unit matrix.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 205,
+      "source_line_end": 217,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.quaternion_conjugate",
+      "kind": "function",
+      "signature": "quaternion_conjugate(quaternion)",
+      "description": "Return conjugate of quaternion.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1381,
+      "source_line_end": 1392,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.quaternion_from_matrix",
+      "kind": "function",
+      "signature": "quaternion_from_matrix(matrix, isprecise=False)",
+      "description": "Return quaternion from rotation matrix.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1279,
+      "source_line_end": 1361,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.quaternion_imag",
+      "kind": "function",
+      "signature": "quaternion_imag(quaternion)",
+      "description": "Return imaginary part of quaternion.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1419,
+      "source_line_end": 1426,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.quaternion_inverse",
+      "kind": "function",
+      "signature": "quaternion_inverse(quaternion)",
+      "description": "Return inverse of quaternion.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1395,
+      "source_line_end": 1406,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.quaternion_real",
+      "kind": "function",
+      "signature": "quaternion_real(quaternion)",
+      "description": "Return real part of quaternion.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1409,
+      "source_line_end": 1416,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.random_quaternion",
+      "kind": "function",
+      "signature": "random_quaternion(rand=None)",
+      "description": "Return uniform random unit quaternion.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1470,
+      "source_line_end": 1495,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.random_rotation_matrix",
+      "kind": "function",
+      "signature": "random_rotation_matrix(rand=None)",
+      "description": "Return uniform random rotation matrix.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1498,
+      "source_line_end": 1510,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.transformations.vector_product",
+      "kind": "function",
+      "signature": "vector_product(v0, v1, axis=0)",
+      "description": "Return vector perpendicular to vectors.",
+      "source_file": "bruges/util/transformations.py",
+      "source_line_start": 1784,
+      "source_line_end": 1802,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "bc03e19e76759335d2e3340548743472219d80f6",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/transformations.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "bruges.util.util.rms",
+      "kind": "function",
+      "signature": "rms(a, axis=None)",
+      "description": "Calculates the RMS of an array.",
+      "source_file": "bruges/util/util.py",
+      "source_line_start": 91,
+      "source_line_end": 109,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "source_blob_sha": "579d41f31dbcd44d53d783ef58bdac2d4f601008",
+      "source_url": "https://github.com/agilescientific/bruges/blob/905fe4fee2bd03f4852ecaacd9a004d84ed8441f/bruges/util/util.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    }
+  ],
+  "index_schema": 2,
+  "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+  "indexed_at": "2026-12-10T03:24:08.518659+00:00",
+  "refresh_status": "indexed",
+  "repository_license_spdx": "Apache-2.0",
+  "license_evidence": "github_repository_metadata_not_file_level",
+  "files_scanned": 49,
+  "scan_file_limit": 60
+}

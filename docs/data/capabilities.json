@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-10T03:22:07.688620+00:00",
+  "generated_at": "2026-12-10T03:23:39.687861+00:00",
   "mode": "all",
-  "repository_count": 24,
+  "repository_count": 32,
   "errors": [],
   "repositories": [
     {
@@ -26,7 +26,15 @@
         "primary_public": 8,
         "documented_public": 592,
         "internal_or_low_value": 266
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "Loop3D/LoopStructural",
@@ -52,7 +60,15 @@
         "primary_public": 20,
         "documented_public": 339,
         "internal_or_low_value": 256
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "OPM/ResInsight",
@@ -86,7 +102,15 @@
         "primary_public": 1,
         "documented_public": 1267,
         "internal_or_low_value": 0
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "OPM/opm-common",
@@ -112,7 +136,15 @@
         "primary_public": 14,
         "documented_public": 1190,
         "internal_or_low_value": 0
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "OPM/opm-grid",
@@ -130,7 +162,15 @@
         "primary_public": 4,
         "documented_public": 1528,
         "internal_or_low_value": 0
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "OPM/opm-simulators",
@@ -148,7 +188,15 @@
         "primary_public": 5,
         "documented_public": 835,
         "internal_or_low_value": 0
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "OpendTect/OpendTect",
@@ -172,7 +220,15 @@
         "primary_public": 1966,
         "documented_public": 0,
         "internal_or_low_value": 0
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "OpendTect/odpy",
@@ -196,7 +252,15 @@
         "primary_public": 0,
         "documented_public": 135,
         "internal_or_low_value": 14
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "PyLops/pylops",
@@ -220,7 +284,15 @@
         "primary_public": 43,
         "documented_public": 8,
         "internal_or_low_value": 14
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/dlisio",
@@ -244,7 +316,15 @@
         "primary_public": 191,
         "documented_public": 159,
         "internal_or_low_value": 194
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/ecalc",
@@ -262,7 +342,15 @@
         "primary_public": 4,
         "documented_public": 220,
         "internal_or_low_value": 193
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/ert",
@@ -288,7 +376,15 @@
         "primary_public": 7,
         "documented_public": 104,
         "internal_or_low_value": 412
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/fmu-dataio",
@@ -306,7 +402,15 @@
         "primary_public": 17,
         "documented_public": 812,
         "internal_or_low_value": 145
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/neqsim",
@@ -332,7 +436,15 @@
         "primary_public": 52,
         "documented_public": 508,
         "internal_or_low_value": 178
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/osdu-sdk-python",
@@ -350,7 +462,15 @@
         "primary_public": 13,
         "documented_public": 132,
         "internal_or_low_value": 1
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/resdata",
@@ -368,7 +488,15 @@
         "primary_public": 929,
         "documented_public": 229,
         "internal_or_low_value": 417
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/resfo",
@@ -386,7 +514,15 @@
         "primary_public": 2,
         "documented_public": 32,
         "internal_or_low_value": 77
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/segyio",
@@ -412,7 +548,15 @@
         "primary_public": 143,
         "documented_public": 178,
         "internal_or_low_value": 36
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/webviz",
@@ -445,7 +589,15 @@
         "primary_public": 0,
         "documented_public": 62,
         "internal_or_low_value": 110
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/webviz-subsurface",
@@ -463,7 +615,15 @@
         "primary_public": 5,
         "documented_public": 256,
         "internal_or_low_value": 283
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "equinor/xtgeo",
@@ -493,7 +653,15 @@
         "primary_public": 300,
         "documented_public": 548,
         "internal_or_low_value": 158
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "gempy-project/gempy",
@@ -526,7 +694,15 @@
         "primary_public": 0,
         "documented_public": 43,
         "internal_or_low_value": 111
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "gimli-org/gimli",
@@ -553,7 +729,15 @@
         "primary_public": 19,
         "documented_public": 2512,
         "internal_or_low_value": 52
-      }
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
     },
     {
       "repository": "simpeg/simpeg",
@@ -577,6 +761,261 @@
         "primary_public": 13,
         "documented_public": 389,
         "internal_or_low_value": 290
+      },
+      "index_schema": null,
+      "upstream_revision": null,
+      "indexed_at": null,
+      "refresh_status": null,
+      "repository_license_spdx": null,
+      "license_evidence": null,
+      "files_scanned": null,
+      "scan_file_limit": null
+    },
+    {
+      "repository": "kinverarity1/lasio",
+      "url": "https://github.com/kinverarity1/lasio",
+      "language": "Lasso",
+      "description": "Python library for reading and writing well data using Log ASCII Standard (LAS) files",
+      "default_branch": "main",
+      "index_schema": 2,
+      "upstream_revision": "fbbe9dd64e0168e4ad02166e4cf2485e3d705602",
+      "indexed_at": "2026-12-10T03:23:42.507208+00:00",
+      "refresh_status": "indexed",
+      "repository_license_spdx": "MIT",
+      "license_evidence": "github_repository_metadata_not_file_level",
+      "files_scanned": 11,
+      "scan_file_limit": 60,
+      "primary_capabilities": [
+        "well data"
+      ],
+      "secondary_capabilities": [],
+      "roles": [
+        "well_data_io"
+      ],
+      "not_best_for": [],
+      "capability_scores": {
+        "well data": 6
+      },
+      "public_api_count": 98,
+      "api_level_counts": {
+        "primary_public": 20,
+        "documented_public": 78,
+        "internal_or_low_value": 27
+      }
+    },
+    {
+      "repository": "agilescientific/welly",
+      "url": "https://github.com/agilescientific/welly",
+      "language": "Python",
+      "description": "Welly helps with well loading, wireline logs, log quality, data science",
+      "default_branch": "main",
+      "index_schema": 2,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "indexed_at": "2026-12-10T03:23:45.738597+00:00",
+      "refresh_status": "indexed",
+      "repository_license_spdx": "Apache-2.0",
+      "license_evidence": "github_repository_metadata_not_file_level",
+      "files_scanned": 19,
+      "scan_file_limit": 60,
+      "primary_capabilities": [
+        "well data"
+      ],
+      "secondary_capabilities": [],
+      "roles": [
+        "well_data_io"
+      ],
+      "not_best_for": [],
+      "capability_scores": {
+        "well data": 3
+      },
+      "public_api_count": 195,
+      "api_level_counts": {
+        "primary_public": 14,
+        "documented_public": 181,
+        "internal_or_low_value": 29
+      }
+    },
+    {
+      "repository": "trhallam/segysak",
+      "url": "https://github.com/trhallam/segysak",
+      "language": "Python",
+      "description": "SEGY Swiss Army Knife for Seismic Data",
+      "default_branch": "main",
+      "index_schema": 2,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "indexed_at": "2026-12-10T03:23:49.339502+00:00",
+      "refresh_status": "indexed",
+      "repository_license_spdx": "GPL-3.0",
+      "license_evidence": "github_repository_metadata_not_file_level",
+      "files_scanned": 22,
+      "scan_file_limit": 60,
+      "primary_capabilities": [
+        "SEG-Y I/O"
+      ],
+      "secondary_capabilities": [],
+      "roles": [
+        "segy_io"
+      ],
+      "not_best_for": [
+        "interactive_3d_visualization"
+      ],
+      "capability_scores": {
+        "SEG-Y I/O": 10
+      },
+      "public_api_count": 15,
+      "api_level_counts": {
+        "primary_public": 0,
+        "documented_public": 15,
+        "internal_or_low_value": 117
+      }
+    },
+    {
+      "repository": "JintaoLee-Roger/cigvis",
+      "url": "https://github.com/JintaoLee-Roger/cigvis",
+      "language": "Python",
+      "description": "CIGVis is a tool for geophysical data visualization, which developed by  Computational Interpretation Group (CIG)",
+      "default_branch": "main",
+      "index_schema": 2,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "indexed_at": "2026-12-10T03:23:56.954554+00:00",
+      "refresh_status": "indexed",
+      "repository_license_spdx": "MIT",
+      "license_evidence": "github_repository_metadata_not_file_level",
+      "files_scanned": 60,
+      "scan_file_limit": 60,
+      "primary_capabilities": [
+        "well data",
+        "visualization"
+      ],
+      "secondary_capabilities": [],
+      "roles": [
+        "well_data_io",
+        "visualization"
+      ],
+      "not_best_for": [
+        "low_level_file_parsing"
+      ],
+      "capability_scores": {
+        "well data": 5,
+        "visualization": 10
+      },
+      "public_api_count": 189,
+      "api_level_counts": {
+        "primary_public": 51,
+        "documented_public": 138,
+        "internal_or_low_value": 237
+      }
+    },
+    {
+      "repository": "toddheitmann/PetroPy",
+      "url": "https://github.com/toddheitmann/PetroPy",
+      "language": "Python",
+      "description": "A petrophysics python package for geoscience python computing of conventional and unconventional formation evaluation. Reads las files and creates a pandas dataframe of the log data. Includes a basic petrophysical workflow and a simple log viewer based on XML templates.",
+      "default_branch": "master",
+      "index_schema": 2,
+      "upstream_revision": "8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b",
+      "indexed_at": "2026-12-10T03:23:58.869622+00:00",
+      "refresh_status": "indexed",
+      "repository_license_spdx": "MIT",
+      "license_evidence": "github_repository_metadata_not_file_level",
+      "files_scanned": 10,
+      "scan_file_limit": 60,
+      "primary_capabilities": [],
+      "secondary_capabilities": [],
+      "roles": [],
+      "not_best_for": [],
+      "capability_scores": {},
+      "public_api_count": 8,
+      "api_level_counts": {
+        "primary_public": 1,
+        "documented_public": 7,
+        "internal_or_low_value": 0
+      }
+    },
+    {
+      "repository": "DivyyaM/AI-BasedPermeability-Prediction",
+      "url": "https://github.com/DivyyaM/AI-BasedPermeability-Prediction",
+      "language": "Python",
+      "description": "Machine learning-based approach to predict reservoir permeability using seismic and petrophysical parameters.",
+      "default_branch": "main",
+      "index_schema": 2,
+      "upstream_revision": "667b941f11b8d9d87255bf68e2bbd14f50446c98",
+      "indexed_at": "2026-12-10T03:23:59.911512+00:00",
+      "refresh_status": "indexed",
+      "repository_license_spdx": null,
+      "license_evidence": "github_repository_metadata_not_file_level",
+      "files_scanned": 1,
+      "scan_file_limit": 60,
+      "primary_capabilities": [],
+      "secondary_capabilities": [
+        "wave simulation"
+      ],
+      "roles": [
+        "wave_propagation"
+      ],
+      "not_best_for": [
+        "general_well_log_io"
+      ],
+      "capability_scores": {
+        "wave simulation": 1
+      },
+      "public_api_count": 1,
+      "api_level_counts": {
+        "primary_public": 0,
+        "documented_public": 1,
+        "internal_or_low_value": 0
+      }
+    },
+    {
+      "repository": "Accenture/OSDU-Ontology",
+      "url": "https://github.com/Accenture/OSDU-Ontology",
+      "language": "HTML",
+      "description": "An ontology designed for oil and gas, and subsurface energy data based on the industry standards.",
+      "default_branch": "main",
+      "index_schema": 2,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "indexed_at": "2026-12-10T03:24:02.431522+00:00",
+      "refresh_status": "indexed",
+      "repository_license_spdx": "Apache-2.0",
+      "license_evidence": "github_repository_metadata_not_file_level",
+      "files_scanned": 14,
+      "scan_file_limit": 60,
+      "primary_capabilities": [],
+      "secondary_capabilities": [],
+      "roles": [],
+      "not_best_for": [],
+      "capability_scores": {},
+      "public_api_count": 54,
+      "api_level_counts": {
+        "primary_public": 0,
+        "documented_public": 54,
+        "internal_or_low_value": 61
+      }
+    },
+    {
+      "repository": "agilescientific/bruges",
+      "url": "https://github.com/agilescientific/bruges",
+      "language": "Python",
+      "description": "Bag of really useful geoscience equations and stuff",
+      "default_branch": "main",
+      "index_schema": 2,
+      "upstream_revision": "905fe4fee2bd03f4852ecaacd9a004d84ed8441f",
+      "indexed_at": "2026-12-10T03:24:08.518659+00:00",
+      "refresh_status": "indexed",
+      "repository_license_spdx": "Apache-2.0",
+      "license_evidence": "github_repository_metadata_not_file_level",
+      "files_scanned": 49,
+      "scan_file_limit": 60,
+      "primary_capabilities": [],
+      "secondary_capabilities": [],
+      "roles": [],
+      "not_best_for": [],
+      "capability_scores": {},
+      "public_api_count": 215,
+      "api_level_counts": {
+        "primary_public": 2,
+        "documented_public": 213,
+        "internal_or_low_value": 9
       }
     }
   ]

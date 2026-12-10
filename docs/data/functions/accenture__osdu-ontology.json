@@ -1,0 +1,1042 @@
+{
+  "generated_at": "2026-12-10T03:23:39.687861+00:00",
+  "repository": "Accenture/OSDU-Ontology",
+  "language": "HTML",
+  "function_count": 54,
+  "functions": [
+    {
+      "name": "OntologyValidation.src.kg_rep.ClassRep.add_comment",
+      "kind": "method",
+      "signature": "add_comment(self, comment: str)",
+      "description": "Process and add a comment if it is not already associated with the class\nArgs:\n    comment (str): string description associated with the class",
+      "source_file": "OntologyValidation/src/kg_rep.py",
+      "source_line_start": 210,
+      "source_line_end": 217,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.kg_rep.ClassRep.add_comments",
+      "kind": "method",
+      "signature": "add_comments(self, comments: list)",
+      "description": "Process and add a list of comments if they are not already associated with the class\nArgs:\n    comments (list): list of string descriptions of the class",
+      "source_file": "OntologyValidation/src/kg_rep.py",
+      "source_line_start": 219,
+      "source_line_end": 226,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.kg_rep.ClassRep.add_subclasses",
+      "kind": "method",
+      "signature": "add_subclasses(self, subclass_list: list, process_name_flag: bool=True)",
+      "description": "Add a list of classes which inherit the current one, if not already listed\nArgs:\n    subclass_list (list): string names referencing OSDU classes",
+      "source_file": "OntologyValidation/src/kg_rep.py",
+      "source_line_start": 293,
+      "source_line_end": 300,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.kg_rep.ClassRep.add_superclass",
+      "kind": "method",
+      "signature": "add_superclass(self, superclass: str, process_name_flag=True) -> None",
+      "description": "Add a class which is inherited by the current one, if not already listed\nArgs:\n    superclass (str): string name referencing an OSDU class",
+      "source_file": "OntologyValidation/src/kg_rep.py",
+      "source_line_start": 231,
+      "source_line_end": 272,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.kg_rep.ClassRep.add_superclasses",
+      "kind": "method",
+      "signature": "add_superclasses(self, superclass_list: list, process_name_flag: bool=True)",
+      "description": "Add a list of classes which are inherited by the current one, if not already listed\nArgs:\n    superclass_list (list): string names referencing OSDU classes",
+      "source_file": "OntologyValidation/src/kg_rep.py",
+      "source_line_start": 274,
+      "source_line_end": 281,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.kg_rep.PropertyRep.add_comment",
+      "kind": "method",
+      "signature": "add_comment(self, comment: str) -> None",
+      "description": "Process and add a comment if it is not already associated with the property.\nArgs:\n    comment (str): string description of the property",
+      "source_file": "OntologyValidation/src/kg_rep.py",
+      "source_line_start": 120,
+      "source_line_end": 127,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.kg_rep.PropertyRep.add_domain",
+      "kind": "method",
+      "signature": "add_domain(self, domain_name: str) -> None",
+      "description": "Process and add a domain if it is not already associated with the property.\nArgs:\n    domain_name (str): string identifier for an ODSU class domain",
+      "source_file": "OntologyValidation/src/kg_rep.py",
+      "source_line_start": 98,
+      "source_line_end": 105,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.kg_rep.PropertyRep.add_pattern",
+      "kind": "method",
+      "signature": "add_pattern(self, pattern: str) -> None",
+      "description": "Process and add a pattern if it is not already associated with the property.\nArgs:\n    pattern (str): regex pattern identifying the string format this property may take on",
+      "source_file": "OntologyValidation/src/kg_rep.py",
+      "source_line_start": 132,
+      "source_line_end": 139,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.kg_rep.PropertyRep.change_range",
+      "kind": "method",
+      "signature": "change_range(self, range_name: str) -> None",
+      "description": "Change the range for this property to a specified string\n    WARNING: given string will not be formatted or checked.\n    Any class name in OSDU used as the range must be formatted externally",
+      "source_file": "OntologyValidation/src/kg_rep.py",
+      "source_line_start": 107,
+      "source_line_end": 118,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.kg_rep.PropertyRep.verify_match",
+      "kind": "method",
+      "signature": "verify_match(self, range_name: str, prop_type: str, replace_range=True) -> None",
+      "description": "Identify whether potential range and property types\nare compatible with this property. If so, updates the range.\nThis includes updating literal range types to more specific versions,\nand removing version numbers from the range name.\nIntended property type must match the original exactly.",
+      "source_file": "OntologyValidation/src/kg_rep.py",
+      "source_line_start": 141,
+      "source_line_end": 165,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.kg_rep.add_class_from_parameters",
+      "kind": "function",
+      "signature": "add_class_from_parameters(class_name: str, superclass_list: list, ontology_dict: dict, comments: list=[], pref_label: str='', subclass_list: list=[], verbose: bool=False, process_name_flag: bool=True) -> dict",
+      "description": "If a class has not yet been encountered,\n    creates a ClassRep object based on externally-specified parameters.\n    If a class has been encountered, updates the previously specified ClassRep object.",
+      "source_file": "OntologyValidation/src/kg_rep.py",
+      "source_line_start": 372,
+      "source_line_end": 417,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.kg_rep.add_property_from_parameters",
+      "kind": "function",
+      "signature": "add_property_from_parameters(property_name: str, domain_name: str, range_name: str, ontology_dict: dict, property_type: str=PropType.Datatype, comment: str='', pattern: str='', replace_range=True, verbose: bool=False) -> dict",
+      "description": "If a property has not yet been encountered,\n    creates a PropertyRep object based on externally-specified parameters.\n    If a property has been encountered, updates the previously specified PropertyRep object.",
+      "source_file": "OntologyValidation/src/kg_rep.py",
+      "source_line_start": 313,
+      "source_line_end": 369,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.metrics_calc.calc_adit_ln_metrics",
+      "kind": "function",
+      "signature": "calc_adit_ln_metrics(class_ontology_dict: dict, prop_ontology_dict: dict, inheritance_g: nx.MultiDiGraph) -> tuple[float, int]",
+      "description": "Calculate the average length of a path from a root ontology node to a leaf node (ADIT-LN),\n    and the number of classes that are not inherited by any other class (number of leaf classes, NOL).\n    Uses the inheritance graph of an ontology.\nArgs:\n    inheritance_g (nx.MultiDiGraph): Inheritance graph of the ontology, with edges pointing from superclass source to subclass target\nReturns:\n    float: value for ADIT-LN\n    int: value for NOL",
+      "source_file": "OntologyValidation/src/metrics_calc.py",
+      "source_line_start": 125,
+      "source_line_end": 186,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "a65da1ceb3ea57889628cbdc7410dc2b7f0f0cc6",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/metrics_calc.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.metrics_calc.calc_shortest_path_metrics",
+      "kind": "function",
+      "signature": "calc_shortest_path_metrics(ont_graph: nx.MultiDiGraph) -> tuple[float, float, int]",
+      "description": "Calculates shortest-paths-based topology metrics for a given graph.\n    Includes\n        Average number of shortest paths in the graph (avg_num_shortest_paths),\n        Average length of a given shortest path in the graph (avg_shortest_path),\n        Diameter of the graph, or shortest path length between the most distanced nodes in the graph (diameter)\nArgs:\n    ont_graph (nx.MultiDiGraph):\nReturns:\n    float: value for avg_num_shortest_paths\n    float: value for avg_shortest_path\n    int: value",
+      "source_file": "OntologyValidation/src/metrics_calc.py",
+      "source_line_start": 189,
+      "source_line_end": 214,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "a65da1ceb3ea57889628cbdc7410dc2b7f0f0cc6",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/metrics_calc.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.metrics_calc.compute_metrics",
+      "kind": "function",
+      "signature": "compute_metrics(class_ontology_dict: dict, prop_ontology_dict: dict) -> dict",
+      "description": "Generates a dictionary of metrics\n    Keys:\n        \"ADIT-LN\" - the average length of a path from a root ontology node to a leaf node\n        \"Average number of shortest paths\" - the average number of shortest paths between nodes\n        \"Number of classes\" - the total number of classes/nodes in the ontology\n        \"Number of inheritance relationships\" - the total number of superclass edges in the ontology\n        \"Number of property relationships\" - the total number of property edges in the on",
+      "source_file": "OntologyValidation/src/metrics_calc.py",
+      "source_line_start": 9,
+      "source_line_end": 81,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "a65da1ceb3ea57889628cbdc7410dc2b7f0f0cc6",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/metrics_calc.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.str_utils.extract_version",
+      "kind": "function",
+      "signature": "extract_version(url: str) -> int",
+      "description": "Extract a 3-digit integer representing the version number of the schema file,\n    from the filename\nArgs:\n    url (str): a filename or relative url, ending in format \"filename.x1.x2.x3.json\nReturns:\n    int: 3-digit integer representing a 3-digit version number, returned as x1*100 + x2*10 + x3",
+      "source_file": "OntologyValidation/src/str_utils.py",
+      "source_line_start": 121,
+      "source_line_end": 134,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.str_utils.has_prefix",
+      "kind": "function",
+      "signature": "has_prefix(value: str) -> bool",
+      "description": "Returns true if the string input takes a form 'prefix:classOrProperty'\nArgs:\n    value (str): string input to be checked\nReturns:\n    bool: true if the string input takes a form 'prefix:classOrProperty'",
+      "source_file": "OntologyValidation/src/str_utils.py",
+      "source_line_start": 148,
+      "source_line_end": 155,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.str_utils.lower_process_name",
+      "kind": "function",
+      "signature": "lower_process_name(property_name: str) -> str",
+      "description": "_summary_\nArgs:\n    prop_name (str): _description_\nReturns:\n    str: _description_",
+      "source_file": "OntologyValidation/src/str_utils.py",
+      "source_line_start": 81,
+      "source_line_end": 88,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.str_utils.process_comment",
+      "kind": "function",
+      "signature": "process_comment(comment: str) -> str",
+      "description": "Removes slashes, quotes, and newline characters from a string, to be formatted as a comment.\nArgs:\n    comment (str): String to be processed.\nReturns:\n    str: Processed string.",
+      "source_file": "OntologyValidation/src/str_utils.py",
+      "source_line_start": 35,
+      "source_line_end": 42,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.str_utils.process_comments",
+      "kind": "function",
+      "signature": "process_comments(comments: list) -> list",
+      "description": "Removes slashes, quotes, and newline characters from a list of strings, all to be formatted as comments.\nArgs:\n    comments (list): Strings to be processed.\nReturns:\n    list: Processed strings.",
+      "source_file": "OntologyValidation/src/str_utils.py",
+      "source_line_start": 45,
+      "source_line_end": 57,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.str_utils.process_name",
+      "kind": "function",
+      "signature": "process_name(name: str) -> str",
+      "description": "Removes asterisks and periods from a string, to be formatted as a name for a class or property.\nArgs:\n    name (str): String to be processed.\nReturns:\n    str: Processed string.",
+      "source_file": "OntologyValidation/src/str_utils.py",
+      "source_line_start": 19,
+      "source_line_end": 27,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.str_utils.process_new_patterns",
+      "kind": "function",
+      "signature": "process_new_patterns(pattern: str) -> list",
+      "description": "Introduces a correct pattern of slashes to a list of strings representing regex patterns.\nArgs:\n    patterns (list): Strings to be processed.\nReturns:\n    list: Processed strings.",
+      "source_file": "OntologyValidation/src/str_utils.py",
+      "source_line_start": 70,
+      "source_line_end": 78,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.str_utils.process_pattern",
+      "kind": "function",
+      "signature": "process_pattern(pattern: str) -> str",
+      "description": "Introduces a correct pattern of slashes to a string representing a regex pattern.\nArgs:\n    pattern (str): String to be processed.\nReturns:\n    str: Processed string.",
+      "source_file": "OntologyValidation/src/str_utils.py",
+      "source_line_start": 60,
+      "source_line_end": 67,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.str_utils.split_camelcase",
+      "kind": "function",
+      "signature": "split_camelcase(name: str) -> list",
+      "description": "_summary_\nArgs:\n    name (str): _description_\nReturns:\n    str: _description_",
+      "source_file": "OntologyValidation/src/str_utils.py",
+      "source_line_start": 91,
+      "source_line_end": 100,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "OntologyValidation.src.str_utils.strip_whitespace",
+      "kind": "function",
+      "signature": "strip_whitespace(name: str) -> str",
+      "description": "Remove any instance of whitespace from a string\nArgs:\n    name (str): String to be stripped of whitespace. This string should be the name of a class or property.\nReturns:\n    str: Whitespace-stripped string.",
+      "source_file": "OntologyValidation/src/str_utils.py",
+      "source_line_start": 5,
+      "source_line_end": 12,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/OntologyValidation/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "create_ontology.add_class_from_schema_dict",
+      "kind": "function",
+      "signature": "add_class_from_schema_dict(key: str, schema: dict, verbose: bool=False)",
+      "description": "Explores a JSON dictionary-represented file in the full set of JSON schemas, to\n    create representations the class described by the file, and related properties and classes.\n    Populates dictionaries of classes and properties based on exploration.",
+      "source_file": "create_ontology.py",
+      "source_line_start": 104,
+      "source_line_end": 239,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "01f6e18a8ac4db57c879c0f99d3ae32acc616c34",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/create_ontology.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "create_ontology.add_property_from_schema_dict",
+      "kind": "function",
+      "signature": "add_property_from_schema_dict(property_name: str, property_dict: dict, class_name: str, verbose: bool=False) -> (dict, dict, dict)",
+      "description": "Explores a property dictionary in a JSON schema file, to\n    identify properties corresponding to a higher-level class.\n    Populates dictionaries of classes and properties based on exploration.",
+      "source_file": "create_ontology.py",
+      "source_line_start": 242,
+      "source_line_end": 579,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "01f6e18a8ac4db57c879c0f99d3ae32acc616c34",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/create_ontology.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "json_utils.load_schemas",
+      "kind": "function",
+      "signature": "load_schemas(schema_path: str) -> dict",
+      "description": "_summary_\nBorrows from 2-scripts/load_manifest_scripts/src/loading_manifest/csv_to_json.py in\n    https://community.opengroup.org/osdu/platform/data-flow/data-loading/open-test-data/-/blob/master/rc--3.0.0/2-scripts/",
+      "source_file": "src/json_utils.py",
+      "source_line_start": 6,
+      "source_line_end": 68,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "7729f27efe92ce316b54fcf68283bccc1d4a646f",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/json_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "kg_rep.ClassRep.add_comment",
+      "kind": "method",
+      "signature": "add_comment(self, comment: str)",
+      "description": "Process and add a comment if it is not already associated with the class\nArgs:\n    comment (str): string description associated with the class",
+      "source_file": "src/kg_rep.py",
+      "source_line_start": 210,
+      "source_line_end": 217,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "kg_rep.ClassRep.add_comments",
+      "kind": "method",
+      "signature": "add_comments(self, comments: list)",
+      "description": "Process and add a list of comments if they are not already associated with the class\nArgs:\n    comments (list): list of string descriptions of the class",
+      "source_file": "src/kg_rep.py",
+      "source_line_start": 219,
+      "source_line_end": 226,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "kg_rep.ClassRep.add_subclasses",
+      "kind": "method",
+      "signature": "add_subclasses(self, subclass_list: list, process_name_flag: bool=True)",
+      "description": "Add a list of classes which inherit the current one, if not already listed\nArgs:\n    subclass_list (list): string names referencing OSDU classes",
+      "source_file": "src/kg_rep.py",
+      "source_line_start": 293,
+      "source_line_end": 300,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "kg_rep.ClassRep.add_superclass",
+      "kind": "method",
+      "signature": "add_superclass(self, superclass: str, process_name_flag=True) -> None",
+      "description": "Add a class which is inherited by the current one, if not already listed\nArgs:\n    superclass (str): string name referencing an OSDU class",
+      "source_file": "src/kg_rep.py",
+      "source_line_start": 231,
+      "source_line_end": 272,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "kg_rep.ClassRep.add_superclasses",
+      "kind": "method",
+      "signature": "add_superclasses(self, superclass_list: list, process_name_flag: bool=True)",
+      "description": "Add a list of classes which are inherited by the current one, if not already listed\nArgs:\n    superclass_list (list): string names referencing OSDU classes",
+      "source_file": "src/kg_rep.py",
+      "source_line_start": 274,
+      "source_line_end": 281,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "kg_rep.PropertyRep.add_comment",
+      "kind": "method",
+      "signature": "add_comment(self, comment: str) -> None",
+      "description": "Process and add a comment if it is not already associated with the property.\nArgs:\n    comment (str): string description of the property",
+      "source_file": "src/kg_rep.py",
+      "source_line_start": 120,
+      "source_line_end": 127,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "kg_rep.PropertyRep.add_domain",
+      "kind": "method",
+      "signature": "add_domain(self, domain_name: str) -> None",
+      "description": "Process and add a domain if it is not already associated with the property.\nArgs:\n    domain_name (str): string identifier for an ODSU class domain",
+      "source_file": "src/kg_rep.py",
+      "source_line_start": 98,
+      "source_line_end": 105,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "kg_rep.PropertyRep.add_pattern",
+      "kind": "method",
+      "signature": "add_pattern(self, pattern: str) -> None",
+      "description": "Process and add a pattern if it is not already associated with the property.\nArgs:\n    pattern (str): regex pattern identifying the string format this property may take on",
+      "source_file": "src/kg_rep.py",
+      "source_line_start": 132,
+      "source_line_end": 139,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "kg_rep.PropertyRep.change_range",
+      "kind": "method",
+      "signature": "change_range(self, range_name: str) -> None",
+      "description": "Change the range for this property to a specified string\n    WARNING: given string will not be formatted or checked.\n    Any class name in OSDU used as the range must be formatted externally",
+      "source_file": "src/kg_rep.py",
+      "source_line_start": 107,
+      "source_line_end": 118,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "kg_rep.PropertyRep.verify_match",
+      "kind": "method",
+      "signature": "verify_match(self, range_name: str, prop_type: str, replace_range=True) -> None",
+      "description": "Identify whether potential range and property types\nare compatible with this property. If so, updates the range.\nThis includes updating literal range types to more specific versions,\nand removing version numbers from the range name.\nIntended property type must match the original exactly.",
+      "source_file": "src/kg_rep.py",
+      "source_line_start": 141,
+      "source_line_end": 165,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "kg_rep.add_class_from_parameters",
+      "kind": "function",
+      "signature": "add_class_from_parameters(class_name: str, superclass_list: list, ontology_dict: dict, comments: list=[], pref_label: str='', subclass_list: list=[], verbose: bool=False, process_name_flag: bool=True) -> dict",
+      "description": "If a class has not yet been encountered,\n    creates a ClassRep object based on externally-specified parameters.\n    If a class has been encountered, updates the previously specified ClassRep object.",
+      "source_file": "src/kg_rep.py",
+      "source_line_start": 372,
+      "source_line_end": 417,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "kg_rep.add_property_from_parameters",
+      "kind": "function",
+      "signature": "add_property_from_parameters(property_name: str, domain_name: str, range_name: str, ontology_dict: dict, property_type: str=PropType.Datatype, comment: str='', pattern: str='', replace_range=True, verbose: bool=False) -> dict",
+      "description": "If a property has not yet been encountered,\n    creates a PropertyRep object based on externally-specified parameters.\n    If a property has been encountered, updates the previously specified PropertyRep object.",
+      "source_file": "src/kg_rep.py",
+      "source_line_start": 313,
+      "source_line_end": 369,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "396f5863389c73c3d275fe86528fcad4ea6a87b8",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/kg_rep.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "metrics_calc.calc_adit_ln_metrics",
+      "kind": "function",
+      "signature": "calc_adit_ln_metrics(class_ontology_dict: dict, prop_ontology_dict: dict, inheritance_g: nx.MultiDiGraph) -> tuple[float, int]",
+      "description": "Calculate the average length of a path from a root ontology node to a leaf node (ADIT-LN),\n    and the number of classes that are not inherited by any other class (number of leaf classes, NOL).\n    Uses the inheritance graph of an ontology.\nArgs:\n    inheritance_g (nx.MultiDiGraph): Inheritance graph of the ontology, with edges pointing from superclass source to subclass target\nReturns:\n    float: value for ADIT-LN\n    int: value for NOL",
+      "source_file": "src/metrics_calc.py",
+      "source_line_start": 125,
+      "source_line_end": 186,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "a65da1ceb3ea57889628cbdc7410dc2b7f0f0cc6",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/metrics_calc.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "metrics_calc.calc_shortest_path_metrics",
+      "kind": "function",
+      "signature": "calc_shortest_path_metrics(ont_graph: nx.MultiDiGraph) -> tuple[float, float, int]",
+      "description": "Calculates shortest-paths-based topology metrics for a given graph.\n    Includes\n        Average number of shortest paths in the graph (avg_num_shortest_paths),\n        Average length of a given shortest path in the graph (avg_shortest_path),\n        Diameter of the graph, or shortest path length between the most distanced nodes in the graph (diameter)\nArgs:\n    ont_graph (nx.MultiDiGraph):\nReturns:\n    float: value for avg_num_shortest_paths\n    float: value for avg_shortest_path\n    int: value",
+      "source_file": "src/metrics_calc.py",
+      "source_line_start": 189,
+      "source_line_end": 214,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "a65da1ceb3ea57889628cbdc7410dc2b7f0f0cc6",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/metrics_calc.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "metrics_calc.compute_metrics",
+      "kind": "function",
+      "signature": "compute_metrics(class_ontology_dict: dict, prop_ontology_dict: dict) -> dict",
+      "description": "Generates a dictionary of metrics\n    Keys:\n        \"ADIT-LN\" - the average length of a path from a root ontology node to a leaf node\n        \"Average number of shortest paths\" - the average number of shortest paths between nodes\n        \"Number of classes\" - the total number of classes/nodes in the ontology\n        \"Number of inheritance relationships\" - the total number of superclass edges in the ontology\n        \"Number of property relationships\" - the total number of property edges in the on",
+      "source_file": "src/metrics_calc.py",
+      "source_line_start": 9,
+      "source_line_end": 81,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "a65da1ceb3ea57889628cbdc7410dc2b7f0f0cc6",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/metrics_calc.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "str_utils.extract_version",
+      "kind": "function",
+      "signature": "extract_version(url: str) -> int",
+      "description": "Extract a 3-digit integer representing the version number of the schema file,\n    from the filename\nArgs:\n    url (str): a filename or relative url, ending in format \"filename.x1.x2.x3.json\nReturns:\n    int: 3-digit integer representing a 3-digit version number, returned as x1*100 + x2*10 + x3",
+      "source_file": "src/str_utils.py",
+      "source_line_start": 121,
+      "source_line_end": 134,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "str_utils.has_prefix",
+      "kind": "function",
+      "signature": "has_prefix(value: str) -> bool",
+      "description": "Returns true if the string input takes a form 'prefix:classOrProperty'\nArgs:\n    value (str): string input to be checked\nReturns:\n    bool: true if the string input takes a form 'prefix:classOrProperty'",
+      "source_file": "src/str_utils.py",
+      "source_line_start": 148,
+      "source_line_end": 155,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "str_utils.lower_process_name",
+      "kind": "function",
+      "signature": "lower_process_name(property_name: str) -> str",
+      "description": "_summary_\nArgs:\n    prop_name (str): _description_\nReturns:\n    str: _description_",
+      "source_file": "src/str_utils.py",
+      "source_line_start": 81,
+      "source_line_end": 88,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "str_utils.process_comment",
+      "kind": "function",
+      "signature": "process_comment(comment: str) -> str",
+      "description": "Removes slashes, quotes, and newline characters from a string, to be formatted as a comment.\nArgs:\n    comment (str): String to be processed.\nReturns:\n    str: Processed string.",
+      "source_file": "src/str_utils.py",
+      "source_line_start": 35,
+      "source_line_end": 42,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "str_utils.process_comments",
+      "kind": "function",
+      "signature": "process_comments(comments: list) -> list",
+      "description": "Removes slashes, quotes, and newline characters from a list of strings, all to be formatted as comments.\nArgs:\n    comments (list): Strings to be processed.\nReturns:\n    list: Processed strings.",
+      "source_file": "src/str_utils.py",
+      "source_line_start": 45,
+      "source_line_end": 57,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "str_utils.process_name",
+      "kind": "function",
+      "signature": "process_name(name: str) -> str",
+      "description": "Removes asterisks and periods from a string, to be formatted as a name for a class or property.\nArgs:\n    name (str): String to be processed.\nReturns:\n    str: Processed string.",
+      "source_file": "src/str_utils.py",
+      "source_line_start": 19,
+      "source_line_end": 27,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "str_utils.process_new_patterns",
+      "kind": "function",
+      "signature": "process_new_patterns(pattern: str) -> list",
+      "description": "Introduces a correct pattern of slashes to a list of strings representing regex patterns.\nArgs:\n    patterns (list): Strings to be processed.\nReturns:\n    list: Processed strings.",
+      "source_file": "src/str_utils.py",
+      "source_line_start": 70,
+      "source_line_end": 78,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "str_utils.process_pattern",
+      "kind": "function",
+      "signature": "process_pattern(pattern: str) -> str",
+      "description": "Introduces a correct pattern of slashes to a string representing a regex pattern.\nArgs:\n    pattern (str): String to be processed.\nReturns:\n    str: Processed string.",
+      "source_file": "src/str_utils.py",
+      "source_line_start": 60,
+      "source_line_end": 67,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "str_utils.split_camelcase",
+      "kind": "function",
+      "signature": "split_camelcase(name: str) -> list",
+      "description": "_summary_\nArgs:\n    name (str): _description_\nReturns:\n    str: _description_",
+      "source_file": "src/str_utils.py",
+      "source_line_start": 91,
+      "source_line_end": 100,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "str_utils.strip_whitespace",
+      "kind": "function",
+      "signature": "strip_whitespace(name: str) -> str",
+      "description": "Remove any instance of whitespace from a string\nArgs:\n    name (str): String to be stripped of whitespace. This string should be the name of a class or property.\nReturns:\n    str: Whitespace-stripped string.",
+      "source_file": "src/str_utils.py",
+      "source_line_start": 5,
+      "source_line_end": 12,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "bc522a47333b0dccbffab6376466d2c0c4f0df56",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/str_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "ttl_utils.assemble_ttl",
+      "kind": "function",
+      "signature": "assemble_ttl(class_ontology_dict: dict, prop_ontology_dict: dict, url_to_classname_dict: dict, array_properties_dict: dict, dest_filepath: str, write_file: bool=True) -> None",
+      "description": "Use linked graph of ClassRep and PropertyRep objects,\nas well as dictionary linking filename URLs to class names,\nto assemble the OWL-based TTL file",
+      "source_file": "src/ttl_utils.py",
+      "source_line_start": 104,
+      "source_line_end": 313,
+      "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+      "source_blob_sha": "b5821bb3a76e0450e1df64914df2a2654a5e5c65",
+      "source_url": "https://github.com/Accenture/OSDU-Ontology/blob/a7da93894d30cec8501c0b5d6f6748d688516d2b/src/ttl_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    }
+  ],
+  "index_schema": 2,
+  "upstream_revision": "a7da93894d30cec8501c0b5d6f6748d688516d2b",
+  "indexed_at": "2026-12-10T03:24:02.431522+00:00",
+  "refresh_status": "indexed",
+  "repository_license_spdx": "Apache-2.0",
+  "license_evidence": "github_repository_metadata_not_file_level",
+  "files_scanned": 14,
+  "scan_file_limit": 60
+}

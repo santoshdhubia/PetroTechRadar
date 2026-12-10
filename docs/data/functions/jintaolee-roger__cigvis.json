@@ -1,0 +1,3668 @@
+{
+  "generated_at": "2026-12-10T03:23:39.687861+00:00",
+  "repository": "JintaoLee-Roger/cigvis",
+  "language": "Python",
+  "function_count": 189,
+  "functions": [
+    {
+      "name": "cigvis.plotlyplot.add_mask",
+      "kind": "function",
+      "signature": "add_mask(nodes: List, volume: Union[List, np.ndarray], clim: Union[List, Tuple]=None, cmap: Union[str, Dict]=None, interpolation: str='linear', alpha=None, excpt=None, method: str='auto', texture_format: str='auto', preproc_func: Callable=None, *, clims: Union[List, Tuple]=None, cmaps: Union[str, Dict]=None, preproc_funcs: Callable=None, show_cbar: bool=False, cbar_params: Dict=None, nancolor=None, **kwargs) -> List",
+      "description": "Add a mask/overlay volume to Plotly slice specs.",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 732,
+      "source_line_end": 872,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 13,
+      "evidence": [
+        "documentation",
+        "package/public export",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.create_slices",
+      "kind": "function",
+      "signature": "create_slices(volume: np.ndarray, pos: Union[List, Dict]=None, clim: List=None, cmap: str='Petrel', scale: float=1, show_cbar: bool=False, cbar_params: Dict=None, interpolation: str='cubic', texture_format=None, display_range: Dict=None, nancolor=None, **kwargs)",
+      "description": "Create slice specs. Specs are materialized into Plotly traces by ``plot3D``.",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 655,
+      "source_line_end": 729,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 13,
+      "evidence": [
+        "documentation",
+        "package/public export",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.add_mask",
+      "kind": "function",
+      "signature": "add_mask(nodes: List, volume: np.ndarray, cmap=None, clim=None, alpha: Optional[float]=0.7, excpt: Optional[str]='min') -> List",
+      "description": "Add one overlay volume on top of the slice.",
+      "source_file": "cigvis/sliceviewer/__init__.py",
+      "source_line_start": 110,
+      "source_line_end": 138,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "cbc72339ac533d263619ccd63db82e2b7584f4bb",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 13,
+      "evidence": [
+        "documentation",
+        "package/public export",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.create_slice",
+      "kind": "function",
+      "signature": "create_slice(volume: np.ndarray, display_axes: Optional[Sequence[int]]=None, indices: Optional[Union[Dict[int, int], Sequence[int]]]=None, cmap: str='gray', clim: Optional[List]=None, aspect: Union[str, float]=1.0, interpolation: Optional[Union[str, bool]]='nearest', render_mode: str='rgba', axis_labels: Optional[Sequence[str]]=None) -> List[SliceNode]",
+      "description": "Create a 2D slice node from a 2D/3D/4D array.",
+      "source_file": "cigvis/sliceviewer/__init__.py",
+      "source_line_start": 41,
+      "source_line_end": 107,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "cbc72339ac533d263619ccd63db82e2b7584f4bb",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 13,
+      "evidence": [
+        "documentation",
+        "package/public export",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.Plot3DGui",
+      "kind": "class",
+      "signature": "Plot3DGui",
+      "description": "Options that control the optional PySide6 GUI shell in ``plot3D``.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 160,
+      "source_line_end": 164,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 13,
+      "evidence": [
+        "documentation",
+        "package/public export",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.Plot3DSave",
+      "kind": "class",
+      "signature": "Plot3DSave",
+      "description": "Options that control automatic screenshots in ``plot3D``.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 130,
+      "source_line_end": 136,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 13,
+      "evidence": [
+        "documentation",
+        "package/public export",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.Plot3DView",
+      "kind": "class",
+      "signature": "Plot3DView",
+      "description": "Options that control the 3D view/canvas created by ``plot3D``.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 107,
+      "source_line_end": 126,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 13,
+      "evidence": [
+        "documentation",
+        "package/public export",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.add_mask",
+      "kind": "function",
+      "signature": "add_mask(nodes: List, volume: Union[List, np.ndarray], clim: Union[List, Tuple]=None, cmap: Union[str, Dict]=None, interpolation: str='linear', alpha=None, excpt=None, method: str='auto', texture_format: str='auto', preproc_func: Callable=None, *, clims: Union[List, Tuple]=None, cmaps: Union[str, Dict]=None, preproc_funcs: Callable=None, **kwargs) -> List",
+      "description": "Add Mask/Overlay volumes",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 537,
+      "source_line_end": 698,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 12,
+      "evidence": [
+        "documentation",
+        "package/public export",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_slices",
+      "kind": "function",
+      "signature": "create_slices(volume: np.ndarray, pos: Union[List, Dict]=None, clim: List=None, cmap: str='Petrel', interpolation: str='cubic', texture_format=None, display_range: Dict=None, intersection_lines: bool=True, line_color=(1, 1, 1), line_width=2.0, **kwargs) -> List",
+      "description": "create a slice node",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 465,
+      "source_line_end": 534,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 12,
+      "evidence": [
+        "documentation",
+        "package/public export",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.plot3D",
+      "kind": "function",
+      "signature": "plot3D(nodes: List, *args, view: Union[Dict, Plot3DView]=None, save: Union[str, Dict, Plot3DSave]=None, cbar: Union[bool, Dict, Plot3DColorbar]=None, gui: Union[bool, Dict, Plot3DGui]=False, run_app: bool=True, **kwargs)",
+      "description": "Plot 3D vispy nodes.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 2047,
+      "source_line_end": 2210,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 12,
+      "evidence": [
+        "documentation",
+        "package/public export",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.ExceptionWrapper",
+      "kind": "class",
+      "signature": "ExceptionWrapper",
+      "description": "Copy from `trimesh.exceptions.ExceptionWrapper`",
+      "source_file": "cigvis/__init__.py",
+      "source_line_start": 33,
+      "source_line_end": 58,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69356aa3f2661d56018c77c45ac6697f9055dc8e",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.PlotlySpec",
+      "kind": "class",
+      "signature": "PlotlySpec",
+      "description": "Lightweight Plotly backend object compiled by ``plot3D``.",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 107,
+      "source_line_end": 111,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.compile_traces",
+      "kind": "function",
+      "signature": "compile_traces(nodes) -> List",
+      "description": "Compile Plotly specs and raw Plotly traces into a flat trace list.",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 639,
+      "source_line_end": 652,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.create_line_logs",
+      "kind": "function",
+      "signature": "create_line_logs(logs, cmap='jet', line_width=8)",
+      "description": "logs can be a np.ndarray (one log), or List of np.ndarray (muti-logs).\neach element's shape is (N, 3) or (N, 4).\neach row is (x, y, z) or (x, y, z, value)",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 973,
+      "source_line_end": 988,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.add_scatter",
+      "kind": "function",
+      "signature": "add_scatter(x, y, name: str='scatter', mode: str='markers', color: str='cyan', size: float=6, axes: Optional[Sequence[int]]=None, **kwargs) -> List[go.Scatter]",
+      "description": "Add a generic scatter or line annotation.",
+      "source_file": "cigvis/sliceviewer/__init__.py",
+      "source_line_start": 213,
+      "source_line_end": 237,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "cbc72339ac533d263619ccd63db82e2b7584f4bb",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.splat.SplatVisual",
+      "kind": "class",
+      "signature": "SplatVisual",
+      "description": "Gaussian splatting visual (GL_POINTS) for point clouds / voxel masks.",
+      "source_file": "cigvis/vispynodes/splat.py",
+      "source_line_start": 128,
+      "source_line_end": 406,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "9faef85c4498a553bb1469cacab106b719f7011a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/splat.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.Plot3DColorbar",
+      "kind": "class",
+      "signature": "Plot3DColorbar",
+      "description": "Options used when updating/saving colorbars in ``plot3D``.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 140,
+      "source_line_end": 156,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_Line_logs",
+      "kind": "function",
+      "signature": "create_Line_logs(*args, **kwargs)",
+      "description": "Deprecated alias for :func:`create_line_logs`.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 1347,
+      "source_line_end": 1349,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_arbitrary_line",
+      "kind": "function",
+      "signature": "create_arbitrary_line(path=None, anchor=None, data=None, volume=None, nodes=None, cmap='gray', clim=None, hstep=1, vstep=1, **kwargs)",
+      "description": "Create an arbitrary line mesh node. \nYou can pass one of `path` or `anchor` to define the arbitrary line path in X-Y pane.\nYou also need to pass one of `data` or `volume` to define arbitrary line values, and if `data` is None, will interpolate from `volume`.\nTo show the arbitrary line, you need pass `cmap`, `clim` to define the colors. \nYou can also pass `nodes`, we will use the `cmap` and `clim` of AxisAlignedImage in `nodes` to define the colors, and the `cmap`, `clim` will be ignore.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 1722,
+      "source_line_end": 1771,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_bodies",
+      "kind": "function",
+      "signature": "create_bodies(volume: np.ndarray, level: float, margin: float=None, color: str='yellow', filter_sigma: Union[float, List]=None, shading: str='smooth', dyn_light: bool=True, **kwargs) -> List",
+      "description": "using marching_cubes to find meshs (its vertices and faces), \nand the then use vispy.scene.visuals.Mesh to show them",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 1183,
+      "source_line_end": 1250,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_bodys",
+      "kind": "function",
+      "signature": "create_bodys(*args, **kwargs) -> List",
+      "description": "Deprecated alias for :func:`create_bodies`.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 1257,
+      "source_line_end": 1259,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_colorbar",
+      "kind": "function",
+      "signature": "create_colorbar(cmap, clim: List, discrete: bool=False, disc_ticks: Union[List, Dict]=None, label_str: str='', preserve_alpha: bool=False, **kwargs) -> Colorbar",
+      "description": "create a `Colorbar` instance. To draw colorbar, must spacify \n`size` params or call `colorbar.update_size(size)` function.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 725,
+      "source_line_end": 769,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_colorbar_from_nodes",
+      "kind": "function",
+      "signature": "create_colorbar_from_nodes(nodes, label_str='', select='auto', idx=0, idx2=0, preserve_alpha: bool=False, **kwargs)",
+      "description": "nodes : List\n    List of nodes\nselect : str\n    One of 'auto', 'last', 'slices', 'mask', 'surface', 'logs', 'fault_skin', 'line_logs'.\n    If 'auto', select 'mask' > 'surface' > 'slices' > 'logs' > 'line_logs' > 'mesh'.\n    If 'last', select the node[-1]\nidx : int\n    If there are multiple `select` nodes, select the idx-th node. If only one, ignore this parameter.\nidx2 : int\n    If there are multiple `cmap` and `clim` for a node, select the idx2-th cmap and clim. If only one, ignore this paramet",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 772,
+      "source_line_end": 900,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_point_cloud",
+      "kind": "function",
+      "signature": "create_point_cloud(points: np.ndarray, values: np.ndarray=None, cmap: str='viridis', clim: List=None, color=None, colors: np.ndarray=None, size: float=4.0, symbol: str='o', edge_color=None, edge_width: float=0, max_points: int=None, seed: int=0, depth_test: bool=True, depth_mask: bool=True, blend: bool=False, **kwargs)",
+      "description": "Create a lightweight VisPy marker point-cloud node.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 1597,
+      "source_line_end": 1678,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_points",
+      "kind": "function",
+      "signature": "create_points(points: np.ndarray, r: float=2, color: str='green', cmap='jet', clim=None, shading='flat', dyn_light=True, **kwargs)",
+      "description": "create a node to show points using Mesh instead of Marker",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 1469,
+      "source_line_end": 1536,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_splats",
+      "kind": "function",
+      "signature": "create_splats(pos: np.ndarray, values: np.ndarray=None, cmap: str='viridis', clim: List=None, color=None, size=None, mode: str='surface', scaling: str=None, alpha: float=None, sigma_rel: float=None, cutoff: float=None, antialias: float=1.0, canvas_size_limits: Tuple[float, float]=None, max_points: int=None, seed: int=0, premultiply: bool=True, depth_test: bool=True, depth_mask: bool=None, **kwargs) -> List",
+      "description": "Create a Gaussian splat node from point positions.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 363,
+      "source_line_end": 462,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.plot3D",
+      "kind": "function",
+      "signature": "plot3D(nodes, **kwargs)",
+      "description": "",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 1017,
+      "source_line_end": 1051,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "package/public export",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.gui.gui2d",
+      "kind": "function",
+      "signature": "gui2d(*_args, **_kwargs)",
+      "description": "Removed standalone 2D GUI entry point.",
+      "source_file": "cigvis/gui/__init__.py",
+      "source_line_start": 28,
+      "source_line_end": 30,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "a760391fad5a0d58e583917db839225d9b0021ac",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/gui/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.gui.gui3d",
+      "kind": "function",
+      "signature": "gui3d(*_args, **_kwargs)",
+      "description": "Removed standalone 3D GUI entry point.",
+      "source_file": "cigvis/gui/__init__.py",
+      "source_line_start": 33,
+      "source_line_end": 35,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "a760391fad5a0d58e583917db839225d9b0021ac",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/gui/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.meshs.well_logs.rotate",
+      "kind": "function",
+      "signature": "rotate(angle, axis, dtype=None)",
+      "description": "This function is from vispy.utils.transforms",
+      "source_file": "cigvis/meshs/well_logs.py",
+      "source_line_start": 187,
+      "source_line_end": 215,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "0d61ac66792935d94770179e195c9d87c6a68867",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/meshs/well_logs.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.create_overlay",
+      "kind": "function",
+      "signature": "create_overlay(bg_volume: np.ndarray, fg_volume: np.ndarray, pos: Union[List, Dict]=None, bg_clim: List=None, fg_clim: List=None, bg_cmap: str='Petrel', fg_cmap: str=None, show_cbar: bool=False, cbar_type: str='fg', bg_interpolation: str='cubic', fg_interpolation: str='linear', **kwargs)",
+      "description": "Deprecated-style overlay helper.",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 875,
+      "source_line_end": 945,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.create_well_logs",
+      "kind": "function",
+      "signature": "create_well_logs(*args, **kwargs)",
+      "description": "use Mesh3D to create tube logs",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 991,
+      "source_line_end": 997,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.add_fault",
+      "kind": "function",
+      "signature": "add_fault(x, y, name: str='fault', color: str='red', width: float=1.5, axes: Optional[Sequence[int]]=None) -> List[go.Scatter]",
+      "description": "Add a fault line annotation.",
+      "source_file": "cigvis/sliceviewer/__init__.py",
+      "source_line_start": 168,
+      "source_line_end": 186,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "cbc72339ac533d263619ccd63db82e2b7584f4bb",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.add_horizon",
+      "kind": "function",
+      "signature": "add_horizon(x, y, name: str='horizon', color: str='yellow', width: float=1.5, axes: Optional[Sequence[int]]=None) -> List[go.Scatter]",
+      "description": "Add a horizon line annotation.",
+      "source_file": "cigvis/sliceviewer/__init__.py",
+      "source_line_start": 141,
+      "source_line_end": 165,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "cbc72339ac533d263619ccd63db82e2b7584f4bb",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.add_well",
+      "kind": "function",
+      "signature": "add_well(x, y, name: str='well', color: str='white', size: float=6, axes: Optional[Sequence[int]]=None) -> List[go.Scatter]",
+      "description": "Add well positions as scatter points.",
+      "source_file": "cigvis/sliceviewer/__init__.py",
+      "source_line_start": 189,
+      "source_line_end": 210,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "cbc72339ac533d263619ccd63db82e2b7584f4bb",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.viewer.build_layout",
+      "kind": "function",
+      "signature": "build_layout(nodes: Union[List, List[List]], title: str='', cbar_label: str='Amplitude', grid: Optional[Tuple[int, int]]=None, plot_width: Optional[int]=None, plot_height: int=430, xlim: Optional[Sequence[float]]=None, ylim: Optional[Sequence[float]]=None)",
+      "description": "Build the Panel layout without starting or updating a server.",
+      "source_file": "cigvis/sliceviewer/viewer.py",
+      "source_line_start": 163,
+      "source_line_end": 185,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fd48ddc4e66394f825f727a20d4c512c08f717a3",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/viewer.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.viewer.link",
+      "kind": "function",
+      "signature": "link(nodes1: List, nodes2: List)",
+      "description": "Explicitly link two node lists for comparison layouts.",
+      "source_file": "cigvis/sliceviewer/viewer.py",
+      "source_line_start": 153,
+      "source_line_end": 160,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fd48ddc4e66394f825f727a20d4c512c08f717a3",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/viewer.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.viewer.show",
+      "kind": "function",
+      "signature": "show(nodes: Union[List, List[List]], server: Optional[SliceViewerServer]=None, port: int=5007, address: str=_DEFAULT_ADDRESS, title: str='', cbar_label: str='Amplitude', grid: Optional[Tuple[int, int]]=None, plot_width: Optional[int]=None, plot_height: int=430, xlim: Optional[Sequence[float]]=None, ylim: Optional[Sequence[float]]=None, launch: bool=True, **kwargs)",
+      "description": "Build a Panel+Plotly interactive slice viewer.",
+      "source_file": "cigvis/sliceviewer/viewer.py",
+      "source_line_start": 188,
+      "source_line_end": 227,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fd48ddc4e66394f825f727a20d4c512c08f717a3",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/viewer.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.utils.utils.deprecated",
+      "kind": "function",
+      "signature": "deprecated(custom_message=None, replacement=None, deprecated_in=DEPRECATION_VERSION, remove_in=DEPRECATION_REMOVAL_VERSION)",
+      "description": "Decorator to mark functions as deprecated with an optional custom message\nand replacement function name.",
+      "source_file": "cigvis/utils/utils.py",
+      "source_line_start": 35,
+      "source_line_end": 72,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "78163e945d00068b051602316c691a52ba4c6601",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.axis_aligned_image.AxisAlignedImage.axis",
+      "kind": "method",
+      "signature": "axis(self)",
+      "description": "The dimension that this image is perpendicular aligned to.",
+      "source_file": "cigvis/vispynodes/axis_aligned_image.py",
+      "source_line_start": 204,
+      "source_line_end": 208,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "82da13b14d38a54d4aa590321b6e5a92bc658425",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/axis_aligned_image.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.colorbar.Colorbar",
+      "kind": "class",
+      "signature": "Colorbar",
+      "description": "A colorbar visual fixed to the right side of the canvas. This is\nbased on the rendering from Matplotlib, then display this rendered\nimage as a scene.visuals.Image visual node on the canvas.",
+      "source_file": "cigvis/vispynodes/colorbar.py",
+      "source_line_start": 31,
+      "source_line_end": 353,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "61ac5c90ffb5146a6a6aca50aafdd206df7f1d02",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/colorbar.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.fixed_image.FixedImage.axis",
+      "kind": "method",
+      "signature": "axis(self)",
+      "description": "The dimension that this image is perpendicular aligned to.",
+      "source_file": "cigvis/vispynodes/fixed_image.py",
+      "source_line_start": 115,
+      "source_line_end": 119,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "6f2af6cc3de5c8e9a1c806f2a84e0a32d979a73d",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/fixed_image.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.shading_filter.HeadlightShadingFilter.enabled",
+      "kind": "method",
+      "signature": "enabled(self)",
+      "description": "True to enable the filter, False to disable.",
+      "source_file": "cigvis/vispynodes/shading_filter.py",
+      "source_line_start": 218,
+      "source_line_end": 220,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "5c409a4260339bb4fcd28bf290ba8169c448ac0a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/shading_filter.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_axis",
+      "kind": "function",
+      "signature": "create_axis(shape, mode='box', axis_pos=[3, 3, 1], north_direction=None, tick_nums=7, ticks_font_size=18, labels_font_size=20, intervals=[1, 1, 1], starts=[0, 0, 0], axis_labels=['Inline', 'Xline', 'Time'], north_scale=2, **kwargs)",
+      "description": "3D axis with ticks and labels.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 1774,
+      "source_line_end": 1837,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_line_logs",
+      "kind": "function",
+      "signature": "create_line_logs(logs: Union[List, np.ndarray], value_type: str='depth', cmap: str='jet', clim: List=None, width: float=6.0, return_cbar: bool=False, cbar_kw: Dict=None, **kwargs)",
+      "description": "create Line nodes to plot logs data",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 1262,
+      "source_line_end": 1340,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_overlay",
+      "kind": "function",
+      "signature": "create_overlay(bg_volume: np.ndarray, fg_volume: np.ndarray, pos: Union[List, Dict]=None, bg_clim: List=None, fg_clim: List=None, bg_cmap: str='Petrel', fg_cmap: str=None, bg_interpolation: str='cubic', fg_interpolation: str='cubic', return_cbar: bool=False, cbar_type: str='fg', **kwargs) -> List",
+      "description": "Deprecated overlay API.",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 701,
+      "source_line_end": 722,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_surfaces",
+      "kind": "function",
+      "signature": "create_surfaces(surfs: List[np.ndarray], volume: np.ndarray=None, value_type: str='depth', clim: List=None, cmap: str='jet', shape: Union[Tuple, List]=None, interp: bool=False, quad: bool=False, quad_size: Union[float, Tuple, List]=1.0, step1: int=1, step2: int=1, shading: str='smooth', dyn_light: bool=True, **kwargs) -> List",
+      "description": "create a surfaces node",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 922,
+      "source_line_end": 1034,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_well_logs",
+      "kind": "function",
+      "signature": "create_well_logs(points: np.ndarray, values: np.ndarray=None, cmap: Union[str, List]='jet', cyclinder: bool=True, radius_tube: Union[float, List]=1.5, radius_line: List=[2.2, 5], null_value: float=None, clim: List=None, index: List=None, tube_points: int=16, mode: str='triangles', shading: str='smooth', dyn_light: bool=True, **kwargs)",
+      "description": "create a well log node",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 1352,
+      "source_line_end": 1466,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.viewer.create_server",
+      "kind": "function",
+      "signature": "create_server(port: int=5007, address: str=_DEFAULT_ADDRESS) -> SliceViewerServer",
+      "description": "Create a persistent Panel server.",
+      "source_file": "cigvis/sliceviewer/viewer.py",
+      "source_line_start": 147,
+      "source_line_end": 150,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fd48ddc4e66394f825f727a20d4c512c08f717a3",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/viewer.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.viserplot.add_mask",
+      "kind": "function",
+      "signature": "add_mask(nodes: List, volume: Union[List, np.ndarray], clim: Union[List, Tuple]=None, cmap: Union[str, Dict]=None, alpha=None, excpt=None, *, clims: Union[List, Tuple]=None, cmaps: Union[str, Dict]=None, **kwargs) -> List",
+      "description": "Add Mask/Overlay volumes",
+      "source_file": "cigvis/viserplot.py",
+      "source_line_start": 144,
+      "source_line_end": 254,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "02cb01c90b5f8defda974b73aaef1b18d28d8214",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/viserplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.viserplot.create_slices",
+      "kind": "function",
+      "signature": "create_slices(volume: np.ndarray, pos: Union[List, Dict]=None, clim: List=None, cmap: str='Petrel', nancolor=None, intersection_lines: bool=True, line_color='white', line_width=1, **kwargs) -> List",
+      "description": "create a slice node",
+      "source_file": "cigvis/viserplot.py",
+      "source_line_start": 66,
+      "source_line_end": 141,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "02cb01c90b5f8defda974b73aaef1b18d28d8214",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/viserplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.gui.gui2d.gui2d",
+      "kind": "function",
+      "signature": "gui2d(*_args, **_kwargs)",
+      "description": "",
+      "source_file": "cigvis/gui/gui2d/__init__.py",
+      "source_line_start": 9,
+      "source_line_end": 10,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "05681f69ba3dae1ae83f46e81b6e342a1b4d6335",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/gui/gui2d/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.is_running_in_notebook",
+      "kind": "function",
+      "signature": "is_running_in_notebook()",
+      "description": "",
+      "source_file": "cigvis/__init__.py",
+      "source_line_start": 61,
+      "source_line_end": 72,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69356aa3f2661d56018c77c45ac6697f9055dc8e",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.PlotlyBodySpec",
+      "kind": "class",
+      "signature": "PlotlyBodySpec",
+      "description": "",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 188,
+      "source_line_end": 195,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.PlotlyLineLogSpec",
+      "kind": "class",
+      "signature": "PlotlyLineLogSpec",
+      "description": "",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 167,
+      "source_line_end": 173,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.PlotlyOverlaySpec",
+      "kind": "class",
+      "signature": "PlotlyOverlaySpec",
+      "description": "",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 115,
+      "source_line_end": 127,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.PlotlyPointsSpec",
+      "kind": "class",
+      "signature": "PlotlyPointsSpec",
+      "description": "",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 177,
+      "source_line_end": 184,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.PlotlySliceSpec",
+      "kind": "class",
+      "signature": "PlotlySliceSpec",
+      "description": "",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 131,
+      "source_line_end": 149,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.PlotlySurfacesSpec",
+      "kind": "class",
+      "signature": "PlotlySurfacesSpec",
+      "description": "",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 153,
+      "source_line_end": 163,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.create_bodies",
+      "kind": "function",
+      "signature": "create_bodies(volume, level, margin: float=None, color='yellow')",
+      "description": "",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 1005,
+      "source_line_end": 1008,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.create_fault_skin",
+      "kind": "function",
+      "signature": "create_fault_skin(*args, **kwargs)",
+      "description": "",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 1011,
+      "source_line_end": 1014,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.create_points",
+      "kind": "function",
+      "signature": "create_points(points, color='red', size=3, sym='square')",
+      "description": "",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 1000,
+      "source_line_end": 1002,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.plotlyplot.create_surfaces",
+      "kind": "function",
+      "signature": "create_surfaces(surfs, volume=None, value_type='depth', clim=None, cmap='jet', show_cbar=False, **kwargs)",
+      "description": "",
+      "source_file": "cigvis/plotlyplot.py",
+      "source_line_start": 948,
+      "source_line_end": 970,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "91972119e39c70512edfb65646e77107522f738a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/plotlyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.create_fault_skin",
+      "kind": "function",
+      "signature": "create_fault_skin(skin_dir, suffix='*', endian='>', values_type='likelihood', cmap='jet', clim=None, shading='smooth', dyn_light=True, **kwargs)",
+      "description": "",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 1681,
+      "source_line_end": 1719,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.run",
+      "kind": "function",
+      "signature": "run()",
+      "description": "",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 2213,
+      "source_line_end": 2214,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.vispyplot.set_surface_color_by_slices_nodes",
+      "kind": "function",
+      "signature": "set_surface_color_by_slices_nodes(nodes, volumes)",
+      "description": "",
+      "source_file": "cigvis/vispyplot.py",
+      "source_line_start": 903,
+      "source_line_end": 919,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "20fe3528648385d1e68c48be97c9719656cb1968",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispyplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.cmap_to_mpl",
+      "kind": "function",
+      "signature": "cmap_to_mpl(cmap)",
+      "description": "convert `vispy's Colormap` or str to matplotlib's cmap",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 236,
+      "source_line_end": 247,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.cmap_to_plotly",
+      "kind": "function",
+      "signature": "cmap_to_plotly(cmap)",
+      "description": "convert matplotlib's cmap into plotly's style",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 250,
+      "source_line_end": 277,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.cmap_to_vispy",
+      "kind": "function",
+      "signature": "cmap_to_vispy(cmap)",
+      "description": "convert matplotlib's cmap into vispy's style",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 280,
+      "source_line_end": 303,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.custom_disc_cmap",
+      "kind": "function",
+      "signature": "custom_disc_cmap(values: List, colors: List)",
+      "description": "Custom a discrete colormap from values and colors.\nLike this:",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 306,
+      "source_line_end": 360,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.distinct_colors",
+      "kind": "function",
+      "signature": "distinct_colors(n: int, seed: int=0)",
+      "description": "Generate distinct RGBA colors for sparse line-style colormaps.",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 114,
+      "source_line_end": 150,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.fast_set_cmap",
+      "kind": "function",
+      "signature": "fast_set_cmap(cmap, alpha, excpt)",
+      "description": "fast set cmap by name, alpha and excpt,\nexcpt could be one of [None, 'min', 'max', 'ramp']",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 97,
+      "source_line_end": 111,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.get_colors_from_cmap",
+      "kind": "function",
+      "signature": "get_colors_from_cmap(cmap, clim: List, values: List)",
+      "description": "get colors from a cmap when special vmin, vmax and values",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 363,
+      "source_line_end": 400,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.get_custom_cmap",
+      "kind": "function",
+      "signature": "get_custom_cmap(cmap: str) -> LinearSegmentedColormap",
+      "description": "Get a cmap from a name used in Opendtect software. \nThe supported cmap can be see by `get_opendtect_cmap_list()`",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 684,
+      "source_line_end": 697,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.line_cmap",
+      "kind": "function",
+      "signature": "line_cmap(cmap=None, n_lines: int=20, samples: int=256, seed: int=0)",
+      "description": "Convert a colormap into sparse opaque lines on a transparent background.",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 153,
+      "source_line_end": 201,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.ramp",
+      "kind": "function",
+      "signature": "ramp(cmap, blow=0, up=1, alpha_min=0, alpha_max=1)",
+      "description": "Creates a modified colormap from an existing colormap, with adjustable transparency (alpha) levels.",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 426,
+      "source_line_end": 453,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.set_alpha",
+      "kind": "function",
+      "signature": "set_alpha(cmap, alpha: float)",
+      "description": "Set the alpha blending value, between 0 (transparent) and 1 (opaque)\nfor a cmap. This function is mainly used in vispy which\ndoesn't contain a parameter like `alpha` in matplotlib to set opacity",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 490,
+      "source_line_end": 518,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.set_alpha_except_bottom",
+      "kind": "function",
+      "signature": "set_alpha_except_bottom(cmap, alpha, clim, segm)",
+      "description": "Set the alpha blending value, between 0 (transparent) and 1 (opaque)\nfor a cmap. And set alphas in range `[clim[0], segm]` to 0",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 627,
+      "source_line_end": 642,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.set_alpha_except_max",
+      "kind": "function",
+      "signature": "set_alpha_except_max(cmap, alpha: float)",
+      "description": "Set the alpha blending value, between 0 (transparent) and 1 (opaque)\nfor a cmap and set the alpha of the **max** value as 0.\nThis means mask the **max** value when used for a discrete show.",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 545,
+      "source_line_end": 566,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.set_alpha_except_min",
+      "kind": "function",
+      "signature": "set_alpha_except_min(cmap, alpha: float)",
+      "description": "Set the alpha blending value, between 0 (transparent) and 1 (opaque)\nfor a cmap and set the alpha of the min value as 0.\nThis means mask the min value when used for a discrete show.",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 521,
+      "source_line_end": 542,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.set_alpha_except_ranges",
+      "kind": "function",
+      "signature": "set_alpha_except_ranges(cmap, alpha, clim, r)",
+      "description": "Set the alpha blending value, between 0 (transparent) and 1 (opaque)\nfor a cmap. And set the alpha of the range as 0 when clim is applied.\nThis means mask the range of values when used for a discrete show.",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 645,
+      "source_line_end": 673,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.set_alpha_except_top",
+      "kind": "function",
+      "signature": "set_alpha_except_top(cmap, alpha, clim, segm)",
+      "description": "Set the alpha blending value, between 0 (transparent) and 1 (opaque)\nfor a cmap. And set alphas in range `[segm, clim[1]]` to 0",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 609,
+      "source_line_end": 624,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.set_alpha_except_values",
+      "kind": "function",
+      "signature": "set_alpha_except_values(cmap, alpha: float, clim: List, values: List)",
+      "description": "Set the alpha blending value, between 0 (transparent) and 1 (opaque)\nfor a cmap. And set the alpha of the select values as 0 when clim is applied.\nThis means mask the values when used for a discrete show.",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 569,
+      "source_line_end": 606,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colors.view_colors",
+      "kind": "function",
+      "signature": "view_colors(colors)",
+      "description": "Visualize a given list of colors and test it with the following graphic:\n1. Color Block \n2. Line\n3. Bar\n4. Scatter\n5. Pie chart\n6. Histogram",
+      "source_file": "cigvis/colors.py",
+      "source_line_start": 67,
+      "source_line_end": 117,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "0a5268394631baf441d1585b9825c79c57da07dc",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colors.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.gui.cmap_utils.resolve_gui_cmap",
+      "kind": "function",
+      "signature": "resolve_gui_cmap(text: Any, *, samples_hint: Optional[int]=None, alpha: Optional[float]=None, excpt: str='None') -> GuiCmap",
+      "description": "Resolve editable GUI cmap text to a VisPy cmap.",
+      "source_file": "cigvis/gui/cmap_utils.py",
+      "source_line_start": 150,
+      "source_line_end": 166,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "8070fa3dcf07fcef78c7b101d75a5fd05d260be9",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/gui/cmap_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.gui.cmap_utils.resolve_gui_mpl_cmap",
+      "kind": "function",
+      "signature": "resolve_gui_mpl_cmap(text: Any, *, samples_hint: Optional[int]=None, alpha: Optional[float]=None, excpt: str='None') -> GuiCmap",
+      "description": "Resolve editable GUI cmap text to a Matplotlib cmap.",
+      "source_file": "cigvis/gui/cmap_utils.py",
+      "source_line_start": 105,
+      "source_line_end": 147,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "8070fa3dcf07fcef78c7b101d75a5fd05d260be9",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/gui/cmap_utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.io.fault_skin.load_skins",
+      "kind": "function",
+      "signature": "load_skins(filedir: str, suffix='*', endian: str='>', values_type: str=None)",
+      "description": "load muiltiple skin file and merge all vertices and faces into one",
+      "source_file": "cigvis/io/fault_skin.py",
+      "source_line_start": 35,
+      "source_line_end": 78,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "55ab783422c112947d7d14a920f209eb7ecb5c23",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/io/fault_skin.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.io.las.load_las",
+      "kind": "function",
+      "signature": "load_las(fpath: str) -> Dict",
+      "description": "Load las format file (Well Logs).\nReturn a dict contains all informations of the las file.",
+      "source_file": "cigvis/io/las.py",
+      "source_line_start": 10,
+      "source_line_end": 68,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "6e94a5db4c8f26312f4af44a14b0c11bf6f00242",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/io/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.io.vds.VDSReader",
+      "kind": "class",
+      "signature": "VDSReader",
+      "description": "A vds file reader that mimics the numpy array style.",
+      "source_file": "cigvis/io/vds.py",
+      "source_line_start": 11,
+      "source_line_end": 155,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "e6f4cd956b60ebf3f2ee28a9085fccbe05a92ecc",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/io/vds.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.io.vds.create_vds_from_array",
+      "kind": "function",
+      "signature": "create_vds_from_array(d: np.ndarray, vdsf: str, clim: List=None, brick_size: int=64)",
+      "description": "create a vds file from a np.ndarray,\ncheck the official repository to view the original examples,\npath: `open-vds/examples/NpzToVds/npz_to_vds.py`,\nrepository: \nhttps://community.opengroup.org/osdu/platform/domain-data-mgmt-services/seismic/open-vds",
+      "source_file": "cigvis/io/vds.py",
+      "source_line_start": 158,
+      "source_line_end": 268,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "e6f4cd956b60ebf3f2ee28a9085fccbe05a92ecc",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/io/vds.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.meshs.surfaces.arbline2mesh",
+      "kind": "function",
+      "signature": "arbline2mesh(p, n3, anti_rot=True, vstep=1)",
+      "description": "Construct a 3d mesh. The mesh is a surface represented an arbitrary line, \nwhere the surface parallel to the z axis.",
+      "source_file": "cigvis/meshs/surfaces.py",
+      "source_line_start": 56,
+      "source_line_end": 106,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "ee061cb7aa103d6a28f3c1cc44296b30751cd884",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/meshs/surfaces.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.meshs.surfaces.points2quad",
+      "kind": "function",
+      "signature": "points2quad(p, r=None, size=None)",
+      "description": "Convert points to separate x-y aligned quad meshes.",
+      "source_file": "cigvis/meshs/surfaces.py",
+      "source_line_start": 110,
+      "source_line_end": 160,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "ee061cb7aa103d6a28f3c1cc44296b30751cd884",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/meshs/surfaces.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.meshs.well_logs.curves_mesh",
+      "kind": "function",
+      "signature": "curves_mesh(points, radius, tube_points, vidx, traj_vertices, normals=None, binormals=None)",
+      "description": "make curves as faces, return vertices and faces",
+      "source_file": "cigvis/meshs/well_logs.py",
+      "source_line_start": 72,
+      "source_line_end": 123,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "0d61ac66792935d94770179e195c9d87c6a68867",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/meshs/well_logs.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.meshs.well_logs.trajectory_mesh",
+      "kind": "function",
+      "signature": "trajectory_mesh(points: np.ndarray, radius, tube_points: int, normals=None, binormals=None)",
+      "description": "make the trajectory as a tube, return vertices and faces",
+      "source_file": "cigvis/meshs/well_logs.py",
+      "source_line_start": 13,
+      "source_line_end": 69,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "0d61ac66792935d94770179e195c9d87c6a68867",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/meshs/well_logs.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.mplstyle.set_mixed_fonts",
+      "kind": "function",
+      "signature": "set_mixed_fonts(font_zh='SimHei')",
+      "description": "Parameters:\n- fig: matplotlib.figure.Figure object\n- font_zh: FontProperties object for Chinese text",
+      "source_file": "cigvis/mplstyle.py",
+      "source_line_start": 143,
+      "source_line_end": 159,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "e49b7bdea4724a1daa231715ddcb21a47b0f3d46",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/mplstyle.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.nodes.MaskSpec",
+      "kind": "class",
+      "signature": "MaskSpec",
+      "description": "An overlay volume attached to a SliceNode.",
+      "source_file": "cigvis/sliceviewer/nodes.py",
+      "source_line_start": 13,
+      "source_line_end": 17,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "e38512b9be27f3a79dc6f3008356fd45592bcbda",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/nodes.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.nodes.SliceNode",
+      "kind": "class",
+      "signature": "SliceNode",
+      "description": "Render a 2D frame from a 2D/3D/4D array.",
+      "source_file": "cigvis/sliceviewer/nodes.py",
+      "source_line_start": 21,
+      "source_line_end": 126,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "e38512b9be27f3a79dc6f3008356fd45592bcbda",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/nodes.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.nodes.SliceNode.render",
+      "kind": "method",
+      "signature": "render(self) -> np.ndarray",
+      "description": "Blend base slice + all masks into an RGBA uint8 (h, w, 4) array.\nUses cigvis.colormap.arrs_to_image, same as the 3D viewers.",
+      "source_file": "cigvis/sliceviewer/nodes.py",
+      "source_line_start": 114,
+      "source_line_end": 126,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "e38512b9be27f3a79dc6f3008356fd45592bcbda",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/nodes.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.viewer.SliceViewerServer",
+      "kind": "class",
+      "signature": "SliceViewerServer",
+      "description": "A persistent Panel server. Create once, push content multiple times.",
+      "source_file": "cigvis/sliceviewer/viewer.py",
+      "source_line_start": 123,
+      "source_line_end": 144,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fd48ddc4e66394f825f727a20d4c512c08f717a3",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/viewer.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.tools.extract_arbitrary_line_by_view",
+      "kind": "function",
+      "signature": "extract_arbitrary_line_by_view(data: np.ndarray, bmap: str='data', draw_arb: bool=True, *, line: bool=True, idx: int=50, cline='#F3AA3C')",
+      "description": "extract arbitrary line from seismic data by clicking",
+      "source_file": "cigvis/tools.py",
+      "source_line_start": 6,
+      "source_line_end": 116,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "c16a66ff017aec080487b99fcb8edc76f6b53053",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/tools.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.coord.apply_transform",
+      "kind": "function",
+      "signature": "apply_transform(p, transform_metrix, inv=False)",
+      "description": "apply affine transform to translate the coordinate",
+      "source_file": "cigvis/utils/coord.py",
+      "source_line_start": 47,
+      "source_line_end": 65,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "aaf6e48935eca2be2f7535993fa98a2c080db654",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/coord.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.coord.get_transform_metrix",
+      "kind": "function",
+      "signature": "get_transform_metrix(p1, p2)",
+      "description": "Calculate affine transform metrix `H` using LSTSQ, and ignore w.",
+      "source_file": "cigvis/utils/coord.py",
+      "source_line_start": 12,
+      "source_line_end": 44,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "aaf6e48935eca2be2f7535993fa98a2c080db654",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/coord.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.plotlyutils.get_image_func",
+      "kind": "function",
+      "signature": "get_image_func(volume, axis, idx, prefunc=None)",
+      "description": "get a slice image from a volume with axis and idx",
+      "source_file": "cigvis/utils/plotlyutils.py",
+      "source_line_start": 78,
+      "source_line_end": 102,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "f41b98a5bb9584e30273303bddf18e2e7f1f0e0d",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/plotlyutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.plotlyutils.verifyshape",
+      "kind": "function",
+      "signature": "verifyshape(sshape: tuple, shape: tuple, axis: str) -> None",
+      "description": "verify the slice shape is invalid\nNote: sshape is slice.shape which is transposed if line_first is False",
+      "source_file": "cigvis/utils/plotlyutils.py",
+      "source_line_start": 177,
+      "source_line_end": 195,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "f41b98a5bb9584e30273303bddf18e2e7f1f0e0d",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/plotlyutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.slice_provider.SliceProvider",
+      "kind": "class",
+      "signature": "SliceProvider",
+      "description": "Axis-aware 2D slice reader for numpy-like 3D/4D data sources.",
+      "source_file": "cigvis/utils/slice_provider.py",
+      "source_line_start": 165,
+      "source_line_end": 425,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "734f9a62bae59c4406899d15051464422139c2d4",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/slice_provider.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.slice_provider.is_source_spec",
+      "kind": "function",
+      "signature": "is_source_spec(value) -> bool",
+      "description": "Return True for a single source spec such as {'data': arr, 'axes': ...}.",
+      "source_file": "cigvis/utils/slice_provider.py",
+      "source_line_start": 55,
+      "source_line_end": 59,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "734f9a62bae59c4406899d15051464422139c2d4",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/slice_provider.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.surfaceutils.arbitray_line",
+      "kind": "function",
+      "signature": "arbitray_line(data, points, di: float=1)",
+      "description": "data : SegyNP or np.ndarray\npoints : the points to interpolate a path\ndi : step",
+      "source_file": "cigvis/utils/surfaceutils.py",
+      "source_line_start": 328,
+      "source_line_end": 338,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69682f5d57ce939407d0dc3639d140819d9b79b7",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/surfaceutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.surfaceutils.extract_data",
+      "kind": "function",
+      "signature": "extract_data(data, p)",
+      "description": "Parameters\n----------\nsegy: str\n    segyfile\np : ArrayLike\n    shape is (N, 2)",
+      "source_file": "cigvis/utils/surfaceutils.py",
+      "source_line_start": 281,
+      "source_line_end": 325,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69682f5d57ce939407d0dc3639d140819d9b79b7",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/surfaceutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.surfaceutils.fill_grid",
+      "kind": "function",
+      "signature": "fill_grid(points: np.ndarray, shape: Union[List, Tuple], interp: bool=True, method: str='cubic', fill: float=-1) -> np.ndarray",
+      "description": "fill `points` in a grid in `shape`. If interp, interpolation,\nthis function doesn't extrapolate, so we fill the edge\nas `fill`.",
+      "source_file": "cigvis/utils/surfaceutils.py",
+      "source_line_start": 16,
+      "source_line_end": 62,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69682f5d57ce939407d0dc3639d140819d9b79b7",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/surfaceutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.surfaceutils.interp_arb",
+      "kind": "function",
+      "signature": "interp_arb(p: np.ndarray, d: np.ndarray) -> np.ndarray",
+      "description": "Interpolates a 1d series in 3d space by **linear** interpolation.",
+      "source_file": "cigvis/utils/surfaceutils.py",
+      "source_line_start": 234,
+      "source_line_end": 258,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69682f5d57ce939407d0dc3639d140819d9b79b7",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/surfaceutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.surfaceutils.interp_linefirst_impl",
+      "kind": "function",
+      "signature": "interp_linefirst_impl(volume: np.ndarray, surf: np.ndarray, order: int) -> np.ndarray",
+      "description": "interp value of linefirst volume in surf positions",
+      "source_file": "cigvis/utils/surfaceutils.py",
+      "source_line_start": 148,
+      "source_line_end": 169,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69682f5d57ce939407d0dc3639d140819d9b79b7",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/surfaceutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.surfaceutils.interp_surf",
+      "kind": "function",
+      "signature": "interp_surf(volume: np.ndarray, surf: np.ndarray, order: int=1) -> np.ndarray",
+      "description": "interp value of volume in surf positions",
+      "source_file": "cigvis/utils/surfaceutils.py",
+      "source_line_start": 196,
+      "source_line_end": 231,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69682f5d57ce939407d0dc3639d140819d9b79b7",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/surfaceutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.surfaceutils.interp_timefirst_impl",
+      "kind": "function",
+      "signature": "interp_timefirst_impl(volume: np.ndarray, surf: np.ndarray, order: int) -> np.ndarray",
+      "description": "interp value of timefirst volume in surf positions",
+      "source_file": "cigvis/utils/surfaceutils.py",
+      "source_line_start": 172,
+      "source_line_end": 193,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69682f5d57ce939407d0dc3639d140819d9b79b7",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/surfaceutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.surfaceutils.interpolate_path",
+      "kind": "function",
+      "signature": "interpolate_path(points, di=1)",
+      "description": "Interpolates a path from the given points with a given step size.",
+      "source_file": "cigvis/utils/surfaceutils.py",
+      "source_line_start": 261,
+      "source_line_end": 278,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69682f5d57ce939407d0dc3639d140819d9b79b7",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/surfaceutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.surfaceutils.preproc_surf_array3",
+      "kind": "function",
+      "signature": "preproc_surf_array3(surf, value_type='depth')",
+      "description": "surf shape as (n1, n2, 2) or (n1, n2, 4) or (n1, n2, 5)",
+      "source_file": "cigvis/utils/surfaceutils.py",
+      "source_line_start": 82,
+      "source_line_end": 100,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69682f5d57ce939407d0dc3639d140819d9b79b7",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/surfaceutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.surfaceutils.preproc_surf_pos",
+      "kind": "function",
+      "signature": "preproc_surf_pos(surf, shape, volume=None, value_type='depth', interp=True, method='cubic', fill=-1)",
+      "description": "surf shape as (N, 3) or (N, 4) or (N, 6) or (N, 7)",
+      "source_file": "cigvis/utils/surfaceutils.py",
+      "source_line_start": 103,
+      "source_line_end": 142,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69682f5d57ce939407d0dc3639d140819d9b79b7",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/surfaceutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.meshnode.MeshNode",
+      "kind": "class",
+      "signature": "MeshNode",
+      "description": "Note: All colors should be in the range [0, 255] in uint8 format.",
+      "source_file": "cigvis/visernodes/meshnode.py",
+      "source_line_start": 55,
+      "source_line_end": 190,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "4303cf9bf9faa0ab06c82a1b1cc7c4d0f8846c84",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/meshnode.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.viserplot.create_bodies",
+      "kind": "function",
+      "signature": "create_bodies(volume: np.ndarray, level: float, margin: float=None, color: str='yellow', filter_sigma: Union[float, List]=None, **kwargs) -> List",
+      "description": "Create isosurface body nodes for the viser backend.",
+      "source_file": "cigvis/viserplot.py",
+      "source_line_start": 403,
+      "source_line_end": 453,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "02cb01c90b5f8defda974b73aaef1b18d28d8214",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/viserplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.viserplot.create_gaussian_splats",
+      "kind": "function",
+      "signature": "create_gaussian_splats(pos: np.ndarray, values: np.ndarray=None, cmap: str='viridis', clim: List=None, color=None, radius=None, covariances=None, opacity=None, mode: str='surface', max_points: int=None, seed: int=0, scale=-1) -> List",
+      "description": "Create true Gaussian splats for the Viser backend.",
+      "source_file": "cigvis/viserplot.py",
+      "source_line_start": 777,
+      "source_line_end": 852,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "02cb01c90b5f8defda974b73aaef1b18d28d8214",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/viserplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.viserplot.create_points",
+      "kind": "function",
+      "signature": "create_points(points: np.ndarray, r: float=2, color='green', cmap='jet', clim=None, point_shape='circle', values=None, colors=None, **kwargs) -> List",
+      "description": "Create sparse point-cloud nodes for horizons, fault points, or picks.",
+      "source_file": "cigvis/viserplot.py",
+      "source_line_start": 456,
+      "source_line_end": 500,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "02cb01c90b5f8defda974b73aaef1b18d28d8214",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/viserplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.viserplot.create_splats",
+      "kind": "function",
+      "signature": "create_splats(pos: np.ndarray, values: np.ndarray=None, cmap: str='viridis', clim: List=None, color=None, size=None, mode: str='surface', point_shape: str=None, point_shading: str=None, precision: str=None, max_points: int=None, seed: int=0, **kwargs) -> List",
+      "description": "Create point-cloud splats for the Viser backend.",
+      "source_file": "cigvis/viserplot.py",
+      "source_line_start": 565,
+      "source_line_end": 644,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "02cb01c90b5f8defda974b73aaef1b18d28d8214",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/viserplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.viserplot.link_servers",
+      "kind": "function",
+      "signature": "link_servers(servers)",
+      "description": "Linking Multiple Server Instances to Each Other",
+      "source_file": "cigvis/viserplot.py",
+      "source_line_start": 960,
+      "source_line_end": 969,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "02cb01c90b5f8defda974b73aaef1b18d28d8214",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/viserplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.axis3d.Axis3D.get_ticks",
+      "kind": "method",
+      "signature": "get_ticks(self, length, num=7)",
+      "description": "get ticks for axis, num is the number of ticks",
+      "source_file": "cigvis/vispynodes/axis3d.py",
+      "source_line_start": 340,
+      "source_line_end": 363,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "917a3eba25749b847cf37936bac8afd12d710900",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/axis3d.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.axis3d.Axis3D.update_ticks_pos",
+      "kind": "method",
+      "signature": "update_ticks_pos(self, axis_pos=None, axis=None, tick_start=None)",
+      "description": "Updates the tick positions on a specified axis in a 3D scene.",
+      "source_file": "cigvis/vispynodes/axis3d.py",
+      "source_line_start": 237,
+      "source_line_end": 328,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "917a3eba25749b847cf37936bac8afd12d710900",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/axis3d.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.axis_aligned_image.AxisAlignedImage",
+      "kind": "class",
+      "signature": "AxisAlignedImage",
+      "description": "Visual subclass displaying an image that aligns to an axis.\nThis image should be able to move along the perpendicular direction when\nuser gives corresponding inputs.",
+      "source_file": "cigvis/vispynodes/axis_aligned_image.py",
+      "source_line_start": 21,
+      "source_line_end": 469,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "82da13b14d38a54d4aa590321b6e5a92bc658425",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/axis_aligned_image.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.axis_aligned_image.AxisAlignedImage.drag_visual_node",
+      "kind": "method",
+      "signature": "drag_visual_node(self, mouse_move_event)",
+      "description": "Drag this visual node while holding left click in the selection mode\n(<Ctrl> pressed). The plane will move in the normal direction\nperpendicular to this image, and the anchor point (set with func\n'set_anchor') will move along the normal direction to stay as close to\nthe mouse as possible, so that user feels like 'dragging' the plane.",
+      "source_file": "cigvis/vispynodes/axis_aligned_image.py",
+      "source_line_start": 263,
+      "source_line_end": 340,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "82da13b14d38a54d4aa590321b6e5a92bc658425",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/axis_aligned_image.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.axis_aligned_image.AxisAlignedImage.set_anchor",
+      "kind": "method",
+      "signature": "set_anchor(self, mouse_press_event)",
+      "description": "Set an anchor point (2D coordinate on the image plane) when left click\nin the selection mode (<Ctrl> pressed). After that, the dragging called\nin func 'drag_visual_node' will try to move along the normal direction\nand let the anchor follows user's mouse position as close as possible.",
+      "source_file": "cigvis/vispynodes/axis_aligned_image.py",
+      "source_line_start": 254,
+      "source_line_end": 261,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "82da13b14d38a54d4aa590321b6e5a92bc658425",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/axis_aligned_image.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.axis_aligned_image.get_image_func",
+      "kind": "function",
+      "signature": "get_image_func(axis: str, vol: np.ndarray, preproc_f: Callable, forcefp32=False) -> Callable",
+      "description": "Parameters\n----------\naxis : str\n    'x' or 'y' or 'z'\ni_vol : int\n    index of the volumes",
+      "source_file": "cigvis/vispynodes/axis_aligned_image.py",
+      "source_line_start": 569,
+      "source_line_end": 592,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "82da13b14d38a54d4aa590321b6e5a92bc658425",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/axis_aligned_image.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.colorbar.Colorbar.on_resize",
+      "kind": "method",
+      "signature": "on_resize(self, event)",
+      "description": "When window is resized, only need to move the position in vertical\ndirection, because the coordinate is relative to the secondary ViewBox\nthat stays on the right side of the canvas.",
+      "source_file": "cigvis/vispynodes/colorbar.py",
+      "source_line_start": 187,
+      "source_line_end": 210,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "61ac5c90ffb5146a6a6aca50aafdd206df7f1d02",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/colorbar.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.fixed_image.FixedImage",
+      "kind": "class",
+      "signature": "FixedImage",
+      "description": "fixed location image, input slices, instead of volume, disable\ndrag mode",
+      "source_file": "cigvis/vispynodes/fixed_image.py",
+      "source_line_start": 14,
+      "source_line_end": 181,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "6f2af6cc3de5c8e9a1c806f2a84e0a32d979a73d",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/fixed_image.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.indicator.FixMixin.drag_visual_node",
+      "kind": "method",
+      "signature": "drag_visual_node(self, mouse_move_event)",
+      "description": "Drag this visual node while holding left click in the selection mode\n(<Ctrl> pressed). The highlighted axis will move with the mouse (the anchor\npoint will be 'hooked' to the mouse).",
+      "source_file": "cigvis/vispynodes/indicator.py",
+      "source_line_start": 52,
+      "source_line_end": 65,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "a2f6715305e06adb1bde57eebb0cc0200ec1a493",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/indicator.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.indicator.FixMixin.set_anchor",
+      "kind": "method",
+      "signature": "set_anchor(self, mouse_press_event)",
+      "description": "Set an anchor point (2D screen coordinates) when left click\nin the selection mode (<Ctrl> pressed). After that, the dragging called\nin func 'drag_visual_node' will try to move around the screen and let the\nanchor follows user's mouse position.",
+      "source_file": "cigvis/vispynodes/indicator.py",
+      "source_line_start": 39,
+      "source_line_end": 50,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "a2f6715305e06adb1bde57eebb0cc0200ec1a493",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/indicator.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.indicator.XYZAxis",
+      "kind": "class",
+      "signature": "XYZAxis",
+      "description": "An XYZAxis legend visual that add some interactivity fixes to be used\nin 3D. It rotates correctly, and can be dragged around.",
+      "source_file": "cigvis/vispynodes/indicator.py",
+      "source_line_start": 110,
+      "source_line_end": 179,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "a2f6715305e06adb1bde57eebb0cc0200ec1a493",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/indicator.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.shading_filter.HeadlightShadingFilter",
+      "kind": "class",
+      "signature": "HeadlightShadingFilter",
+      "description": "Apply shading to a MeshVisual using a camera-relative light source\n(headlamp style).",
+      "source_file": "cigvis/vispynodes/shading_filter.py",
+      "source_line_start": 153,
+      "source_line_end": 368,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "5c409a4260339bb4fcd28bf290ba8169c448ac0a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/shading_filter.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.shading_filter.HeadlightShadingFilter.light_dir",
+      "kind": "method",
+      "signature": "light_dir(self)",
+      "description": "The light direction relative to the camera (Document Space).\nFormat: (x, y, z)\nExample: (0, 0, 1) points from eye to scene center.",
+      "source_file": "cigvis/vispynodes/shading_filter.py",
+      "source_line_start": 239,
+      "source_line_end": 245,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "5c409a4260339bb4fcd28bf290ba8169c448ac0a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/shading_filter.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.splat.SplatVisual.set_data",
+      "kind": "method",
+      "signature": "set_data(self, pos=None, size=3.0, color='white')",
+      "description": "Parameters\n----------\npos : (N,2) or (N,3) array\n    Marker positions.\nsize : float or (N,) array\n    Marker diameter in pixels (fixed) or in scene/visual units\n    (scaling on).\ncolor : Color or (N,4) array\n    Marker color.",
+      "source_file": "cigvis/vispynodes/splat.py",
+      "source_line_start": 202,
+      "source_line_end": 260,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "9faef85c4498a553bb1469cacab106b719f7011a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/splat.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.vis_canvas.VisCanvas",
+      "kind": "class",
+      "signature": "VisCanvas",
+      "description": "A canvas that automatically draw all contents in a 3D seismic\nvisualization scene, which may include 3D seismic volume slices, axis\nlegend, colorbar, etc.",
+      "source_file": "cigvis/vispynodes/vis_canvas.py",
+      "source_line_start": 23,
+      "source_line_end": 377,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "ea4c2749b923c36f9b6106ea0341795bbbd32c9a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/vis_canvas.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.vis_canvas.VisCanvas.add_node",
+      "kind": "method",
+      "signature": "add_node(self, node)",
+      "description": "Add a node to the canvas.\nNOTE: this function is valid only when one canvas, i.e., self.nrows and self.ncols are both 1",
+      "source_file": "cigvis/vispynodes/vis_canvas.py",
+      "source_line_start": 345,
+      "source_line_end": 359,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "ea4c2749b923c36f9b6106ea0341795bbbd32c9a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/vis_canvas.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.vis_canvas.VisCanvas.remove_node",
+      "kind": "method",
+      "signature": "remove_node(self, node, delete=True)",
+      "description": "Remove a node from the canvas.\nNOTE: this function is valid only when one canvas, i.e., self.nrows and self.ncols are both 1",
+      "source_file": "cigvis/vispynodes/vis_canvas.py",
+      "source_line_start": 361,
+      "source_line_end": 377,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "ea4c2749b923c36f9b6106ea0341795bbbd32c9a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/vis_canvas.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.vis_canvas.VisCanvas.set_prompt_callback",
+      "kind": "method",
+      "signature": "set_prompt_callback(self, cb)",
+      "description": "cb signature: cb(xyz: tuple[int,int,int], hover_on, event)",
+      "source_file": "cigvis/vispynodes/vis_canvas.py",
+      "source_line_start": 143,
+      "source_line_end": 145,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "ea4c2749b923c36f9b6106ea0341795bbbd32c9a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/vis_canvas.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.io.vds.VDSReader.shape",
+      "kind": "method",
+      "signature": "shape(self) -> Tuple",
+      "description": "",
+      "source_file": "cigvis/io/vds.py",
+      "source_line_start": 66,
+      "source_line_end": 69,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "e6f4cd956b60ebf3f2ee28a9085fccbe05a92ecc",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/io/vds.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.sliceviewer.nodes.SliceNode.shape",
+      "kind": "method",
+      "signature": "shape(self) -> Tuple[int, ...]",
+      "description": "",
+      "source_file": "cigvis/sliceviewer/nodes.py",
+      "source_line_start": 41,
+      "source_line_end": 42,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "e38512b9be27f3a79dc6f3008356fd45592bcbda",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/sliceviewer/nodes.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.base.ViserNodeMixin.server",
+      "kind": "method",
+      "signature": "server(self)",
+      "description": "",
+      "source_file": "cigvis/visernodes/base.py",
+      "source_line_start": 70,
+      "source_line_end": 71,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "1ac1e1de48b3f5f0dac06d7a7790b150527f9841",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/base.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.base.ViserNodeMixin.server",
+      "kind": "method",
+      "signature": "server(self, server)",
+      "description": "",
+      "source_file": "cigvis/visernodes/base.py",
+      "source_line_start": 74,
+      "source_line_end": 78,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "1ac1e1de48b3f5f0dac06d7a7790b150527f9841",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/base.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.meshnode.MeshNode.cmap",
+      "kind": "method",
+      "signature": "cmap(self)",
+      "description": "",
+      "source_file": "cigvis/visernodes/meshnode.py",
+      "source_line_start": 135,
+      "source_line_end": 136,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "4303cf9bf9faa0ab06c82a1b1cc7c4d0f8846c84",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/meshnode.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.meshnode.MeshNode.cmap",
+      "kind": "method",
+      "signature": "cmap(self, cmap)",
+      "description": "",
+      "source_file": "cigvis/visernodes/meshnode.py",
+      "source_line_start": 139,
+      "source_line_end": 142,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "4303cf9bf9faa0ab06c82a1b1cc7c4d0f8846c84",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/meshnode.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.meshnode.MeshNode.position",
+      "kind": "method",
+      "signature": "position(self)",
+      "description": "",
+      "source_file": "cigvis/visernodes/meshnode.py",
+      "source_line_start": 159,
+      "source_line_end": 160,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "4303cf9bf9faa0ab06c82a1b1cc7c4d0f8846c84",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/meshnode.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.server.Server",
+      "kind": "class",
+      "signature": "Server",
+      "description": "",
+      "source_file": "cigvis/visernodes/server.py",
+      "source_line_start": 144,
+      "source_line_end": 436,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "226ec30c310d56798e5de4bffcc74c69bec69835",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/server.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.server.Server.link",
+      "kind": "method",
+      "signature": "link(self, server)",
+      "description": "",
+      "source_file": "cigvis/visernodes/server.py",
+      "source_line_start": 174,
+      "source_line_end": 179,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "226ec30c310d56798e5de4bffcc74c69bec69835",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/server.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.volume_slice.VolumeSlice.add_mask",
+      "kind": "method",
+      "signature": "add_mask(self, vol, cmap: str, clim: List=None, provider: SliceProvider=None)",
+      "description": "",
+      "source_file": "cigvis/visernodes/volume_slice.py",
+      "source_line_start": 236,
+      "source_line_end": 253,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "a26e62adc8008279097444c484080c799059b394",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/volume_slice.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.volume_slice.VolumeSlice.position",
+      "kind": "method",
+      "signature": "position(self)",
+      "description": "",
+      "source_file": "cigvis/visernodes/volume_slice.py",
+      "source_line_start": 112,
+      "source_line_end": 122,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "a26e62adc8008279097444c484080c799059b394",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/volume_slice.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.volume_slice.VolumeSlice.server",
+      "kind": "method",
+      "signature": "server(self)",
+      "description": "",
+      "source_file": "cigvis/visernodes/volume_slice.py",
+      "source_line_start": 69,
+      "source_line_end": 70,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "a26e62adc8008279097444c484080c799059b394",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/volume_slice.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.volume_slice.VolumeSlice.server",
+      "kind": "method",
+      "signature": "server(self, server)",
+      "description": "",
+      "source_file": "cigvis/visernodes/volume_slice.py",
+      "source_line_start": 73,
+      "source_line_end": 77,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "a26e62adc8008279097444c484080c799059b394",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/volume_slice.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.well_log.LogBase.cmap",
+      "kind": "method",
+      "signature": "cmap(self)",
+      "description": "",
+      "source_file": "cigvis/visernodes/well_log.py",
+      "source_line_start": 46,
+      "source_line_end": 47,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "147831e9fdfd6ae7167f8ef005b042de0aef1c69",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/well_log.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.well_log.LogBase.cmap",
+      "kind": "method",
+      "signature": "cmap(self, cmap)",
+      "description": "",
+      "source_file": "cigvis/visernodes/well_log.py",
+      "source_line_start": 50,
+      "source_line_end": 52,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "147831e9fdfd6ae7167f8ef005b042de0aef1c69",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/well_log.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.visernodes.well_log.LogBase.position",
+      "kind": "method",
+      "signature": "position(self)",
+      "description": "",
+      "source_file": "cigvis/visernodes/well_log.py",
+      "source_line_start": 71,
+      "source_line_end": 72,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "147831e9fdfd6ae7167f8ef005b042de0aef1c69",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/visernodes/well_log.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.viserplot.create_server",
+      "kind": "function",
+      "signature": "create_server(port=8080, label='cigvis-viser', verbose=False)",
+      "description": "",
+      "source_file": "cigvis/viserplot.py",
+      "source_line_start": 956,
+      "source_line_end": 957,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "02cb01c90b5f8defda974b73aaef1b18d28d8214",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/viserplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.viserplot.plot3D",
+      "kind": "function",
+      "signature": "plot3D(nodes, axis_scales=[1, 1, 1], fov=30, look_at=None, wxyz=None, position=None, server=None, run_app=True, **kwargs)",
+      "description": "",
+      "source_file": "cigvis/viserplot.py",
+      "source_line_start": 922,
+      "source_line_end": 945,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "02cb01c90b5f8defda974b73aaef1b18d28d8214",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/viserplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.axis_aligned_image.AxisAlignedImage.add_mask",
+      "kind": "method",
+      "signature": "add_mask(self, vol: np.ndarray, cmap: str, clim: List, interpolation: str, method: str='auto', texture_format: str='auto', preproc_f: Callable=None)",
+      "description": "",
+      "source_file": "cigvis/vispynodes/axis_aligned_image.py",
+      "source_line_start": 160,
+      "source_line_end": 182,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "82da13b14d38a54d4aa590321b6e5a92bc658425",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/axis_aligned_image.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.axis_aligned_image.AxisAlignedImage.axis",
+      "kind": "method",
+      "signature": "axis(self, value)",
+      "description": "",
+      "source_file": "cigvis/vispynodes/axis_aligned_image.py",
+      "source_line_start": 211,
+      "source_line_end": 215,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "82da13b14d38a54d4aa590321b6e5a92bc658425",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/axis_aligned_image.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.fixed_image.FixedImage.axis",
+      "kind": "method",
+      "signature": "axis(self, value)",
+      "description": "",
+      "source_file": "cigvis/vispynodes/fixed_image.py",
+      "source_line_start": 122,
+      "source_line_end": 126,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "6f2af6cc3de5c8e9a1c806f2a84e0a32d979a73d",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/fixed_image.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.shading_filter.HeadlightShadingFilter.enabled",
+      "kind": "method",
+      "signature": "enabled(self, enabled)",
+      "description": "",
+      "source_file": "cigvis/vispynodes/shading_filter.py",
+      "source_line_start": 223,
+      "source_line_end": 225,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "5c409a4260339bb4fcd28bf290ba8169c448ac0a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/shading_filter.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.splat.SplatVisual.scaling",
+      "kind": "method",
+      "signature": "scaling(self)",
+      "description": "",
+      "source_file": "cigvis/vispynodes/splat.py",
+      "source_line_start": 277,
+      "source_line_end": 278,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "9faef85c4498a553bb1469cacab106b719f7011a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/splat.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.splat.SplatVisual.scaling",
+      "kind": "method",
+      "signature": "scaling(self, value)",
+      "description": "",
+      "source_file": "cigvis/vispynodes/splat.py",
+      "source_line_start": 281,
+      "source_line_end": 293,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "9faef85c4498a553bb1469cacab106b719f7011a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/splat.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.get_cmap_from_str",
+      "kind": "function",
+      "signature": "get_cmap_from_str(cmap: str)",
+      "description": "return a Colormap from a cmap string",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 204,
+      "source_line_end": 233,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.list_custom_cmap",
+      "kind": "function",
+      "signature": "list_custom_cmap() -> List",
+      "description": "avaliable cmap list",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 676,
+      "source_line_end": 681,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.plot_all_custom_cmap",
+      "kind": "function",
+      "signature": "plot_all_custom_cmap(norm: List=None, save: str=None, dpi=300)",
+      "description": "plot all custom cmaps with a norm",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 732,
+      "source_line_end": 760,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.colormap.plot_cmap",
+      "kind": "function",
+      "signature": "plot_cmap(cmap, norm: List=None, save: str=None)",
+      "description": "plot a cmap with a norm",
+      "source_file": "cigvis/colormap.py",
+      "source_line_start": 700,
+      "source_line_end": 729,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe298f72c356fe0d96e41a1bd3a58f91fbf235b2",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/colormap.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.io.fault_skin.load_one_skin",
+      "kind": "function",
+      "signature": "load_one_skin(filename: str, endian: str='>', values_type: str=None)",
+      "description": "load one skin file",
+      "source_file": "cigvis/io/fault_skin.py",
+      "source_line_start": 81,
+      "source_line_end": 145,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "55ab783422c112947d7d14a920f209eb7ecb5c23",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/io/fault_skin.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.io.vds.VDSReader.read",
+      "kind": "method",
+      "signature": "read(self, ib, ie, xb, xe, tb, te) -> np.ndarray",
+      "description": "read sub volume",
+      "source_file": "cigvis/io/vds.py",
+      "source_line_start": 51,
+      "source_line_end": 63,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "e6f4cd956b60ebf3f2ee28a9085fccbe05a92ecc",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/io/vds.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.io.vds.VDSReader.to_numpy",
+      "kind": "method",
+      "signature": "to_numpy(self)",
+      "description": "like pandas",
+      "source_file": "cigvis/io/vds.py",
+      "source_line_start": 146,
+      "source_line_end": 148,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "e6f4cd956b60ebf3f2ee28a9085fccbe05a92ecc",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/io/vds.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.meshs.merge.merge_meshs",
+      "kind": "function",
+      "signature": "merge_meshs(vertices, faces)",
+      "description": "Merge all meshs to one mesh",
+      "source_file": "cigvis/meshs/merge.py",
+      "source_line_start": 13,
+      "source_line_end": 30,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "4f9a9b107861dc2774208eb221dbac50eff3baa9",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/meshs/merge.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.mpl1dplot.plot1d",
+      "kind": "function",
+      "signature": "plot1d(data: Union[np.ndarray, List], dt: float=1, beg: float=0, orient: str='v', figsize: Union[Tuple, List]=(2, 8), title: str=None, axis_label: str=None, value_label: str=None, fill_up=None, fill_down=None, fill_color=None, c='#1f77b4', save=None, show=True, dpi=600, ax=None)",
+      "description": "plot a 1d trace",
+      "source_file": "cigvis/mpl1dplot.py",
+      "source_line_start": 27,
+      "source_line_end": 99,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "db7bcc91fb92281f8620c062bb4000f8803a08a9",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/mpl1dplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.mpl1dplot.plot_multi_traces",
+      "kind": "function",
+      "signature": "plot_multi_traces(data, dt=0.002, beg=0, inter=1.0, c='black', fill_up=None, fill_down=None, fill_color='black', figsize=None, xlabel='Trace number', ylabel='Time / s', save: str=None, show: bool=True, dpi=600, lw=1, ax=None)",
+      "description": "data.shape = (h, n_traces)",
+      "source_file": "cigvis/mpl1dplot.py",
+      "source_line_start": 102,
+      "source_line_end": 171,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "db7bcc91fb92281f8620c062bb4000f8803a08a9",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/mpl1dplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.mpl2dplot.flattened_view",
+      "kind": "function",
+      "signature": "flattened_view(volume, axis_scales=[1, 1, 1])",
+      "description": "Plot a flattened view of the volume",
+      "source_file": "cigvis/mpl2dplot.py",
+      "source_line_start": 377,
+      "source_line_end": 387,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe8945e1dd8cd6d7b68bdf636053c817c24be957",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/mpl2dplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.mpl2dplot.plot2d",
+      "kind": "function",
+      "signature": "plot2d(img: np.ndarray, fg: Dict=None, cmap: str='gray', clim: List=None, interpolation: str='bicubic', figsize: Tuple=None, title: str=None, xlabel: str=None, ylabel: str=None, aspect: str='equal', axisoff: bool=False, xsample: List=None, ysample: List=None, cbar: str=None, discrete: bool=False, tick_labels: List=None, remove_trans: bool=True, show_legend: bool=False, xlabel_size: float=None, ylabel_size: float=None, title_size: float=None, ticklabels_size: float=None, cbar_ticklabels_size: float=None, cbar_label_size: float=None, save: str=None, dpi: float=600, show: bool=True, ax=None)",
+      "description": "plot2d",
+      "source_file": "cigvis/mpl2dplot.py",
+      "source_line_start": 169,
+      "source_line_end": 374,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "fe8945e1dd8cd6d7b68bdf636053c817c24be957",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/mpl2dplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.plotlyutils.make_slices",
+      "kind": "function",
+      "signature": "make_slices(data: np.ndarray, x: Union[List, int]=[], y: Union[List, int]=[], z: Union[List, int]=[], pos: Dict=None) -> Tuple[Dict, Dict]",
+      "description": "make slices and locations for plotly",
+      "source_file": "cigvis/utils/plotlyutils.py",
+      "source_line_start": 105,
+      "source_line_end": 147,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "f41b98a5bb9584e30273303bddf18e2e7f1f0e0d",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/plotlyutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.plotlyutils.make_triang",
+      "kind": "function",
+      "signature": "make_triang(xx, yy, zz)",
+      "description": "make triang mesh from meshgrid",
+      "source_file": "cigvis/utils/plotlyutils.py",
+      "source_line_start": 150,
+      "source_line_end": 174,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "f41b98a5bb9584e30273303bddf18e2e7f1f0e0d",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/plotlyutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.plotlyutils.make_xyz",
+      "kind": "function",
+      "signature": "make_xyz(idx: int, shape: Union[Tuple, List], axis: str, nshape=None) -> Tuple[np.ndarray, np.ndarray, np.ndarray]",
+      "description": "make xx, yy, zz (meshgrid) for plotly",
+      "source_file": "cigvis/utils/plotlyutils.py",
+      "source_line_start": 18,
+      "source_line_end": 75,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "f41b98a5bb9584e30273303bddf18e2e7f1f0e0d",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/plotlyutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.surfaceutils.preproc_surf_array2",
+      "kind": "function",
+      "signature": "preproc_surf_array2(surf, volume=None, value_type='depth')",
+      "description": "surf shape as (n1, n2)",
+      "source_file": "cigvis/utils/surfaceutils.py",
+      "source_line_start": 68,
+      "source_line_end": 79,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "69682f5d57ce939407d0dc3639d140819d9b79b7",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/surfaceutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.vispyutils.init_cbar_region_ratio",
+      "kind": "function",
+      "signature": "init_cbar_region_ratio(cbar)",
+      "description": "init colorbar region ratio",
+      "source_file": "cigvis/utils/vispyutils.py",
+      "source_line_start": 24,
+      "source_line_end": 44,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "755d5a421f226e3f47c876d0cfb7401a4bbc206d",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/vispyutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.utils.vispyutils.set_canvas_size",
+      "kind": "function",
+      "signature": "set_canvas_size(size, ratio, append=False)",
+      "description": "set canvas size and colorbar size",
+      "source_file": "cigvis/utils/vispyutils.py",
+      "source_line_start": 12,
+      "source_line_end": 21,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "755d5a421f226e3f47c876d0cfb7401a4bbc206d",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/utils/vispyutils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.viserplot.create_surfaces",
+      "kind": "function",
+      "signature": "create_surfaces(surfs: List[np.ndarray], volume: np.ndarray=None, value_type: str='depth', clim: List=None, cmap: str='jet', alpha: float=1, shape: Union[Tuple, List]=None, interp: bool=False, step1=1, step2=1, **kwargs) -> List",
+      "description": "create a surfaces node",
+      "source_file": "cigvis/viserplot.py",
+      "source_line_start": 257,
+      "source_line_end": 400,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "02cb01c90b5f8defda974b73aaef1b18d28d8214",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/viserplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.viserplot.create_well_logs",
+      "kind": "function",
+      "signature": "create_well_logs(logs: Union[List, np.ndarray], logs_type: str='point', cmap: str='jet', clim: List=None, width: float=1, point_shape: str='square', **kwargs)",
+      "description": "create well logs nodes",
+      "source_file": "cigvis/viserplot.py",
+      "source_line_start": 855,
+      "source_line_end": 919,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "02cb01c90b5f8defda974b73aaef1b18d28d8214",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/viserplot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.axis3d.Axis3D",
+      "kind": "class",
+      "signature": "Axis3D",
+      "description": "3D axis with ticks and labels.",
+      "source_file": "cigvis/vispynodes/axis3d.py",
+      "source_line_start": 13,
+      "source_line_end": 363,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "917a3eba25749b847cf37936bac8afd12d710900",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/axis3d.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.meshnode.SurfaceNode.to_meshs",
+      "kind": "method",
+      "signature": "to_meshs(self, method='cubic', fill=-1)",
+      "description": "surf: shape as (n1, n2), or (N, 3)",
+      "source_file": "cigvis/vispynodes/meshnode.py",
+      "source_line_start": 94,
+      "source_line_end": 127,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "3744c6207766ab9db23d6af6d4f3e7f7122e6c30",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/meshnode.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.shading_filter.HeadlightShadingFilter.shading",
+      "kind": "method",
+      "signature": "shading(self)",
+      "description": "The shading method.",
+      "source_file": "cigvis/vispynodes/shading_filter.py",
+      "source_line_start": 228,
+      "source_line_end": 230,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "5c409a4260339bb4fcd28bf290ba8169c448ac0a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/shading_filter.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.vis_canvas.VisCanvas.add_visual_nodes",
+      "kind": "method",
+      "signature": "add_visual_nodes(self)",
+      "description": "Add all visual nodes",
+      "source_file": "cigvis/vispynodes/vis_canvas.py",
+      "source_line_start": 231,
+      "source_line_end": 261,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "ea4c2749b923c36f9b6106ea0341795bbbd32c9a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/vis_canvas.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "cigvis.vispynodes.vis_canvas.VisCanvas.link_cameras",
+      "kind": "method",
+      "signature": "link_cameras(self)",
+      "description": "link all cameras",
+      "source_file": "cigvis/vispynodes/vis_canvas.py",
+      "source_line_start": 338,
+      "source_line_end": 343,
+      "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+      "source_blob_sha": "ea4c2749b923c36f9b6106ea0341795bbbd32c9a",
+      "source_url": "https://github.com/JintaoLee-Roger/cigvis/blob/e8a1733fbbd95cc050f9b179242be96afc2ba917/cigvis/vispynodes/vis_canvas.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    }
+  ],
+  "index_schema": 2,
+  "upstream_revision": "e8a1733fbbd95cc050f9b179242be96afc2ba917",
+  "indexed_at": "2026-12-10T03:23:56.954554+00:00",
+  "refresh_status": "indexed",
+  "repository_license_spdx": "MIT",
+  "license_evidence": "github_repository_metadata_not_file_level",
+  "files_scanned": 60,
+  "scan_file_limit": 60
+}

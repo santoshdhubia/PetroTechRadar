@@ -1,0 +1,35 @@
+{
+  "generated_at": "2026-12-10T03:23:39.687861+00:00",
+  "repository": "DivyyaM/AI-BasedPermeability-Prediction",
+  "language": "Python",
+  "function_count": 1,
+  "functions": [
+    {
+      "name": "main.predict",
+      "kind": "function",
+      "signature": "predict()",
+      "description": "",
+      "source_file": "main.py",
+      "source_line_start": 8,
+      "source_line_end": 23,
+      "upstream_revision": "667b941f11b8d9d87255bf68e2bbd14f50446c98",
+      "source_blob_sha": "b2b0e48dd515dfef5a5c74ad03c63223efeeecba",
+      "source_url": "https://github.com/DivyyaM/AI-BasedPermeability-Prediction/blob/667b941f11b8d9d87255bf68e2bbd14f50446c98/main.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    }
+  ],
+  "index_schema": 2,
+  "upstream_revision": "667b941f11b8d9d87255bf68e2bbd14f50446c98",
+  "indexed_at": "2026-12-10T03:23:59.911512+00:00",
+  "refresh_status": "indexed",
+  "repository_license_spdx": null,
+  "license_evidence": "github_repository_metadata_not_file_level",
+  "files_scanned": 1,
+  "scan_file_limit": 60
+}

@@ -1,0 +1,3735 @@
+{
+  "generated_at": "2026-12-10T03:23:39.687861+00:00",
+  "repository": "agilescientific/welly",
+  "language": "Python",
+  "function_count": 195,
+  "functions": [
+    {
+      "name": "welly.read_df",
+      "kind": "function",
+      "signature": "read_df(df, **kwargs)",
+      "description": "A package namespace method to be called as `welly.read_df`.",
+      "source_file": "welly/__init__.py",
+      "source_line_start": 37,
+      "source_line_end": 55,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "ed6ea4826714f5afd873d84052a0042e1dc6ca94",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "welly.read_las",
+      "kind": "function",
+      "signature": "read_las(path, **kwargs)",
+      "description": "A package namespace method to be called as `welly.read_las`.",
+      "source_file": "welly/__init__.py",
+      "source_line_start": 20,
+      "source_line_end": 34,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "ed6ea4826714f5afd873d84052a0042e1dc6ca94",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 9,
+      "evidence": [
+        "documentation",
+        "package/public export"
+      ]
+    },
+    {
+      "name": "conftest.well",
+      "kind": "function",
+      "signature": "well(project)",
+      "description": "A Well subsetted from the loaded Project object \"\"",
+      "source_file": "conftest.py",
+      "source_line_start": 18,
+      "source_line_end": 20,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c4b327c8877564a8ad3e16b15f855d63aadf076c",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/conftest.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.plot",
+      "kind": "method",
+      "signature": "plot(self, ax=None, legend=None, **kwargs)",
+      "description": "Plot a curve. Wrapping plot function from plot.py.\nBy default only show the plot, not return the figure object.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 748,
+      "source_line_end": 764,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.start",
+      "kind": "method",
+      "signature": "start(self)",
+      "description": "The value of the first index. Requires the df (pd.DataFrame) to exist.\nWe keep track of this property because start (STRT) is a required field\nin a LAS file.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 479,
+      "source_line_end": 488,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "welly.las.from_las",
+      "kind": "function",
+      "signature": "from_las(file_ref, **kwargs)",
+      "description": "Read a LAS file with lasio and parse every LAS section to a dataset that\nconsists of two pd.DataFrames:",
+      "source_file": "welly/las.py",
+      "source_line_start": 41,
+      "source_line_end": 146,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "4c05b41aafd40c0cad8ba61966b5b2c548692ccc",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "welly.project.Project.from_las",
+      "kind": "method",
+      "signature": "from_las(cls, path=None, remap=None, funcs=None, data=True, req=None, alias=None, max=None, encoding=None, printfname=None, index=None, **kwargs)",
+      "description": "Constructor. Essentially just wraps ``Well.from_las()``, but is more\nconvenient for most purposes.",
+      "source_file": "welly/project.py",
+      "source_line_start": 147,
+      "source_line_end": 223,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "welly.well.Well",
+      "kind": "class",
+      "signature": "Well",
+      "description": "Well contains everything about the well.",
+      "source_file": "welly/well.py",
+      "source_line_start": 48,
+      "source_line_end": 1246,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "welly.well.Well.from_las",
+      "kind": "method",
+      "signature": "from_las(cls, fname, remap=None, funcs=None, data=True, req=None, alias=None, encoding=None, printfname=False, index=None, **kwargs)",
+      "description": "Constructor. If you have a LAS file saved on disk, this creates a well\nobject from it.",
+      "source_file": "welly/well.py",
+      "source_line_start": 259,
+      "source_line_end": 328,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "welly.well.Well.plot",
+      "kind": "method",
+      "signature": "plot(self, legend=None, tracks=None, track_titles=None, alias=None, basis=None, extents='td', **kwargs)",
+      "description": "Plot multiple tracks. Wrapping plot function from plot.py.\nBy default only show the plot, not return the figure object.",
+      "source_file": "welly/well.py",
+      "source_line_start": 713,
+      "source_line_end": 752,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 8,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "conftest.project",
+      "kind": "function",
+      "signature": "project()",
+      "description": "A Project loaded from LAS",
+      "source_file": "conftest.py",
+      "source_line_start": 12,
+      "source_line_end": 14,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c4b327c8877564a8ad3e16b15f855d63aadf076c",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/conftest.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "welly.project.Project",
+      "kind": "class",
+      "signature": "Project",
+      "description": "Just a list of Well objects.",
+      "source_file": "welly/project.py",
+      "source_line_start": 44,
+      "source_line_end": 869,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "welly.synthetic.Synthetic",
+      "kind": "class",
+      "signature": "Synthetic",
+      "description": "Synthetic seismograms.",
+      "source_file": "welly/synthetic.py",
+      "source_line_start": 13,
+      "source_line_end": 105,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c6d638df97133d92a4ca6701906fd857f2502ad6",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/synthetic.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "welly.synthetic.Synthetic.plot",
+      "kind": "method",
+      "signature": "plot(self, ax=None, **kwargs)",
+      "description": "Plot a synthetic.",
+      "source_file": "welly/synthetic.py",
+      "source_line_start": 75,
+      "source_line_end": 105,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c6d638df97133d92a4ca6701906fd857f2502ad6",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/synthetic.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "conftest.curve",
+      "kind": "function",
+      "signature": "curve(well)",
+      "description": "A Curve subsetted from the subsetted Well object",
+      "source_file": "conftest.py",
+      "source_line_start": 24,
+      "source_line_end": 26,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c4b327c8877564a8ad3e16b15f855d63aadf076c",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/conftest.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "conftest.df",
+      "kind": "function",
+      "signature": "df()",
+      "description": "A pd.DataFrame with curve data and an index",
+      "source_file": "conftest.py",
+      "source_line_start": 30,
+      "source_line_end": 32,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c4b327c8877564a8ad3e16b15f855d63aadf076c",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/conftest.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.canstrat.well_to_card_2",
+      "kind": "function",
+      "signature": "well_to_card_2(well, key)",
+      "description": "Args:\n    well (welly.Well): Well object.\n    key (str): The key of the predicted Striplog in `well.data`.",
+      "source_file": "welly/canstrat.py",
+      "source_line_start": 140,
+      "source_line_end": 156,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "cd40ba9538ee99926a589266b0058df7756c3979",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/canstrat.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.crs.CRS.from_epsg",
+      "kind": "method",
+      "signature": "from_epsg(cls, code)",
+      "description": "Given an integer code, returns an EPSG-like mapping.\nNote: the input code is not validated against an EPSG database.",
+      "source_file": "welly/crs.py",
+      "source_line_start": 105,
+      "source_line_end": 112,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "41e602ee2aff58e7bb58ab7debf7be9bea0140ef",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/crs.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.crs.CRS.from_string",
+      "kind": "method",
+      "signature": "from_string(cls, prjs)",
+      "description": "Turn a PROJ.4 string into a mapping of parameters. Bare parameters\nlike \"+no_defs\" are given a value of ``True``. All keys are checked\nagainst the ``all_proj_keys`` list.",
+      "source_file": "welly/crs.py",
+      "source_line_start": 77,
+      "source_line_end": 102,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "41e602ee2aff58e7bb58ab7debf7be9bea0140ef",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/crs.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.crs.CRS.to_string",
+      "kind": "method",
+      "signature": "to_string(self)",
+      "description": "Turn a CRS dict into a PROJ.4 string. Mapping keys are tested against\n``all_proj_keys`` list. Values of ``True`` are omitted, leaving the key\nbare: {'no_defs': True} -> \"+no_defs\" and items where the value is\notherwise not a str, int, or float are omitted.",
+      "source_file": "welly/crs.py",
+      "source_line_start": 118,
+      "source_line_end": 140,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "41e602ee2aff58e7bb58ab7debf7be9bea0140ef",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/crs.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve",
+      "kind": "class",
+      "signature": "Curve",
+      "description": "Curve object that can hold 1D and 2D categorical/numerical curve data.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 23,
+      "source_line_end": 1120,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.apply",
+      "kind": "method",
+      "signature": "apply(self, window_length, samples=True, func1d=None)",
+      "description": "Runs any kind of function over a window. Only works on a 1d Curve.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 692,
+      "source_line_end": 713,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.as_numpy",
+      "kind": "method",
+      "signature": "as_numpy(self)",
+      "description": "Return only the numeric columns as numpy array",
+      "source_file": "welly/curve.py",
+      "source_line_start": 616,
+      "source_line_end": 625,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.basis",
+      "kind": "method",
+      "signature": "basis(self)",
+      "description": "The depth or time basis of the curve's points.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 520,
+      "source_line_end": 527,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.block",
+      "kind": "method",
+      "signature": "block(self, cutoffs=None, values=None, n_bins=0, right=False, function=None)",
+      "description": "Block a log based on number of bins, or on cutoffs.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 1045,
+      "source_line_end": 1120,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.describe",
+      "kind": "method",
+      "signature": "describe(self)",
+      "description": "Returns statistics of the pd.DataFrame of the curve",
+      "source_file": "welly/curve.py",
+      "source_line_start": 565,
+      "source_line_end": 569,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.dtypes",
+      "kind": "method",
+      "signature": "dtypes(self)",
+      "description": "The data types is the pd.DataFrame data types (pd.Series)",
+      "source_file": "welly/curve.py",
+      "source_line_start": 452,
+      "source_line_end": 456,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.dtypes",
+      "kind": "method",
+      "signature": "dtypes(self, dtypes)",
+      "description": "Set the data types of the columns of the pd.DataFrame",
+      "source_file": "welly/curve.py",
+      "source_line_start": 459,
+      "source_line_end": 466,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.get_alias",
+      "kind": "method",
+      "signature": "get_alias(self, alias)",
+      "description": "Given a mnemonic, get the alias name(s) it falls under. If there aren't\nany, you get an empty list.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 589,
+      "source_line_end": 614,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.get_stats",
+      "kind": "method",
+      "signature": "get_stats(self)",
+      "description": "Return basic statistics about the curve.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 571,
+      "source_line_end": 587,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.index",
+      "kind": "method",
+      "signature": "index(self)",
+      "description": "The index is the pd.DataFrame index (pd.Index) of the Curve",
+      "source_file": "welly/curve.py",
+      "source_line_start": 410,
+      "source_line_end": 414,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.index_name",
+      "kind": "method",
+      "signature": "index_name(self)",
+      "description": "The index name is the pd.DataFrame index name (str)",
+      "source_file": "welly/curve.py",
+      "source_line_start": 469,
+      "source_line_end": 476,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.max",
+      "kind": "method",
+      "signature": "max(self, axis=0, **kwargs)",
+      "description": "Returns the maximum of the pd.DataFrame values of the columns in the curve\nin a pd.Series",
+      "source_file": "welly/curve.py",
+      "source_line_start": 558,
+      "source_line_end": 563,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.mean",
+      "kind": "method",
+      "signature": "mean(self, axis=0, **kwargs)",
+      "description": "Returns the mean of the pd.DataFrame values of the columns in the curve\nin a pd.Series",
+      "source_file": "welly/curve.py",
+      "source_line_start": 544,
+      "source_line_end": 549,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.median",
+      "kind": "method",
+      "signature": "median(self, axis=0, **kwargs)",
+      "description": "Returns the median of the pd.DataFrame values of the columns in the curve\nin a pd.Series",
+      "source_file": "welly/curve.py",
+      "source_line_start": 537,
+      "source_line_end": 542,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.min",
+      "kind": "method",
+      "signature": "min(self, axis=0, **kwargs)",
+      "description": "Returns the minimum of the pd.DataFrame values of the columns in the curve\nin a pd.Series",
+      "source_file": "welly/curve.py",
+      "source_line_start": 551,
+      "source_line_end": 556,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.mnemonic",
+      "kind": "method",
+      "signature": "mnemonic(self)",
+      "description": "Return the mnemonic. For a 1d curve, the mnemonic is a string.\nFor a multiple dimension curve, the mnemonic is a list.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 426,
+      "source_line_end": 435,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.mnemonic",
+      "kind": "method",
+      "signature": "mnemonic(self, value)",
+      "description": "Set the mnemonic. For a 1d curve, the mnemonic is a string.\nFor a multiple dimension curve, the mnemonic is a list.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 438,
+      "source_line_end": 449,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.plot_2d",
+      "kind": "method",
+      "signature": "plot_2d(self, ax=None, width=None, aspect=60, cmap=None, curve=False, ticks=(1, 10), **kwargs)",
+      "description": "Plot a 2D curve. Wrapping plot function from plot.py.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 715,
+      "source_line_end": 746,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.plot_kde",
+      "kind": "method",
+      "signature": "plot_kde(self, ax=None, amax=None, amin=None, label=None)",
+      "description": "Plot a KDE for the curve. Very nice summary of KDEs:\nhttps://jakevdp.github.io/blog/2013/12/01/kernel-density-estimation/\nWrapping plot function from plot.py.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 766,
+      "source_line_end": 791,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.qflag",
+      "kind": "method",
+      "signature": "qflag(self, tests, alias=None)",
+      "description": "Run a test and return the corresponding results on a sample-by-sample\nbasis. Wrapping function from quality.py.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 839,
+      "source_line_end": 859,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.qflags",
+      "kind": "method",
+      "signature": "qflags(self, tests, alias=None)",
+      "description": "Run a series of tests and return the corresponding results.\nWrapping function from quality.py.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 861,
+      "source_line_end": 880,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.quality",
+      "kind": "method",
+      "signature": "quality(self, tests, alias=None)",
+      "description": "Run a series of tests and return the corresponding results.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 793,
+      "source_line_end": 814,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.read_at",
+      "kind": "method",
+      "signature": "read_at(self, index_value, index_name=None, method='linear')",
+      "description": "Read the log at a specific depth/time or an array of depths/times.\nIf the passed depth/time doesn't exist in the index, interpolate or\npick the nearest, depending on the passed method. Default is linear\ninterpolation.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 882,
+      "source_line_end": 938,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.shape",
+      "kind": "method",
+      "signature": "shape(self)",
+      "description": "The number of dimensions is the pd.DataFrame shape (tuple) of the Curve",
+      "source_file": "welly/curve.py",
+      "source_line_start": 396,
+      "source_line_end": 400,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.size",
+      "kind": "method",
+      "signature": "size(self)",
+      "description": "The size is the pd.DataFrame size (int) of the Curve",
+      "source_file": "welly/curve.py",
+      "source_line_start": 403,
+      "source_line_end": 407,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.step",
+      "kind": "method",
+      "signature": "step(self)",
+      "description": "The increment of the index. Requires a numeric index.\nWe keep track of this property because step (STEP) is a required field\nin a LAS file.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 503,
+      "source_line_end": 517,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.stop",
+      "kind": "method",
+      "signature": "stop(self)",
+      "description": "The value of the last index.\nWe keep track of this property because stop (STOP) is a required field\nin a LAS file.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 491,
+      "source_line_end": 500,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.to_basis",
+      "kind": "method",
+      "signature": "to_basis(self, basis=None, start=None, stop=None, step=None, undefined=None, interp_kind='linear')",
+      "description": "Make a new curve in a new basis, given a basis, or a new start, step,\nand/or stop. You only need to set the parameters you want to change.\nIf the new extents go beyond the current extents, the curve is padded\nwith the ``undefined`` parameter.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 940,
+      "source_line_end": 1021,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.to_basis_like",
+      "kind": "method",
+      "signature": "to_basis_like(self, basis)",
+      "description": "Make a new curve in a new basis, given an existing one. Wraps\n``to_basis()``.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 1023,
+      "source_line_end": 1043,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.values",
+      "kind": "method",
+      "signature": "values(self)",
+      "description": "The numpy.array representation of the pd.DataFrame of the Curve.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 417,
+      "source_line_end": 423,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.header.Header",
+      "kind": "class",
+      "signature": "Header",
+      "description": "The well metadata or header information.",
+      "source_file": "welly/header.py",
+      "source_line_start": 13,
+      "source_line_end": 72,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f0cfa50509ffc5d32fcf59ee3826f4831421cc86",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/header.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.header.Header.from_csv",
+      "kind": "method",
+      "signature": "from_csv(cls, csv_file)",
+      "description": "Not implemented. Will provide a route from CSV file.",
+      "source_file": "welly/header.py",
+      "source_line_start": 64,
+      "source_line_end": 72,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f0cfa50509ffc5d32fcf59ee3826f4831421cc86",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/header.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.header.Header.from_lasio",
+      "kind": "method",
+      "signature": "from_lasio(cls, header, remap=None, funcs=None)",
+      "description": "Assumes we're starting with a lasio object, l.",
+      "source_file": "welly/header.py",
+      "source_line_start": 43,
+      "source_line_end": 61,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f0cfa50509ffc5d32fcf59ee3826f4831421cc86",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/header.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.las.file_from_url",
+      "kind": "function",
+      "signature": "file_from_url(url)",
+      "description": "Retrieve a file from an HTTPS URL and return it as an in-memory stream\nfor text.",
+      "source_file": "welly/las.py",
+      "source_line_start": 473,
+      "source_line_end": 489,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "4c05b41aafd40c0cad8ba61966b5b2c548692ccc",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.las.from_las_2_or_older",
+      "kind": "function",
+      "signature": "from_las_2_or_older(las)",
+      "description": "Parse `lasio.LASFile` to two `pd.DataFrames`. The 'Header' and 'Curves'\nsection translate both to a `pd.DataFrame`.",
+      "source_file": "welly/las.py",
+      "source_line_start": 177,
+      "source_line_end": 242,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "4c05b41aafd40c0cad8ba61966b5b2c548692ccc",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.las.from_lasio",
+      "kind": "function",
+      "signature": "from_lasio(las)",
+      "description": "Creates a datasets dictionary object from a `lasio.LASFile`.",
+      "source_file": "welly/las.py",
+      "source_line_start": 149,
+      "source_line_end": 174,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "4c05b41aafd40c0cad8ba61966b5b2c548692ccc",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.las.get_las_version",
+      "kind": "function",
+      "signature": "get_las_version(las)",
+      "description": "Get the LAS file format version from an in-memory lasio.LAFile object.",
+      "source_file": "welly/las.py",
+      "source_line_start": 492,
+      "source_line_end": 510,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "4c05b41aafd40c0cad8ba61966b5b2c548692ccc",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.las.to_lasio",
+      "kind": "function",
+      "signature": "to_lasio(well, keys=None, alias=None, basis=None, null_value=-999.25, mnemonic_case='preserve')",
+      "description": "Constructor. If you have a `well` object, this will create a\n`lasio.LASFile` object from it.",
+      "source_file": "welly/las.py",
+      "source_line_start": 339,
+      "source_line_end": 470,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "4c05b41aafd40c0cad8ba61966b5b2c548692ccc",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location",
+      "kind": "class",
+      "signature": "Location",
+      "description": "Contains all location and spatial information.",
+      "source_file": "welly/location.py",
+      "source_line_start": 24,
+      "source_line_end": 411,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location.add_deviation",
+      "kind": "method",
+      "signature": "add_deviation(self, deviation, td=None, method='mc', update_deviation=True, azimuth_datum=0, course_length=30)",
+      "description": "Add a deviation survey to this instance, and try to compute a position\nlog from it. Acts in place, modifying the Location instance directly.",
+      "source_file": "welly/location.py",
+      "source_line_start": 212,
+      "source_line_end": 259,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location.from_lasio",
+      "kind": "method",
+      "signature": "from_lasio(cls, header, remap=None, funcs=None)",
+      "description": "Make a Location object from a header object.\nSee `las.from_las()` for header object description.",
+      "source_file": "welly/location.py",
+      "source_line_start": 101,
+      "source_line_end": 124,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location.from_petrel",
+      "kind": "method",
+      "signature": "from_petrel(cls, fname, recalc=False, north='grid', columns=None, update=True, **kwargs)",
+      "description": "Add a location object from a Petrel `dev` file. Should contain the\n(x, y), the CRS, the KB, and the position log.",
+      "source_file": "welly/location.py",
+      "source_line_start": 127,
+      "source_line_end": 210,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location.md",
+      "kind": "method",
+      "signature": "md(self)",
+      "description": "The measured depth of the deviation survey.",
+      "source_file": "welly/location.py",
+      "source_line_start": 262,
+      "source_line_end": 269,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location.md2tvd",
+      "kind": "method",
+      "signature": "md2tvd(self, kind='linear')",
+      "description": "Provides an transformation and interpolation function that converts\nMD to TVD.",
+      "source_file": "welly/location.py",
+      "source_line_start": 282,
+      "source_line_end": 300,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location.plot_plan",
+      "kind": "method",
+      "signature": "plot_plan(self, ax=None, **kwargs)",
+      "description": "Make a map-like plot of the well trajectory.",
+      "source_file": "welly/location.py",
+      "source_line_start": 382,
+      "source_line_end": 411,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location.trajectory",
+      "kind": "method",
+      "signature": "trajectory(self, datum=None, elev=True, points=1000, **kwargs)",
+      "description": "Get regularly sampled well trajectory. Assumes there is a position\nlog already, e.g. resulting from calling `add_deviation()` on a\ndeviation survey.",
+      "source_file": "welly/location.py",
+      "source_line_start": 323,
+      "source_line_end": 361,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location.tvd",
+      "kind": "method",
+      "signature": "tvd(self)",
+      "description": "The true vertical depth of the deviation survey.",
+      "source_file": "welly/location.py",
+      "source_line_start": 272,
+      "source_line_end": 279,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location.tvd2md",
+      "kind": "method",
+      "signature": "tvd2md(self, kind='linear')",
+      "description": "Provides an transformation and interpolation function that converts\nMD to TVD.",
+      "source_file": "welly/location.py",
+      "source_line_start": 303,
+      "source_line_end": 321,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.plot.plot_kde_curve",
+      "kind": "function",
+      "signature": "plot_kde_curve(curve, ax=None, amax=None, amin=None, label=None)",
+      "description": "Plot a KDE for the curve. Very nice summary of KDEs:\nhttps://jakevdp.github.io/blog/2013/12/01/kernel-density-estimation/",
+      "source_file": "welly/plot.py",
+      "source_line_start": 513,
+      "source_line_end": 558,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c31b6859f8c61be60280bf99102b90ec017a9381",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/plot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.plot.plot_kdes_project",
+      "kind": "function",
+      "signature": "plot_kdes_project(project, mnemonic, alias=None, uwi_regex=None)",
+      "description": "Plot KDEs for all curves with the given name.",
+      "source_file": "welly/plot.py",
+      "source_line_start": 24,
+      "source_line_end": 72,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c31b6859f8c61be60280bf99102b90ec017a9381",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/plot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.add_canstrat_striplogs",
+      "kind": "method",
+      "signature": "add_canstrat_striplogs(self, path, uwi_transform=None, name='canstrat')",
+      "description": "This may be too specific a method... just move it to the workflow.",
+      "source_file": "welly/project.py",
+      "source_line_start": 225,
+      "source_line_end": 251,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.basis_range",
+      "kind": "method",
+      "signature": "basis_range(self)",
+      "description": "Returns a tuple of the min and max of all the curves in the wells in the\nproject.",
+      "source_file": "welly/project.py",
+      "source_line_start": 138,
+      "source_line_end": 144,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.count_mnemonic",
+      "kind": "method",
+      "signature": "count_mnemonic(self, mnemonic, uwis=uwis, alias=None)",
+      "description": "Counts the wells that have a given curve, given the mnemonic and an\nalias dict.",
+      "source_file": "welly/project.py",
+      "source_line_start": 290,
+      "source_line_end": 296,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.data_as_matrix",
+      "kind": "method",
+      "signature": "data_as_matrix(self, X_keys, y_key=None, alias=None, legend=None, match_only=None, field=None, field_function=None, table=None, legend_field=None, basis=None, step=None, window_length=None, window_step=1, test=None, remove_zeros=False, include_basis=False, include_index=False, include=None)",
+      "description": "Create train matrices of wells in project for mnemonic keys. Optionally add test\nmatrices.",
+      "source_file": "welly/project.py",
+      "source_line_start": 628,
+      "source_line_end": 749,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.df",
+      "kind": "method",
+      "signature": "df(self, keys=None, basis=None, alias=None, rename_aliased=True)",
+      "description": "Makes a pandas DataFrame containing Curve data for all the wells\nin the Project. The DataFrame has a dual index of well UWI and\ncurve Depths. Requires `pandas`.",
+      "source_file": "welly/project.py",
+      "source_line_start": 597,
+      "source_line_end": 626,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.filter_wells_by_data",
+      "kind": "method",
+      "signature": "filter_wells_by_data(self, keys, alias=None, func='all')",
+      "description": "Returns a new Project with only the wells which have the named data.",
+      "source_file": "welly/project.py",
+      "source_line_start": 491,
+      "source_line_end": 526,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.find_wells_with_curve",
+      "kind": "method",
+      "signature": "find_wells_with_curve(self, mnemonic, alias=None)",
+      "description": "Returns a new Project with only the wells which have the named curve.",
+      "source_file": "welly/project.py",
+      "source_line_start": 462,
+      "source_line_end": 474,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.find_wells_without_curve",
+      "kind": "method",
+      "signature": "find_wells_without_curve(self, mnemonic, alias=None)",
+      "description": "Returns a new Project with only the wells which DO NOT have the named curve.",
+      "source_file": "welly/project.py",
+      "source_line_start": 477,
+      "source_line_end": 489,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.get_mnemonics",
+      "kind": "method",
+      "signature": "get_mnemonics(self, mnemonics, uwis=None, alias=None)",
+      "description": "Looks at all the wells in turn and returns the highest thing\nin the alias table.",
+      "source_file": "welly/project.py",
+      "source_line_start": 269,
+      "source_line_end": 288,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.get_wells",
+      "kind": "method",
+      "signature": "get_wells(self, uwis=None)",
+      "description": "Returns a new Project with only the wells named by UWI.",
+      "source_file": "welly/project.py",
+      "source_line_start": 528,
+      "source_line_end": 540,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.merge_wells",
+      "kind": "method",
+      "signature": "merge_wells(self, right, keys=None)",
+      "description": "Returns a new Project object containing wells from self where\ncurves from the wells on the right have been added. Matching between\nwells in self and right is based on uwi match and ony wells in self\nare considered.",
+      "source_file": "welly/project.py",
+      "source_line_start": 569,
+      "source_line_end": 595,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.omit_wells",
+      "kind": "method",
+      "signature": "omit_wells(self, uwis=None)",
+      "description": "Returns a new project where wells with specified uwis have been omitted",
+      "source_file": "welly/project.py",
+      "source_line_start": 542,
+      "source_line_end": 554,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.plot_kdes",
+      "kind": "method",
+      "signature": "plot_kdes(self, mnemonic, alias=None, uwi_regex=None)",
+      "description": "Plot KDEs for all curves with the given name.",
+      "source_file": "welly/project.py",
+      "source_line_start": 441,
+      "source_line_end": 459,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.uwis",
+      "kind": "method",
+      "signature": "uwis(self)",
+      "description": "Returns the UWIs of the wells in the project.",
+      "source_file": "welly/project.py",
+      "source_line_start": 133,
+      "source_line_end": 135,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.all_positive",
+      "kind": "function",
+      "signature": "all_positive(curve)",
+      "description": "Define it this way to avoid NaN problem.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 268,
+      "source_line_end": 273,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.fraction_not_nans",
+      "kind": "function",
+      "signature": "fraction_not_nans(curve)",
+      "description": "Returns the fraction of the curve extents that are good (non-nan data).",
+      "source_file": "welly/quality.py",
+      "source_line_start": 382,
+      "source_line_end": 386,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.fraction_not_zeros",
+      "kind": "function",
+      "signature": "fraction_not_zeros(curve)",
+      "description": "Returns the fraction of the curve extents that are not zeros.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 389,
+      "source_line_end": 393,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.no_gaps",
+      "kind": "function",
+      "signature": "no_gaps(curve)",
+      "description": "Check for gaps, after ignoring any NaNs at the top and bottom.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 284,
+      "source_line_end": 289,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.no_nans",
+      "kind": "function",
+      "signature": "no_nans(curve)",
+      "description": "Check for NaNs anywhere at all in the curve, even the top or bottom.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 276,
+      "source_line_end": 281,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.no_spikes",
+      "kind": "function",
+      "signature": "no_spikes(tolerance)",
+      "description": "Arg ``tolerance`` is the number of spiky samples allowed.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 371,
+      "source_line_end": 379,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.qc_data_well",
+      "kind": "function",
+      "signature": "qc_data_well(well, tests, keys=None, alias=None)",
+      "description": "Run a series of tests against the data and return the corresponding\nresults.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 51,
+      "source_line_end": 78,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.qc_table_html_well",
+      "kind": "function",
+      "signature": "qc_table_html_well(well, tests, keys=None, alias=None)",
+      "description": "Makes a nice table out of ``qc_data()``.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 81,
+      "source_line_end": 133,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.qflag_curve",
+      "kind": "function",
+      "signature": "qflag_curve(curve, tests, alias=None)",
+      "description": "Run a test and return the corresponding results on a sample-by-sample\nbasis.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 194,
+      "source_line_end": 220,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.qflags_curve",
+      "kind": "function",
+      "signature": "qflags_curve(curve, tests, alias=None)",
+      "description": "Run a series of tests and return the corresponding results.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 223,
+      "source_line_end": 248,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.quality_curve",
+      "kind": "function",
+      "signature": "quality_curve(curve, tests, alias=None)",
+      "description": "Run a series of tests and return the corresponding results.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 136,
+      "source_line_end": 167,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.quality_score_curve",
+      "kind": "function",
+      "signature": "quality_score_curve(curve, tests, alias=None)",
+      "description": "Run a series of tests and return the normalized score.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 170,
+      "source_line_end": 191,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.scales.BoundedScale",
+      "kind": "class",
+      "signature": "BoundedScale",
+      "description": "Linear scale with set bounds that can't be exceeded. Gives a \"stretchy\"\npanning effect.",
+      "source_file": "welly/scales.py",
+      "source_line_start": 80,
+      "source_line_end": 101,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f5ed184b1ca066d14aee857b869f68bb4bc93669",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/scales.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.scales.PiecewiseLinearScale",
+      "kind": "class",
+      "signature": "PiecewiseLinearScale",
+      "description": "Scale based on a piecewise-linear transformation.  For example, this might\nbe used to show ticks in two-way time alongside a well log plotted in\nmeasured depth using a time-depth curve.",
+      "source_file": "welly/scales.py",
+      "source_line_start": 44,
+      "source_line_end": 77,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f5ed184b1ca066d14aee857b869f68bb4bc93669",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/scales.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.scales.PiecewiseLinearTransform",
+      "kind": "class",
+      "signature": "PiecewiseLinearTransform",
+      "description": "Transform between two coordinate systems by interpolating between a\npre-calculated set of points.  For example, transform between time and\ndepth using an average velocity curve.",
+      "source_file": "welly/scales.py",
+      "source_line_start": 21,
+      "source_line_end": 41,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f5ed184b1ca066d14aee857b869f68bb4bc93669",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/scales.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.synthetic.Synthetic.as_curve",
+      "kind": "method",
+      "signature": "as_curve(self, depth_start=0.0, depth_stop=99999.0, depth_step=0.1524, mnemonic='SYN')",
+      "description": "Get the synthetic as a Curve, in depth. Facilitates plotting along-\nside other curve data.",
+      "source_file": "welly/synthetic.py",
+      "source_line_start": 58,
+      "source_line_end": 73,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c6d638df97133d92a4ca6701906fd857f2502ad6",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/synthetic.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.tools.compute_position_log",
+      "kind": "function",
+      "signature": "compute_position_log(deviation, td=None, method='mc', azimuth_datum=0, course_length=1)",
+      "description": "Use wellpathpy to return the required welly objects",
+      "source_file": "welly/tools.py",
+      "source_line_start": 12,
+      "source_line_end": 84,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "53d0288edcb64fa190fc52267cd486a53651186f",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/tools.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.Linker",
+      "kind": "class",
+      "signature": "Linker",
+      "description": "Keeps y-limits of a sequence of axes in sync when panning/zooming.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 155,
+      "source_line_end": 181,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.alias_map",
+      "kind": "function",
+      "signature": "alias_map(alias)",
+      "description": "Reverse an alias dictionary, returning a new dict mapping mnemonics\nto alias names.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 24,
+      "source_line_end": 42,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.aspect",
+      "kind": "function",
+      "signature": "aspect(points)",
+      "description": "Aspect like 2:1 is shape like |___ (twice as wide as high).",
+      "source_file": "welly/utils.py",
+      "source_line_start": 85,
+      "source_line_end": 92,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.deprecated",
+      "kind": "function",
+      "signature": "deprecated(instructions)",
+      "description": "Flags a method as deprecated. This decorator can be used to mark functions\nas deprecated. It will result in a warning being emitted when the function\nis used.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 45,
+      "source_line_end": 77,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.find_edges",
+      "kind": "function",
+      "signature": "find_edges(a)",
+      "description": "Return two arrays: one of the changes, and one of the values.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 354,
+      "source_line_end": 366,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.find_file",
+      "kind": "function",
+      "signature": "find_file(pattern, path)",
+      "description": "A bit like grep. Finds a pattern, looking in path. Returns the filename.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 612,
+      "source_line_end": 620,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.find_nearest",
+      "kind": "function",
+      "signature": "find_nearest(a, value, index=False)",
+      "description": "Find the array value, or index of the array value, closest to some given\nvalue.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 300,
+      "source_line_end": 317,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.find_previous",
+      "kind": "function",
+      "signature": "find_previous(a, value, index=False, return_distance=False)",
+      "description": "Find the nearest array value, or index of the array value, before some\ngiven value. Optionally also return the fractional distance of the given\nvalue from that previous value.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 320,
+      "source_line_end": 351,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.fix_ticks",
+      "kind": "function",
+      "signature": "fix_ticks(ax)",
+      "description": "Center ticklabels and hide any outside axes limits.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 184,
+      "source_line_end": 200,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.get_columns_decimal_formatter",
+      "kind": "function",
+      "signature": "get_columns_decimal_formatter(data, null_value=None)",
+      "description": "Get the column decimal point formatter from the two-dimensional numpy.ndarray.\nGet the number of decimal points from columns with numerical values (float or int).\nTake the highest number of decimal points of the column values.\nThe dictionary maps the column order of occurrence to the numerical formatter function.\nIf a column has no numerical values, don't create a mapping for that column in the dictionary.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 644,
+      "source_line_end": 693,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.get_header_item",
+      "kind": "function",
+      "signature": "get_header_item(header, section, item, attrib='value', default=None, remap=None, funcs=None)",
+      "description": "Grabs a header item from a header pd.DataFrame and optionally renames and\ntransforms it.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 231,
+      "source_line_end": 273,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.get_lines",
+      "kind": "function",
+      "signature": "get_lines(handle, line)",
+      "description": "Get zero-indexed line from an open file-like.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 603,
+      "source_line_end": 609,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.get_number_of_decimal_points",
+      "kind": "function",
+      "signature": "get_number_of_decimal_points(value)",
+      "description": "Get the number of decimal points from a numeric value (float or int).",
+      "source_file": "welly/utils.py",
+      "source_line_start": 696,
+      "source_line_end": 709,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.get_step_from_array",
+      "kind": "function",
+      "signature": "get_step_from_array(arr)",
+      "description": "Gets the 'step' or increment of the array. Requires numeric values in array",
+      "source_file": "welly/utils.py",
+      "source_line_start": 712,
+      "source_line_end": 734,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.hex_is_dark",
+      "kind": "function",
+      "signature": "hex_is_dark(hexx, percent=50)",
+      "description": "Function to decide if a hex colour is dark.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 574,
+      "source_line_end": 587,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.hex_to_rgb",
+      "kind": "function",
+      "signature": "hex_to_rgb(hexx)",
+      "description": "Utility function to convert hex to (r,g,b) triples.\nhttp://ageo.co/1CFxXpO",
+      "source_file": "welly/utils.py",
+      "source_line_start": 557,
+      "source_line_end": 571,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.nan_idx",
+      "kind": "function",
+      "signature": "nan_idx(y)",
+      "description": "Helper to handle indices and logical indices of NaNs.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 459,
+      "source_line_end": 476,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.null",
+      "kind": "function",
+      "signature": "null(x)",
+      "description": "Null function. Used for default in functions that can apply a user-\nsupplied function to data before returning.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 102,
+      "source_line_end": 107,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.null_default",
+      "kind": "function",
+      "signature": "null_default(x)",
+      "description": "Null function. Used for default in functions that can apply a user-\nsupplied function to data before returning.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 110,
+      "source_line_end": 119,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.parabolic",
+      "kind": "function",
+      "signature": "parabolic(f, x)",
+      "description": "Interpolation. From ageobot, from somewhere else.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 276,
+      "source_line_end": 282,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.sharey",
+      "kind": "function",
+      "signature": "sharey(axes)",
+      "description": "Shared axes limits without shared locators, ticks, etc.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 133,
+      "source_line_end": 141,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.text_colour_for_hex",
+      "kind": "function",
+      "signature": "text_colour_for_hex(hexx, percent=50, dark='#000000', light='#ffffff')",
+      "description": "Function to decide what colour to use for a given hex colour.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 590,
+      "source_line_end": 600,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.top_and_tail",
+      "kind": "function",
+      "signature": "top_and_tail(a)",
+      "description": "Remove the NaNs from the top and tail (only) of a well log.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 494,
+      "source_line_end": 508,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.add_curves_from_las",
+      "kind": "method",
+      "signature": "add_curves_from_las(self, fname, remap=None, funcs=None)",
+      "description": "Given a LAS file, add curves from it to the current well instance.\nEssentially just wraps ``add_curves_from_lasio()``.",
+      "source_file": "welly/well.py",
+      "source_line_start": 661,
+      "source_line_end": 681,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.add_curves_from_lasio",
+      "kind": "method",
+      "signature": "add_curves_from_lasio(self, las)",
+      "description": "Given a LAS file, add curves from it to the current well instance.\nEssentially just wraps ``add_curves_from_lasio()``.",
+      "source_file": "welly/well.py",
+      "source_line_start": 683,
+      "source_line_end": 695,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.add_header_item",
+      "kind": "method",
+      "signature": "add_header_item(self, item, value, unit=None, descr=None)",
+      "description": "Args:\n    item (str): The item name to add. Requires to be present in\n        `las_fields` (e.g. well, uwi, null)\n    value (str/float/int): The value of the item to add\n    unit (str): Optional. The unit of the item to add\n    descr (str): Optional. The description of the item to add",
+      "source_file": "welly/well.py",
+      "source_line_start": 1206,
+      "source_line_end": 1232,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.assign_categorical",
+      "kind": "method",
+      "signature": "assign_categorical(self, mnemonics)",
+      "description": "Assign the `category` dtype to the columns of the `curve.df` attribute.",
+      "source_file": "welly/well.py",
+      "source_line_start": 1234,
+      "source_line_end": 1246,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.count_curves",
+      "kind": "method",
+      "signature": "count_curves(self, keys=None, alias=None)",
+      "description": "Counts the number of curves in the well that will be selected with the\ngiven key list and the given alias dict. Used by Project's curve table.",
+      "source_file": "welly/well.py",
+      "source_line_start": 922,
+      "source_line_end": 930,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.coverage",
+      "kind": "method",
+      "signature": "coverage(self, keys=None, alias=None)",
+      "description": "Plot the coverage of the curves in a well.",
+      "source_file": "welly/well.py",
+      "source_line_start": 754,
+      "source_line_end": 758,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.data_as_matrix",
+      "kind": "method",
+      "signature": "data_as_matrix(self, keys=None, return_meta=None, return_basis=False, basis=None, alias=None, start=None, stop=None, step=None, window_length=None, window_step=1, window_func=None)",
+      "description": "Provide a feature matrix, given a list of data items.",
+      "source_file": "welly/well.py",
+      "source_line_start": 1091,
+      "source_line_end": 1204,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.df",
+      "kind": "method",
+      "signature": "df(self, keys=None, basis=None, uwi=False, alias=None, rename_aliased=True, use_mnemonics=False)",
+      "description": "Return current curve data as a ``pandas.DataFrame`` object.",
+      "source_file": "welly/well.py",
+      "source_line_start": 568,
+      "source_line_end": 641,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.from_datasets",
+      "kind": "method",
+      "signature": "from_datasets(cls, datasets, remap=None, funcs=None, data=None, req=None, alias=None, fname=None, index_units=None)",
+      "description": "Constructor. If you have a `datasets` object, this will create a well\nobject from it. See :func:`las.from_las()` for a description of a\n`datasets` object.",
+      "source_file": "welly/well.py",
+      "source_line_start": 331,
+      "source_line_end": 452,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.from_df",
+      "kind": "method",
+      "signature": "from_df(cls, df, units=None, req=None, uwi=None, name=None)",
+      "description": "Constructor. If you have a pd.DataFrame with the time/depth index set as\nthe `pd.DataFrame` index and the columns as the curve data, this makes\na `well` object from it. The column name is taken as the respective\ncurve mnemonic.",
+      "source_file": "welly/well.py",
+      "source_line_start": 455,
+      "source_line_end": 500,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.from_lasio",
+      "kind": "method",
+      "signature": "from_lasio(cls, las, remap=None, funcs=None, data=True, req=None, alias=None, fname=None, index=None)",
+      "description": "Constructor. If you already have the lasio object, then this makes a\nwell object from it.",
+      "source_file": "welly/well.py",
+      "source_line_start": 216,
+      "source_line_end": 256,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.get_alias",
+      "kind": "method",
+      "signature": "get_alias(self, mnemonic, alias=None)",
+      "description": "Get the alias key that this mnemonic belongs to.",
+      "source_file": "welly/well.py",
+      "source_line_start": 866,
+      "source_line_end": 877,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.get_mnemonic",
+      "kind": "method",
+      "signature": "get_mnemonic(self, mnemonic, alias=None)",
+      "description": "Instead of picking curves by name directly from the data dict, you\ncan pick them up with this method, which takes account of the alias\ndict you pass it. If you do not pass an alias dict, then you get the\ncurve you asked for, if it exists, or None. NB Wells do not have alias\ndicts, but Projects do.",
+      "source_file": "welly/well.py",
+      "source_line_start": 879,
+      "source_line_end": 900,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.get_mnemonics_from_regex",
+      "kind": "method",
+      "signature": "get_mnemonics_from_regex(self, pattern)",
+      "description": "Should probably integrate getting curves with regex, vs getting with\naliases, even though mixing them is probably confusing. For now I can't\nthink of another use case for these wildcards, so I'll just implement\nfor the curve table and we can worry about a nice solution later if we\never come back to it.",
+      "source_file": "welly/well.py",
+      "source_line_start": 854,
+      "source_line_end": 864,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.is_complete",
+      "kind": "method",
+      "signature": "is_complete(self, keys=None, alias=None)",
+      "description": "Returns False if the well does not have one or more of the keys in its\ndata dictionary. Used by ``project.data_to_matrix()``.",
+      "source_file": "welly/well.py",
+      "source_line_start": 932,
+      "source_line_end": 937,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.name",
+      "kind": "method",
+      "signature": "name(self)",
+      "description": "Property. Simply a shortcut to the well name from the header, or the\nempty string if there isn't one.",
+      "source_file": "welly/well.py",
+      "source_line_start": 154,
+      "source_line_end": 162,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.name",
+      "kind": "method",
+      "signature": "name(self, name)",
+      "description": "Set the name of the well by adding a row to the header dataframe",
+      "source_file": "welly/well.py",
+      "source_line_start": 165,
+      "source_line_end": 179,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.qc_curve_group",
+      "kind": "method",
+      "signature": "qc_curve_group(self, tests, keys=None, alias=None)",
+      "description": "Run tests on a cohort of curves. Wrapping functions from quality.py",
+      "source_file": "welly/well.py",
+      "source_line_start": 999,
+      "source_line_end": 1017,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.qc_data",
+      "kind": "method",
+      "signature": "qc_data(self, tests, keys=None, alias=None)",
+      "description": "Run a series of tests against the data and return the corresponding\nresults. Wrapping frunction from quality.py.",
+      "source_file": "welly/well.py",
+      "source_line_start": 1019,
+      "source_line_end": 1037,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.qc_table_html",
+      "kind": "method",
+      "signature": "qc_table_html(self, tests, keys=None, alias=None)",
+      "description": "Makes a nice table out of ``qc_data()`` Wrapping function from quality.py.",
+      "source_file": "welly/well.py",
+      "source_line_start": 1039,
+      "source_line_end": 1048,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.survey_basis",
+      "kind": "method",
+      "signature": "survey_basis(self, keys=None, alias=None, step=None)",
+      "description": "Look at the basis of all the curves in ``well.data`` and return a\nbasis with the minimum start, maximum depth, and minimum step.",
+      "source_file": "welly/well.py",
+      "source_line_start": 760,
+      "source_line_end": 805,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.to_datasets",
+      "kind": "method",
+      "signature": "to_datasets(self, keys=None, alias=None, basis=None, null_value=-999.25)",
+      "description": "Unpack a well to datasets (a dict with pd.DataFrames)",
+      "source_file": "welly/well.py",
+      "source_line_start": 554,
+      "source_line_end": 566,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.to_las",
+      "kind": "method",
+      "signature": "to_las(self, fname, keys=None, basis=None, null_value=-999.25, mnemonic_case='preserve', **kwargs)",
+      "description": "Writes the current well instance as a LAS file. Essentially just wraps\n``to_lasio()``, but is more convenient for most purposes.",
+      "source_file": "welly/well.py",
+      "source_line_start": 524,
+      "source_line_end": 552,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.to_lasio",
+      "kind": "method",
+      "signature": "to_lasio(self, keys=None, alias=None, basis=None, null_value=-999.25, mnemonic_case=None)",
+      "description": "Makes a lasio object from the current well.",
+      "source_file": "welly/well.py",
+      "source_line_start": 502,
+      "source_line_end": 522,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.unify_basis",
+      "kind": "method",
+      "signature": "unify_basis(self, keys=None, alias=None, basis=None, start=None, stop=None, step=None)",
+      "description": "Give every Curve in the well, or everything in the list of keys, the\nsame basis. If you don't provide a basis, welly will try to get one\nusing ``survey_basis()``.",
+      "source_file": "welly/well.py",
+      "source_line_start": 807,
+      "source_line_end": 852,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.uwi",
+      "kind": "method",
+      "signature": "uwi(self)",
+      "description": "Property. Simply a shortcut to the UWI from the header, or the\nempty string if there isn't one.",
+      "source_file": "welly/well.py",
+      "source_line_start": 126,
+      "source_line_end": 134,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.uwi",
+      "kind": "method",
+      "signature": "uwi(self, uwi)",
+      "description": "Set the uwi of the well by adding a row to the header dataframe",
+      "source_file": "welly/well.py",
+      "source_line_start": 137,
+      "source_line_end": 151,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.crs.CRS.data",
+      "kind": "method",
+      "signature": "data(self)",
+      "description": "",
+      "source_file": "welly/crs.py",
+      "source_line_start": 115,
+      "source_line_end": 116,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "41e602ee2aff58e7bb58ab7debf7be9bea0140ef",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/crs.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "welly.canstrat.write_row",
+      "kind": "function",
+      "signature": "write_row(dictionary, card, log)",
+      "description": "Processes a single row from the file.",
+      "source_file": "welly/canstrat.py",
+      "source_line_start": 202,
+      "source_line_end": 224,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "cd40ba9538ee99926a589266b0058df7756c3979",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/canstrat.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.astype",
+      "kind": "method",
+      "signature": "astype(self, dtype, **kwargs)",
+      "description": "Assign dtype to the Curve df.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 529,
+      "source_line_end": 535,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.despike",
+      "kind": "method",
+      "signature": "despike(self, window_length=33, samples=True, z=2)",
+      "description": "Despiking filter.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 663,
+      "source_line_end": 690,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.curve.Curve.quality_score",
+      "kind": "method",
+      "signature": "quality_score(self, tests, alias=None)",
+      "description": "Wrapping function from quality.py.",
+      "source_file": "welly/curve.py",
+      "source_line_start": 816,
+      "source_line_end": 837,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "1205ffb289e9fa60111b6d91437aecda2d06ed42",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/curve.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.las.datasets_to_las",
+      "kind": "function",
+      "signature": "datasets_to_las(path, datasets, **kwargs)",
+      "description": "Write datasets to a LAS file on disk.",
+      "source_file": "welly/las.py",
+      "source_line_start": 245,
+      "source_line_end": 336,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "4c05b41aafd40c0cad8ba61966b5b2c548692ccc",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/las.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location.crs_from_epsg",
+      "kind": "method",
+      "signature": "crs_from_epsg(self, epsg)",
+      "description": "Sets the CRS using an EPSG code.",
+      "source_file": "welly/location.py",
+      "source_line_start": 74,
+      "source_line_end": 85,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location.crs_from_string",
+      "kind": "method",
+      "signature": "crs_from_string(self, string)",
+      "description": "Sets the CRS using a PROJ4 string.",
+      "source_file": "welly/location.py",
+      "source_line_start": 87,
+      "source_line_end": 98,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.location.Location.plot_3d",
+      "kind": "method",
+      "signature": "plot_3d(self, ax=None, **kwargs)",
+      "description": "Make a 3D plot of the well trajectory.",
+      "source_file": "welly/location.py",
+      "source_line_start": 363,
+      "source_line_end": 380,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "31ff29e4f5ea5f44551986b31420ac84153b5cc7",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/location.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.plot.WellPlotError",
+      "kind": "class",
+      "signature": "WellPlotError",
+      "description": "Generic error class.",
+      "source_file": "welly/plot.py",
+      "source_line_start": 17,
+      "source_line_end": 21,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c31b6859f8c61be60280bf99102b90ec017a9381",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/plot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.plot.plot_2d_curve",
+      "kind": "function",
+      "signature": "plot_2d_curve(curve, ax=None, width=None, aspect=60, cmap=None, plot_curve=False, ticks=(1, 10), **kwargs)",
+      "description": "Plot a 2D curve.",
+      "source_file": "welly/plot.py",
+      "source_line_start": 338,
+      "source_line_end": 441,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c31b6859f8c61be60280bf99102b90ec017a9381",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/plot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.plot.plot_curve",
+      "kind": "function",
+      "signature": "plot_curve(curve, ax=None, legend=None, **kwargs)",
+      "description": "Plot a curve.",
+      "source_file": "welly/plot.py",
+      "source_line_start": 444,
+      "source_line_end": 510,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c31b6859f8c61be60280bf99102b90ec017a9381",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/plot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.plot.plot_depth_track_well",
+      "kind": "function",
+      "signature": "plot_depth_track_well(well, ax, md, kind='MD', tick_spacing=100)",
+      "description": "Depth track plotting for well.",
+      "source_file": "welly/plot.py",
+      "source_line_start": 116,
+      "source_line_end": 169,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c31b6859f8c61be60280bf99102b90ec017a9381",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/plot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.plot.plot_map_project",
+      "kind": "function",
+      "signature": "plot_map_project(project, fields=('x', 'y'), ax=None, label=None, width=6)",
+      "description": "Plot a map of the wells in the project.",
+      "source_file": "welly/plot.py",
+      "source_line_start": 75,
+      "source_line_end": 113,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c31b6859f8c61be60280bf99102b90ec017a9381",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/plot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.plot.plot_well",
+      "kind": "function",
+      "signature": "plot_well(well, legend=None, tracks=None, track_titles=None, alias=None, basis=None, extents='td', **kwargs)",
+      "description": "Plot multiple tracks.",
+      "source_file": "welly/plot.py",
+      "source_line_start": 172,
+      "source_line_end": 335,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c31b6859f8c61be60280bf99102b90ec017a9381",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/plot.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.curve_table_html",
+      "kind": "method",
+      "signature": "curve_table_html(self, uwis=None, keys=None, alias=None, tests=None, exclude=None, limit=0)",
+      "description": "Another version of the curve table.",
+      "source_file": "welly/project.py",
+      "source_line_start": 298,
+      "source_line_end": 415,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.get_well",
+      "kind": "method",
+      "signature": "get_well(self, uwi)",
+      "description": "Returns a Well object identified by UWI",
+      "source_file": "welly/project.py",
+      "source_line_start": 556,
+      "source_line_end": 567,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.project.Project.plot_map",
+      "kind": "method",
+      "signature": "plot_map(self, fields=('x', 'y'), ax=None, label=None, width=6)",
+      "description": "Plot a map of the wells in the project.",
+      "source_file": "welly/project.py",
+      "source_line_start": 417,
+      "source_line_end": 439,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "f9f9a41ea237ccb57bd7c8bf7af3e5d5e3186201",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/project.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.no_monotonic",
+      "kind": "function",
+      "signature": "no_monotonic(curve)",
+      "description": "no_flat on the differences of the curve",
+      "source_file": "welly/quality.py",
+      "source_line_start": 304,
+      "source_line_end": 309,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.not_empty",
+      "kind": "function",
+      "signature": "not_empty(curve)",
+      "description": "If curve.df is not empty, return True.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 261,
+      "source_line_end": 265,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.qc_curve_group_well",
+      "kind": "function",
+      "signature": "qc_curve_group_well(well, tests, keys=None, alias=None)",
+      "description": "Run tests on a cohort of curves.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 15,
+      "source_line_end": 48,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.quality.spike_locations",
+      "kind": "function",
+      "signature": "spike_locations(curve)",
+      "description": "Return the indicies of the spikes.",
+      "source_file": "welly/quality.py",
+      "source_line_start": 413,
+      "source_line_end": 417,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "3b7d680cf7ce72b1ff56c08b5b1dcc02c07d1b8d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/quality.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.synthetic.Synthetic.basis",
+      "kind": "method",
+      "signature": "basis(self)",
+      "description": "Compute basis rather than storing it.",
+      "source_file": "welly/synthetic.py",
+      "source_line_start": 51,
+      "source_line_end": 56,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c6d638df97133d92a4ca6701906fd857f2502ad6",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/synthetic.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.synthetic.Synthetic.stop",
+      "kind": "method",
+      "signature": "stop(self)",
+      "description": "Compute stop rather than storing it.",
+      "source_file": "welly/synthetic.py",
+      "source_line_start": 44,
+      "source_line_end": 48,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c6d638df97133d92a4ca6701906fd857f2502ad6",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/synthetic.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.dd2dms",
+      "kind": "function",
+      "signature": "dd2dms(dd)",
+      "description": "Decimal degrees to DMS.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 525,
+      "source_line_end": 537,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.dms2dd",
+      "kind": "function",
+      "signature": "dms2dd(dms)",
+      "description": "DMS to decimal degrees.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 511,
+      "source_line_end": 522,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.extrapolate",
+      "kind": "function",
+      "signature": "extrapolate(a)",
+      "description": "From ``bruges``",
+      "source_file": "welly/utils.py",
+      "source_line_start": 479,
+      "source_line_end": 491,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.flatten_list",
+      "kind": "function",
+      "signature": "flatten_list(L)",
+      "description": "Flattens a list. For example:",
+      "source_file": "welly/utils.py",
+      "source_line_start": 203,
+      "source_line_end": 210,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.linear",
+      "kind": "function",
+      "signature": "linear(u, v, d)",
+      "description": "Linear interpolation.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 285,
+      "source_line_end": 297,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.list_and_add",
+      "kind": "function",
+      "signature": "list_and_add(a, b)",
+      "description": "Concatenate anything into a list.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 213,
+      "source_line_end": 228,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.moving_average",
+      "kind": "function",
+      "signature": "moving_average(a, length, mode='valid')",
+      "description": "From ``bruges``",
+      "source_file": "welly/utils.py",
+      "source_line_start": 402,
+      "source_line_end": 446,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.moving_avg_conv",
+      "kind": "function",
+      "signature": "moving_avg_conv(a, length)",
+      "description": "From ``bruges``",
+      "source_file": "welly/utils.py",
+      "source_line_start": 449,
+      "source_line_end": 456,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.normalize",
+      "kind": "function",
+      "signature": "normalize(a, new_min=0.0, new_max=1.0)",
+      "description": "From ``bruges``",
+      "source_file": "welly/utils.py",
+      "source_line_start": 383,
+      "source_line_end": 399,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.ricker",
+      "kind": "function",
+      "signature": "ricker(f, length, dt)",
+      "description": "A Ricker wavelet.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 540,
+      "source_line_end": 554,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.rms",
+      "kind": "function",
+      "signature": "rms(a)",
+      "description": "From ``bruges``",
+      "source_file": "welly/utils.py",
+      "source_line_start": 369,
+      "source_line_end": 380,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.round_to_n",
+      "kind": "function",
+      "signature": "round_to_n(x, n)",
+      "description": "Round to sig figs",
+      "source_file": "welly/utils.py",
+      "source_line_start": 95,
+      "source_line_end": 99,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.skip",
+      "kind": "function",
+      "signature": "skip(x)",
+      "description": "Always returns None.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 122,
+      "source_line_end": 126,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.to_filename",
+      "kind": "function",
+      "signature": "to_filename(path)",
+      "description": "Convert string/pathlib.Path to string.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 623,
+      "source_line_end": 641,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.utils.unsharey",
+      "kind": "function",
+      "signature": "unsharey(ax)",
+      "description": "Remove sharing from an axes.",
+      "source_file": "welly/utils.py",
+      "source_line_start": 144,
+      "source_line_end": 152,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "c10c66f5c9f447cd68c384025babd88e5324fd0d",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/utils.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.get_curve",
+      "kind": "method",
+      "signature": "get_curve(self, mnemonic, alias=None)",
+      "description": "Wraps get_mnemonic.",
+      "source_file": "welly/well.py",
+      "source_line_start": 902,
+      "source_line_end": 920,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.make_synthetic",
+      "kind": "method",
+      "signature": "make_synthetic(self, srd=0, sonic_mnemonic='DT', density_mnemonic='RHOB', v_repl_seismic=2000, v_repl_log=2000, f=50, dt=0.001)",
+      "description": "Early hack. Use with extreme caution.",
+      "source_file": "welly/well.py",
+      "source_line_start": 942,
+      "source_line_end": 997,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.Well.to_canstrat",
+      "kind": "method",
+      "signature": "to_canstrat(self, key, log, lith_field, filename=None, as_text=False)",
+      "description": "Make a Canstrat DAT (aka ASCII) file.",
+      "source_file": "welly/well.py",
+      "source_line_start": 1050,
+      "source_line_end": 1089,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "welly.well.WellError",
+      "kind": "class",
+      "signature": "WellError",
+      "description": "Generic error class.",
+      "source_file": "welly/well.py",
+      "source_line_start": 41,
+      "source_line_end": 45,
+      "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+      "source_blob_sha": "7c0501ccb4c25403e8ea1d7454f8ebf7fbd0b020",
+      "source_url": "https://github.com/agilescientific/welly/blob/6ed78b533ac7a5878bf7fd353d2b27ce3981b96a/welly/well.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    }
+  ],
+  "index_schema": 2,
+  "upstream_revision": "6ed78b533ac7a5878bf7fd353d2b27ce3981b96a",
+  "indexed_at": "2026-12-10T03:23:45.738597+00:00",
+  "refresh_status": "indexed",
+  "repository_license_spdx": "Apache-2.0",
+  "license_evidence": "github_repository_metadata_not_file_level",
+  "files_scanned": 19,
+  "scan_file_limit": 60
+}

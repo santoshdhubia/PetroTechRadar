@@ -1,0 +1,303 @@
+{
+  "generated_at": "2026-12-10T03:23:39.687861+00:00",
+  "repository": "trhallam/segysak",
+  "language": "Python",
+  "function_count": 15,
+  "functions": [
+    {
+      "name": "segysak.geometry.fit_plane",
+      "kind": "function",
+      "signature": "fit_plane(x: np.array, y: np.array, z: np.array, p0=(1.0, 1.0, 1.0)) -> Callable",
+      "description": "Calculate the plane function coefficients for input data and return a partial plane function.",
+      "source_file": "segysak/geometry.py",
+      "source_line_start": 16,
+      "source_line_end": 21,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "06ce36100bba82f7204ece4f18c2c104bf656d79",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/geometry.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.geometry.get_uniform_spacing",
+      "kind": "function",
+      "signature": "get_uniform_spacing(points: np.array, extra: List[np.array]=None, bin_spacing_hint: float=10, method: str='linear') -> Tuple[np.array, Union[List[np.array], None]]",
+      "description": "Interpolate the cdp_x, cdp_y arrays uniformly while staying close to the\nrequested bin spacing",
+      "source_file": "segysak/geometry.py",
+      "source_line_start": 138,
+      "source_line_end": 184,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "06ce36100bba82f7204ece4f18c2c104bf656d79",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/geometry.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.geometry.lsq_affine_transform",
+      "kind": "function",
+      "signature": "lsq_affine_transform(x: np.array, y: np.array, zero_small_values: bool=True, estimate_error: bool=False) -> Tuple[Affine2D, Tuple[float, float]]",
+      "description": "Calculate the Affine transform from the least squared solver.",
+      "source_file": "segysak/geometry.py",
+      "source_line_start": 24,
+      "source_line_end": 66,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "06ce36100bba82f7204ece4f18c2c104bf656d79",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/geometry.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.geometry.orthogonal_point_affine_transform",
+      "kind": "function",
+      "signature": "orthogonal_point_affine_transform(x: Tuple, y: np.array, estimate_error: bool=False) -> Tuple[Affine2D, Tuple[float, float]]",
+      "description": "Calculate an affine transform using orthogonal points. This assumes an orthogonal survey. If you have a\nskewed goemetry, use [`lsq_affine_transform`][segysak.geometry.lsq_affine_transform].",
+      "source_file": "segysak/geometry.py",
+      "source_line_start": 69,
+      "source_line_end": 135,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "06ce36100bba82f7204ece4f18c2c104bf656d79",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/geometry.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.geometry.plane",
+      "kind": "function",
+      "signature": "plane(xy: Tuple[float, float], a: float, b: float, c: float) -> float",
+      "description": "Function of a plane for linear fitting using curve_fit",
+      "source_file": "segysak/geometry.py",
+      "source_line_start": 10,
+      "source_line_end": 13,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "06ce36100bba82f7204ece4f18c2c104bf656d79",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/geometry.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.progress.Progress",
+      "kind": "class",
+      "signature": "Progress",
+      "description": "Progress class tracks the shared state of all progress trackers in SEGY-SAK",
+      "source_file": "segysak/progress.py",
+      "source_line_start": 20,
+      "source_line_end": 74,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "57e7a3f8815cb8da9c36d13c720eafb0254cca0f",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/progress.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.progress.Progress.set_defaults",
+      "kind": "method",
+      "signature": "set_defaults(cls, **tqdm_kwargs: Dict[str, Any]) -> None",
+      "description": "Set the default arguments for tqdm progress reporting in SEGY-SAK.",
+      "source_file": "segysak/progress.py",
+      "source_line_start": 57,
+      "source_line_end": 74,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "57e7a3f8815cb8da9c36d13c720eafb0254cca0f",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/progress.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.seisnc.create_empty_seisnc",
+      "kind": "function",
+      "signature": "create_empty_seisnc(ncfile, dims)",
+      "description": "Creates an on disk blank seisnc (NetCDF) file.",
+      "source_file": "segysak/seisnc.py",
+      "source_line_start": 46,
+      "source_line_end": 65,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "71d4d6dfc4cd2ecb3d05d620d6a86232d5c25240",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/seisnc.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.seisnc.set_seisnc_dims",
+      "kind": "function",
+      "signature": "set_seisnc_dims(ncfile, first_sample=0, sample_rate=1, first_iline=1, iline_step=1, first_xline=1, xline_step=1, vert_domain='TWT', measurement_system=0)",
+      "description": "Args:\n    ncfile ([type]): [description]\n    first_sample (int, optional): [description]. Defaults to 0.\n    sample_rate (int, optional): [description]. Defaults to 1.\n    first_iline (int, optional): [description]. Defaults to 0.\n    iline_step (int, optional): [description]. Defaults to 1.\n    first_xline (int, optional): [description]. Defaults to 0.\n    xline_step (int, optional): [description]. Defaults to 1.\n    vert_domain (str, optional): [description]. Defaults to 'TWT'.\n    measurement",
+      "source_file": "segysak/seisnc.py",
+      "source_line_start": 68,
+      "source_line_end": 156,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "71d4d6dfc4cd2ecb3d05d620d6a86232d5c25240",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/seisnc.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.tools.check_crop",
+      "kind": "function",
+      "signature": "check_crop(crop, limits)",
+      "description": "Make sure mins and maxs or horizontal cropping box are good.",
+      "source_file": "segysak/tools.py",
+      "source_line_start": 42,
+      "source_line_end": 62,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "1124fd809bf037c32cdc164406e4dcd3b3cb8c03",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/tools.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.tools.check_zcrop",
+      "kind": "function",
+      "signature": "check_zcrop(crop, limits)",
+      "description": "Make sure mins and maxs of vertical cropping box are good.",
+      "source_file": "segysak/tools.py",
+      "source_line_start": 65,
+      "source_line_end": 76,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "1124fd809bf037c32cdc164406e4dcd3b3cb8c03",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/tools.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.tools.fix_bad_chars",
+      "kind": "function",
+      "signature": "fix_bad_chars(text, sub='#')",
+      "description": "Remove unencodeable characters. And replace them with sub.",
+      "source_file": "segysak/tools.py",
+      "source_line_start": 79,
+      "source_line_end": 95,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "1124fd809bf037c32cdc164406e4dcd3b3cb8c03",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/tools.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.tools.get_uniform_spacing",
+      "kind": "function",
+      "signature": "get_uniform_spacing(cdp_x, cdp_y, extra=None, bin_spacing_hint=10, method='linear')",
+      "description": "Interpolate the cdp_x, cdp_y arrays uniformly while staying close to the\nrequested bin spacing",
+      "source_file": "segysak/tools.py",
+      "source_line_start": 121,
+      "source_line_end": 151,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "1124fd809bf037c32cdc164406e4dcd3b3cb8c03",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/tools.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak.tools.halfsample",
+      "kind": "function",
+      "signature": "halfsample(arr)",
+      "description": "Sample an array at exactly half spacing.",
+      "source_file": "segysak/tools.py",
+      "source_line_start": 154,
+      "source_line_end": 170,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "1124fd809bf037c32cdc164406e4dcd3b3cb8c03",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/tools.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "segysak._cli.netcdf",
+      "kind": "function",
+      "signature": "netcdf(pipeline: Pipeline, ctx: click.Context, output: Union[pathlib.Path, None]) -> Pipeline",
+      "description": "Load or export a NetCDF4 file [chainable [DS -> FILE | FILE -> DS]]",
+      "source_file": "segysak/_cli.py",
+      "source_line_start": 558,
+      "source_line_end": 588,
+      "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+      "source_blob_sha": "27dd51cc4327b49317abdf36c2ce5efc762106a4",
+      "source_url": "https://github.com/trhallam/segysak/blob/798307eeaf84b63a71272ba638863c538a814f26/segysak/_cli.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation",
+        "mentioned in README",
+        "internal hint"
+      ]
+    }
+  ],
+  "index_schema": 2,
+  "upstream_revision": "798307eeaf84b63a71272ba638863c538a814f26",
+  "indexed_at": "2026-12-10T03:23:49.339502+00:00",
+  "refresh_status": "indexed",
+  "repository_license_spdx": "GPL-3.0",
+  "license_evidence": "github_repository_metadata_not_file_level",
+  "files_scanned": 22,
+  "scan_file_limit": 60
+}

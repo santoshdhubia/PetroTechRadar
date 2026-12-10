@@ -1,0 +1,169 @@
+{
+  "generated_at": "2026-12-10T03:23:39.687861+00:00",
+  "repository": "toddheitmann/PetroPy",
+  "language": "Python",
+  "function_count": 8,
+  "functions": [
+    {
+      "name": "petropy.datasets.log_data",
+      "kind": "function",
+      "signature": "log_data(source)",
+      "description": "retrieves log data for a formation",
+      "source_file": "petropy/datasets.py",
+      "source_line_start": 11,
+      "source_line_end": 54,
+      "upstream_revision": "8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b",
+      "source_blob_sha": "a8f6b7cbcd4f99ed8e03270a8973986b98d94595",
+      "source_url": "https://github.com/toddheitmann/PetroPy/blob/8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b/petropy/datasets.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "primary_public",
+      "quality_score": 7,
+      "evidence": [
+        "documentation",
+        "mentioned in README"
+      ]
+    },
+    {
+      "name": "petropy.version",
+      "kind": "function",
+      "signature": "version()",
+      "description": "",
+      "source_file": "petropy/__init__.py",
+      "source_line_start": 9,
+      "source_line_end": 10,
+      "upstream_revision": "8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b",
+      "source_blob_sha": "eef73e096ca68e309231fe34fd12e1d23c81a861",
+      "source_url": "https://github.com/toddheitmann/PetroPy/blob/8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b/petropy/__init__.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 5,
+      "evidence": [
+        "package/public export"
+      ]
+    },
+    {
+      "name": "petropy.download.create_log_inventory_table",
+      "kind": "function",
+      "signature": "create_log_inventory_table(save_dir, folder_copy=None)",
+      "description": "Scans all folders and subfolders (recursive scan) for las files,\nand opens them as a :class:`petropy.Log` object. Extracts header\ndata and curve names. Returns DataFrame of data after saving to a\ncsv file in the save_dir folder.",
+      "source_file": "petropy/download.py",
+      "source_line_start": 212,
+      "source_line_end": 295,
+      "upstream_revision": "8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b",
+      "source_blob_sha": "8a5bf63a204e2b9b1eed15af5bcbc4ccf6dc0ba3",
+      "source_url": "https://github.com/toddheitmann/PetroPy/blob/8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b/petropy/download.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "petropy.download.kgs_download",
+      "kind": "function",
+      "signature": "kgs_download(save_dir=None)",
+      "description": "Downloads las files from Kansas Geologic Society",
+      "source_file": "petropy/download.py",
+      "source_line_start": 135,
+      "source_line_end": 210,
+      "upstream_revision": "8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b",
+      "source_blob_sha": "8a5bf63a204e2b9b1eed15af5bcbc4ccf6dc0ba3",
+      "source_url": "https://github.com/toddheitmann/PetroPy/blob/8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b/petropy/download.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "petropy.download.ul_lands_download",
+      "kind": "function",
+      "signature": "ul_lands_download(save_dir=None)",
+      "description": "Downloads las files from University Lands Texas",
+      "source_file": "petropy/download.py",
+      "source_line_start": 28,
+      "source_line_end": 132,
+      "upstream_revision": "8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b",
+      "source_blob_sha": "8a5bf63a204e2b9b1eed15af5bcbc4ccf6dc0ba3",
+      "source_url": "https://github.com/toddheitmann/PetroPy/blob/8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b/petropy/download.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "petropy.electrofacies.electrofacies",
+      "kind": "function",
+      "signature": "electrofacies(logs, formations, curves, n_clusters, log_scale=[], n_components=0.85, curve_name='FACIES')",
+      "description": "Electrofacies function to group intervals by rock type. Also\nreferred to as heterogenous rock analysis.",
+      "source_file": "petropy/electrofacies.py",
+      "source_line_start": 13,
+      "source_line_end": 182,
+      "upstream_revision": "8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b",
+      "source_blob_sha": "3945966a6c99f939579c4aa6a9ece095b5fcb9a5",
+      "source_url": "https://github.com/toddheitmann/PetroPy/blob/8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b/petropy/electrofacies.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "petropy.graphs.LogViewer.show",
+      "kind": "method",
+      "signature": "show(self)",
+      "description": "Calls matplotlib.pyplot.show() to display log viewer. It\nincludes options in the toolbar to graphically edit\ncurve data, and stores these changes within the LogViewer\nobject. After editing is finished, access the updated\n:class:`petropy.Log` data with the .log property.",
+      "source_file": "petropy/graphs.py",
+      "source_line_start": 785,
+      "source_line_end": 841,
+      "upstream_revision": "8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b",
+      "source_blob_sha": "7bf52c7646ae1f4722af4d342bc95dd077886dbb",
+      "source_url": "https://github.com/toddheitmann/PetroPy/blob/8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b/petropy/graphs.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 4,
+      "evidence": [
+        "documentation"
+      ]
+    },
+    {
+      "name": "petropy.graphs.LogViewer",
+      "kind": "class",
+      "signature": "LogViewer",
+      "description": "LogViewer",
+      "source_file": "petropy/graphs.py",
+      "source_line_start": 23,
+      "source_line_end": 936,
+      "upstream_revision": "8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b",
+      "source_blob_sha": "7bf52c7646ae1f4722af4d342bc95dd077886dbb",
+      "source_url": "https://github.com/toddheitmann/PetroPy/blob/8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b/petropy/graphs.py",
+      "extraction_method": "python_ast",
+      "execution_verified": false,
+      "api_level": "documented_public",
+      "quality_score": 3,
+      "evidence": [
+        "documentation"
+      ]
+    }
+  ],
+  "index_schema": 2,
+  "upstream_revision": "8d50f94f4aaa14dc11532cb4bdd40e8bf5eb280b",
+  "indexed_at": "2026-12-10T03:23:58.869622+00:00",
+  "refresh_status": "indexed",
+  "repository_license_spdx": "MIT",
+  "license_evidence": "github_repository_metadata_not_file_level",
+  "files_scanned": 10,
+  "scan_file_limit": 60
+}

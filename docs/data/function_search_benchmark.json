@@ -1,6 +1,6 @@
 {
   "summary": {
-    "generated_from": "2026-12-10T03:22:07.688620+00:00",
+    "generated_from": "2026-12-10T03:23:39.687861+00:00",
     "ranking": "task-aware-v2",
     "queries": 25,
     "repository_top5_accuracy": 0.8,
@@ -201,6 +201,15 @@
           "api_level": "primary_public"
         },
         {
+          "score": 28.6,
+          "repository": "trhallam/segysak",
+          "name": "segysak.seisnc.create_empty_seisnc",
+          "signature": "create_empty_seisnc(ncfile, dims)",
+          "description": "Creates an on disk blank seisnc (NetCDF) file.",
+          "source_file": "segysak/seisnc.py",
+          "api_level": "documented_public"
+        },
+        {
           "score": 28.4,
           "repository": "equinor/segyio",
           "name": "segyio.trace.FileFieldAccessor",
@@ -217,15 +226,6 @@
           "description": "Access the trace header layouts for this SEG-Y file.",
           "source_file": "python/segyio/segy.py",
           "api_level": "primary_public"
-        },
-        {
-          "score": 27.8,
-          "repository": "equinor/segyio",
-          "name": "segyio.tools.from_array",
-          "signature": "from_array(filename, data, iline=189, xline=193, format=SegySampleFormat.IBM_FLOAT_4_BYTE, dt=4000, delrt=0)",
-          "description": "Create a new SEGY file from an n-dimentional array. Create a structured\nSEGY file with defaulted headers from a 2-, 3- or 4-dimensional array.\nilines, xlines, offsets and samples are inferred from the size of the\narray. Please refer to the documentation for functions from_array2D,\nfrom_array3D and from_array4D to see how the arrays are interpreted.",
-          "source_file": "python/segyio/tools.py",
-          "api_level": "documented_public"
         }
       ]
     },
@@ -234,52 +234,52 @@
       "expected_repositories": [
         "trhallam/segysak"
       ],
-      "repository_top5_hit": false,
-      "useful_function_top5_hit": false,
+      "repository_top5_hit": true,
+      "useful_function_top5_hit": true,
       "results": [
         {
-          "score": 27.0,
-          "repository": "equinor/segyio",
-          "name": "segyio.field.Field.reload",
-          "signature": "reload(self)",
-          "description": "This object will read header when it is constructed, which means it\nmight be out-of-date if the file is updated through some other handle.",
-          "source_file": "python/segyio/field.py",
+          "score": 33.0,
+          "repository": "trhallam/segysak",
+          "name": "segysak.geometry.orthogonal_point_affine_transform",
+          "signature": "orthogonal_point_affine_transform(x: Tuple, y: np.array, estimate_error: bool=False) -> Tuple[Affine2D, Tuple[float, float]]",
+          "description": "Calculate an affine transform using orthogonal points. This assumes an orthogonal survey. If you have a\nskewed goemetry, use [`lsq_affine_transform`][segysak.geometry.lsq_affine_transform].",
+          "source_file": "segysak/geometry.py",
           "api_level": "documented_public"
         },
         {
-          "score": 26.3,
-          "repository": "equinor/segyio",
-          "name": "segyio.segy.SegyFile",
-          "signature": "SegyFile",
-          "description": "This class is not meant to be instantiated directly, but rather obtained\nfrom ``segyio.open`` or ``segyio.create``.",
-          "source_file": "python/segyio/segy.py",
-          "api_level": "primary_public"
-        },
-        {
-          "score": 25.2,
-          "repository": "equinor/segyio",
-          "name": "segyio.tools.from_array",
-          "signature": "from_array(filename, data, iline=189, xline=193, format=SegySampleFormat.IBM_FLOAT_4_BYTE, dt=4000, delrt=0)",
-          "description": "Create a new SEGY file from an n-dimentional array. Create a structured\nSEGY file with defaulted headers from a 2-, 3- or 4-dimensional array.\nilines, xlines, offsets and samples are inferred from the size of the\narray. Please refer to the documentation for functions from_array2D,\nfrom_array3D and from_array4D to see how the arrays are interpreted.",
-          "source_file": "python/segyio/tools.py",
+          "score": 33.0,
+          "repository": "trhallam/segysak",
+          "name": "segysak.progress.Progress",
+          "signature": "Progress",
+          "description": "Progress class tracks the shared state of all progress trackers in SEGY-SAK",
+          "source_file": "segysak/progress.py",
           "api_level": "documented_public"
         },
         {
-          "score": 25.2,
-          "repository": "equinor/segyio",
-          "name": "segyio.tools.from_array2D",
-          "signature": "from_array2D(filename, data, iline=189, xline=193, format=SegySampleFormat.IBM_FLOAT_4_BYTE, dt=4000, delrt=0)",
-          "description": "Create a new SEGY file from a 2D array\nCreate an structured SEGY file with defaulted headers from a 2-dimensional\narray. The file is inline-sorted and structured as a slice, i.e. it has one\niline and the xlinecount equals the tracecount. The tracecount and\nsamplecount are inferred from the size of the array. Structure-defining\nfields in the binary header and in the traceheaders are set accordingly.\nSuch fields include, but are not limited to iline, xline and offset. The\nfile also contains a defa",
-          "source_file": "python/segyio/tools.py",
+          "score": 33.0,
+          "repository": "trhallam/segysak",
+          "name": "segysak.progress.Progress.set_defaults",
+          "signature": "set_defaults(cls, **tqdm_kwargs: Dict[str, Any]) -> None",
+          "description": "Set the default arguments for tqdm progress reporting in SEGY-SAK.",
+          "source_file": "segysak/progress.py",
           "api_level": "documented_public"
         },
         {
-          "score": 25.2,
-          "repository": "equinor/segyio",
-          "name": "segyio.tools.from_array3D",
-          "signature": "from_array3D(filename, data, iline=189, xline=193, format=SegySampleFormat.IBM_FLOAT_4_BYTE, dt=4000, delrt=0)",
-          "description": "Create a new SEGY file from a 3D array\nCreate an structured SEGY file with defaulted headers from a 3-dimensional\narray. The file is inline-sorted. ilines, xlines and samples are inferred\nfrom the array. Structure-defining fields in the binary header and\nin the traceheaders are set accordingly. Such fields include, but are not\nlimited to iline, xline and offset. The file also contains a defaulted\ntextual header.",
-          "source_file": "python/segyio/tools.py",
+          "score": 32.9,
+          "repository": "trhallam/segysak",
+          "name": "segysak._cli.netcdf",
+          "signature": "netcdf(pipeline: Pipeline, ctx: click.Context, output: Union[pathlib.Path, None]) -> Pipeline",
+          "description": "Load or export a NetCDF4 file [chainable [DS -> FILE | FILE -> DS]]",
+          "source_file": "segysak/_cli.py",
+          "api_level": "documented_public"
+        },
+        {
+          "score": 30.3,
+          "repository": "trhallam/segysak",
+          "name": "segysak.geometry.fit_plane",
+          "signature": "fit_plane(x: np.array, y: np.array, z: np.array, p0=(1.0, 1.0, 1.0)) -> Callable",
+          "description": "Calculate the plane function coefficients for input data and return a partial plane function.",
+          "source_file": "segysak/geometry.py",
           "api_level": "documented_public"
         }
       ]
@@ -470,6 +470,15 @@
           "api_level": "primary_public"
         },
         {
+          "score": 9.1,
+          "repository": "agilescientific/bruges",
+          "name": "bruges.filters.wavelets.ormsby",
+          "signature": "ormsby(duration, dt, f, t=None, return_t=True, sym=True)",
+          "description": "The Ormsby wavelet requires four frequencies which together define a\ntrapezoid shape in the spectrum. The Ormsby wavelet has several sidelobes,\nunlike Ricker wavelets.",
+          "source_file": "bruges/filters/wavelets.py",
+          "api_level": "primary_public"
+        },
+        {
           "score": 8.8,
           "repository": "Loop3D/LoopStructural",
           "name": "LoopStructural.modelling.features.fold._svariogram.SVariogram.find_wavelengths",
@@ -488,21 +497,12 @@
           "api_level": "documented_public"
         },
         {
-          "score": 6.1,
-          "repository": "simpeg/simpeg",
-          "name": "simpeg.electromagnetics.natural_source.sources.Planewave",
-          "signature": "Planewave",
-          "description": "Source class for the 1D and pseudo-3D problems.",
-          "source_file": "simpeg/electromagnetics/natural_source/sources.py",
-          "api_level": "documented_public"
-        },
-        {
-          "score": 4.9,
-          "repository": "simpeg/simpeg",
-          "name": "simpeg.electromagnetics.natural_source.sources.PlanewaveXYPrimary.s_eDeriv",
-          "signature": "s_eDeriv(self, simulation, v, adjoint=False)",
-          "description": "Derivative of electric source term with respect to model",
-          "source_file": "simpeg/electromagnetics/natural_source/sources.py",
+          "score": 8.8,
+          "repository": "agilescientific/bruges",
+          "name": "bruges.reflection.reflection.acoustic_reflectivity",
+          "signature": "acoustic_reflectivity(vp=None, rho=None, axis=0, mode='same')",
+          "description": "The acoustic reflectivity, given Vp and RHOB logs. You can also pass\neither `vp` or `rho` and get velocity or density reflectivity; if you only\nhave an impedance log or dataset, pass it as `vp`.",
+          "source_file": "bruges/reflection/reflection.py",
           "api_level": "documented_public"
         }
       ]
@@ -526,6 +526,24 @@
           "api_level": "primary_public"
         },
         {
+          "score": 9.2,
+          "repository": "agilescientific/bruges",
+          "name": "bruges.rockphysics.elastic.elastic_impedance",
+          "signature": "elastic_impedance(vp, vs, rho, theta1, k=None, normalize=False, constants=None, use_sin=False, rho_term=False)",
+          "description": "Returns the elastic impedance as defined by Connolly, 1999; we are using\nthe formulation reported in Whitcombe et al. (2001). Inputs should be\nshape m x 1, angles should be n x 1. The result will be m x n.",
+          "source_file": "bruges/rockphysics/elastic.py",
+          "api_level": "documented_public"
+        },
+        {
+          "score": 9.1,
+          "repository": "agilescientific/bruges",
+          "name": "bruges.filters.wavelets.ormsby",
+          "signature": "ormsby(duration, dt, f, t=None, return_t=True, sym=True)",
+          "description": "The Ormsby wavelet requires four frequencies which together define a\ntrapezoid shape in the spectrum. The Ormsby wavelet has several sidelobes,\nunlike Ricker wavelets.",
+          "source_file": "bruges/filters/wavelets.py",
+          "api_level": "primary_public"
+        },
+        {
           "score": 8.8,
           "repository": "Loop3D/LoopStructural",
           "name": "LoopStructural.modelling.features.fold._svariogram.SVariogram.find_wavelengths",
@@ -542,24 +560,6 @@
           "description": "NSEM planewave source for both polarizations (x and y)\nestimated from a single 1D primary models.",
           "source_file": "simpeg/electromagnetics/natural_source/sources.py",
           "api_level": "documented_public"
-        },
-        {
-          "score": 7.2,
-          "repository": "OpendTect/OpendTect",
-          "name": "ElasticLayer",
-          "signature": "ElasticLayer(float thkness,float pvel,float svel,float den)",
-          "description": "",
-          "source_file": "include/Algo/ailayer.h",
-          "api_level": "primary_public"
-        },
-        {
-          "score": 7.2,
-          "repository": "OpendTect/OpendTect",
-          "name": "ElasticLayer",
-          "signature": "ElasticLayer(float thkness,float ai,float si, float den,bool needcompthkness)",
-          "description": "",
-          "source_file": "include/Algo/ailayer.h",
-          "api_level": "primary_public"
         }
       ]
     },
@@ -666,13 +666,13 @@
           "api_level": "primary_public"
         },
         {
-          "score": 8.8,
-          "repository": "Loop3D/LoopStructural",
-          "name": "LoopStructural.interpolators._api.LoopInterpolator.evaluate_gradient",
-          "signature": "evaluate_gradient(self, locations)",
-          "description": "Evaluate the gradient of the interpolator at locations",
-          "source_file": "LoopStructural/interpolators/_api.py",
-          "api_level": "documented_public"
+          "score": 9.1,
+          "repository": "agilescientific/bruges",
+          "name": "bruges.filters.wavelets.ormsby",
+          "signature": "ormsby(duration, dt, f, t=None, return_t=True, sym=True)",
+          "description": "The Ormsby wavelet requires four frequencies which together define a\ntrapezoid shape in the spectrum. The Ormsby wavelet has several sidelobes,\nunlike Ricker wavelets.",
+          "source_file": "bruges/filters/wavelets.py",
+          "api_level": "primary_public"
         }
       ]
     },
@@ -860,6 +860,24 @@
           "api_level": "documented_public"
         },
         {
+          "score": 22.9,
+          "repository": "JintaoLee-Roger/cigvis",
+          "name": "cigvis.vispyplot.Plot3DView",
+          "signature": "Plot3DView",
+          "description": "Options that control the 3D view/canvas created by ``plot3D``.",
+          "source_file": "cigvis/vispyplot.py",
+          "api_level": "primary_public"
+        },
+        {
+          "score": 20.3,
+          "repository": "JintaoLee-Roger/cigvis",
+          "name": "cigvis.mpl2dplot.flattened_view",
+          "signature": "flattened_view(volume, axis_scales=[1, 1, 1])",
+          "description": "Plot a flattened view of the volume",
+          "source_file": "cigvis/mpl2dplot.py",
+          "api_level": "documented_public"
+        },
+        {
           "score": 18.6,
           "repository": "OPM/ResInsight",
           "name": "EclipseFileType",
@@ -875,24 +893,6 @@
           "signature": "MultiPlotAxisVisibility",
           "description": "",
           "source_file": "ApplicationLibCode/Application/RiaPlotDefines.h",
-          "api_level": "documented_public"
-        },
-        {
-          "score": 18.6,
-          "repository": "OPM/ResInsight",
-          "name": "PlotAxis",
-          "signature": "PlotAxis",
-          "description": "",
-          "source_file": "ApplicationLibCode/Application/RiaPlotDefines.h",
-          "api_level": "documented_public"
-        },
-        {
-          "score": 18.6,
-          "repository": "OPM/ResInsight",
-          "name": "PorosityModelType",
-          "signature": "PorosityModelType",
-          "description": "",
-          "source_file": "ApplicationLibCode/Application/RiaPorosityModel.h",
           "api_level": "documented_public"
         }
       ]
@@ -925,6 +925,15 @@
           "api_level": "documented_public"
         },
         {
+          "score": 16.4,
+          "repository": "JintaoLee-Roger/cigvis",
+          "name": "cigvis.meshs.surfaces.points2quad",
+          "signature": "points2quad(p, r=None, size=None)",
+          "description": "Convert points to separate x-y aligned quad meshes.",
+          "source_file": "cigvis/meshs/surfaces.py",
+          "api_level": "documented_public"
+        },
+        {
           "score": 16.2,
           "repository": "equinor/xtgeo",
           "name": "xtgeo.grid3d._gridprop_export.to_file",
@@ -941,15 +950,6 @@
           "description": "write the grdeclgrid to a file.\n:param filename: path to file to write.\n:param fileformat: Either \"grdecl\" or \"bgrdecl\" to\n    indicate binary or ascii format.\n:param rle: Boolean flag indicating whether to use Run-Length Encoding (RLE)\n            compression when writing the file (only for grdecl).",
           "source_file": "src/xtgeo/grid3d/_grdecl_grid.py",
           "api_level": "primary_public"
-        },
-        {
-          "score": 15.1,
-          "repository": "equinor/xtgeo",
-          "name": "xtgeo.grid3d._roff_grid.RoffGrid.to_file",
-          "signature": "to_file(self, filelike, roff_format=roffio.Format.BINARY)",
-          "description": "Writes the RoffGrid to a roff file\nArgs:\n    filelike (str or byte stream): The file to write to.",
-          "source_file": "src/xtgeo/grid3d/_roff_grid.py",
-          "api_level": "primary_public"
         }
       ]
     },
@@ -958,53 +958,53 @@
       "expected_repositories": [
         "equinor/xtgeo"
       ],
-      "repository_top5_hit": true,
-      "useful_function_top5_hit": true,
+      "repository_top5_hit": false,
+      "useful_function_top5_hit": false,
       "results": [
         {
-          "score": 17.5,
-          "repository": "equinor/webviz-subsurface",
-          "name": "webviz_subsurface._models.well_set_model.WellSetModel",
-          "signature": "WellSetModel",
-          "description": "Class to load and store Xtgeo Wells",
-          "source_file": "webviz_subsurface/_models/well_set_model.py",
+          "score": 21.6,
+          "repository": "agilescientific/welly",
+          "name": "welly.project.Project.filter_wells_by_data",
+          "signature": "filter_wells_by_data(self, keys, alias=None, func='all')",
+          "description": "Returns a new Project with only the wells which have the named data.",
+          "source_file": "welly/project.py",
           "api_level": "documented_public"
         },
         {
-          "score": 16.2,
-          "repository": "equinor/xtgeo",
-          "name": "compute_well_cell_intersections",
-          "signature": "compute_well_cell_intersections(const Grid &grid, const py::array_t<double> &xv, const py::array_t<double> &yv, const py::array_t<double> &zv, const py::array_t<double> &mdv, const double sampling_step, const int refine_iters, const bool active_only, const geometry::PointInHexahedronMethod method)",
-          "description": "",
-          "source_file": "src/lib/include/xtgeo/grid3d.hpp",
-          "api_level": "primary_public"
+          "score": 21.6,
+          "repository": "agilescientific/welly",
+          "name": "welly.project.Project.find_wells_with_curve",
+          "signature": "find_wells_with_curve(self, mnemonic, alias=None)",
+          "description": "Returns a new Project with only the wells which have the named curve.",
+          "source_file": "welly/project.py",
+          "api_level": "documented_public"
         },
         {
-          "score": 16.2,
-          "repository": "equinor/xtgeo",
-          "name": "grd3d_well_ijk",
-          "signature": "grd3d_well_ijk(int nx, int ny, int nz, double *swig_np_dbl_in_v1, // *coordsv long n_swig_np_dbl_in_v1, // ncoordin double *swig_np_dbl_in_v2, // *p_zcoord_v long n_swig_np_dbl_in_v2, // nzcornin int *swig_np_int_in_v1, // *actnumsv long n_swig_np_int_in_v1, // nactin double *swig_np_dbl_in_v3, // *p_zcoord_onelay_v long n_swig_np_dbl_in_v3, // nzcornonein int *swig_np_int_in_v2, // *p_actnum_onelay_v long n_swig_np_int_in_v2, // nactonein int nval, double *p_utme_v, double *p_utmn_v, double *p_tvds_v, int *ivector, int *jvector, int *kvector, int iflag)",
-          "description": "",
-          "source_file": "src/lib/include/xtgeo/xtgeo.h",
-          "api_level": "primary_public"
+          "score": 21.6,
+          "repository": "agilescientific/welly",
+          "name": "welly.project.Project.find_wells_without_curve",
+          "signature": "find_wells_without_curve(self, mnemonic, alias=None)",
+          "description": "Returns a new Project with only the wells which DO NOT have the named curve.",
+          "source_file": "welly/project.py",
+          "api_level": "documented_public"
         },
         {
-          "score": 16.2,
-          "repository": "equinor/xtgeo",
-          "name": "well_geometrics",
-          "signature": "well_geometrics(int np, double *xv, double *yv, double *zv, double *md, double *incl, double *az, int option)",
-          "description": "",
-          "source_file": "src/lib/include/xtgeo/xtgeo.h",
-          "api_level": "primary_public"
+          "score": 21.6,
+          "repository": "agilescientific/welly",
+          "name": "welly.project.Project.get_wells",
+          "signature": "get_wells(self, uwis=None)",
+          "description": "Returns a new Project with only the wells named by UWI.",
+          "source_file": "welly/project.py",
+          "api_level": "documented_public"
         },
         {
-          "score": 16.2,
-          "repository": "equinor/xtgeo",
-          "name": "well_mask_shoulder",
-          "signature": "well_mask_shoulder(double *swig_np_dbl_inplaceflat_v1, // lvec long n_swig_np_dbl_inplaceflat_v1, // nvec int *swig_np_int_inplaceflat_v1, // inlog long n_swig_np_int_inplaceflat_v1, // ninlog int *swig_np_int_inplaceflat_v2, // mask long n_swig_np_int_inplaceflat_v2, // nmask double distance)",
-          "description": "",
-          "source_file": "src/lib/include/xtgeo/xtgeo.h",
-          "api_level": "primary_public"
+          "score": 21.6,
+          "repository": "agilescientific/welly",
+          "name": "welly.project.Project.merge_wells",
+          "signature": "merge_wells(self, right, keys=None)",
+          "description": "Returns a new Project object containing wells from self where\ncurves from the wells on the right have been added. Matching between\nwells in self and right is based on uwi match and ony wells in self\nare considered.",
+          "source_file": "welly/project.py",
+          "api_level": "documented_public"
         }
       ]
     },
@@ -1053,13 +1053,13 @@
           "api_level": "primary_public"
         },
         {
-          "score": 17.6,
-          "repository": "equinor/webviz-subsurface",
-          "name": "webviz_subsurface._models.surface_set_model.SurfaceSetModel",
-          "signature": "SurfaceSetModel",
-          "description": "Class to load and calculate statistical surfaces from an FMU Ensemble",
-          "source_file": "webviz_subsurface/_models/surface_set_model.py",
-          "api_level": "documented_public"
+          "score": 18.3,
+          "repository": "JintaoLee-Roger/cigvis",
+          "name": "cigvis.vispyplot.create_surfaces",
+          "signature": "create_surfaces(surfs: List[np.ndarray], volume: np.ndarray=None, value_type: str='depth', clim: List=None, cmap: str='jet', shape: Union[Tuple, List]=None, interp: bool=False, quad: bool=False, quad_size: Union[float, Tuple, List]=1.0, step1: int=1, step2: int=1, shading: str='smooth', dyn_light: bool=True, **kwargs) -> List",
+          "description": "create a surfaces node",
+          "source_file": "cigvis/vispyplot.py",
+          "api_level": "primary_public"
         }
       ]
     },
@@ -1241,6 +1241,15 @@
       "useful_function_top5_hit": true,
       "results": [
         {
+          "score": 11.5,
+          "repository": "JintaoLee-Roger/cigvis",
+          "name": "cigvis.tools.extract_arbitrary_line_by_view",
+          "signature": "extract_arbitrary_line_by_view(data: np.ndarray, bmap: str='data', draw_arb: bool=True, *, line: bool=True, idx: int=50, cline='#F3AA3C')",
+          "description": "extract arbitrary line from seismic data by clicking",
+          "source_file": "cigvis/tools.py",
+          "api_level": "documented_public"
+        },
+        {
           "score": 10.3,
           "repository": "equinor/segyio",
           "name": "segyio.gather.Gather",
@@ -1274,15 +1283,6 @@
           "signature": "getSeismicDBList(reload=False, args={})",
           "description": "Gets information on available seismics from database for a survey",
           "source_file": "odpy/seisman.py",
-          "api_level": "documented_public"
-        },
-        {
-          "score": 8.8,
-          "repository": "equinor/ert",
-          "name": "ert.config.observation_quality_control.qc_seismic_observations",
-          "signature": "qc_seismic_observations(observations, shape_registry)",
-          "description": "Perform quality control checks on seismic observations.",
-          "source_file": "src/ert/config/observation_quality_control.py",
           "api_level": "documented_public"
         }
       ]
@@ -1323,6 +1323,15 @@
           "api_level": "documented_public"
         },
         {
+          "score": 10.5,
+          "repository": "JintaoLee-Roger/cigvis",
+          "name": "cigvis.sliceviewer.create_slice",
+          "signature": "create_slice(volume: np.ndarray, display_axes: Optional[Sequence[int]]=None, indices: Optional[Union[Dict[int, int], Sequence[int]]]=None, cmap: str='gray', clim: Optional[List]=None, aspect: Union[str, float]=1.0, interpolation: Optional[Union[str, bool]]='nearest', render_mode: str='rgba', axis_labels: Optional[Sequence[str]]=None) -> List[SliceNode]",
+          "description": "Create a 2D slice node from a 2D/3D/4D array.",
+          "source_file": "cigvis/sliceviewer/__init__.py",
+          "api_level": "primary_public"
+        },
+        {
           "score": 10.3,
           "repository": "equinor/segyio",
           "name": "segyio.depth.Depth",
@@ -1330,15 +1339,6 @@
           "description": "The Depth implements the array interface, where every array element, the\ndepth, is a numpy.ndarray of a horizontal cut of the volume. As all arrays\nit can be random accessed, iterated over, and read strided. Please note\nthat SEG-Y data is laid out trace-by-trace on disk, so accessing horizontal\ncuts (fixed z-coordinates in a cartesian grid) is *very* inefficient.",
           "source_file": "python/segyio/depth.py",
           "api_level": "primary_public"
-        },
-        {
-          "score": 8.8,
-          "repository": "OpendTect/odpy",
-          "name": "odpy.seisman.getSeismicDBList",
-          "signature": "getSeismicDBList(reload=False, args={})",
-          "description": "Gets information on available seismics from database for a survey",
-          "source_file": "odpy/seisman.py",
-          "api_level": "documented_public"
         }
       ]
     },
