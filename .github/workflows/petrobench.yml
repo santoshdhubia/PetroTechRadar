@@ -43,6 +43,9 @@ jobs:
           PETROBENCH_TEST_IMAGE: petrobench:ci
           PYTHONDONTWRITEBYTECODE: '1'
         run: python -m unittest discover -s petrobench -p 'test_*.py' -v
+      - name: Read-only live MCP smoke pilot
+        if: github.event_name == 'pull_request'
+        run: python petrobench/live_smoke.py
       - name: Execute both baseline fixture splits
         run: PYTHONDONTWRITEBYTECODE=1 python petrobench/publish_baseline.py --report "${{ runner.temp }}/petrobench_results.json"
       - name: Upload reference evidence
