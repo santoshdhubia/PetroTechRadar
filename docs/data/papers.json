@@ -13,20 +13,20 @@
       "code_health": "Very High",
       "technical_relevance": "98",
       "venue_score": "90",
-      "citations": "715",
-      "citations_per_year": "71.5",
+      "citations": "718",
+      "citations_per_year": "71.8",
       "openalex_id": "https://openalex.org/W2742540029",
-      "repo_stars": "527",
+      "repo_stars": "531",
       "repo_forks": "171",
       "repo_last_push": "2026-12-19T23:13:07Z",
       "repo_license": "NOASSERTION",
       "citation_score": "95.1",
-      "citation_velocity_score": "93.0",
-      "github_score": "94.3",
+      "citation_velocity_score": "93.1",
+      "github_score": "94.0",
       "reproducibility_score": "100",
       "papers_with_code_score": "96.6",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "ObsPy: A Python Toolbox for Seismology",
@@ -41,20 +41,20 @@
       "code_health": "Very High",
       "technical_relevance": "87",
       "venue_score": "90",
-      "citations": "2106",
-      "citations_per_year": "123.88",
+      "citations": "2118",
+      "citations_per_year": "124.59",
       "openalex_id": "https://openalex.org/W2112393517",
-      "repo_stars": "1352",
-      "repo_forks": "594",
+      "repo_stars": "1355",
+      "repo_forks": "601",
       "repo_last_push": "2026-12-14T21:21:43Z",
       "repo_license": "NOASSERTION",
       "citation_score": "100",
       "citation_velocity_score": "100",
-      "github_score": "99.7",
+      "github_score": "99.4",
       "reproducibility_score": "100",
-      "papers_with_code_score": "96.4",
+      "papers_with_code_score": "96.3",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "SimPEG: An open source framework for simulation and gradient based parameter estimation in geophysical applications",
@@ -69,20 +69,20 @@
       "code_health": "Very High",
       "technical_relevance": "98",
       "venue_score": "90",
-      "citations": "559",
-      "citations_per_year": "46.58",
+      "citations": "562",
+      "citations_per_year": "46.83",
       "openalex_id": "https://openalex.org/W1790833911",
-      "repo_stars": "707",
-      "repo_forks": "307",
+      "repo_stars": "709",
+      "repo_forks": "308",
       "repo_last_push": "2026-12-08T20:27:02Z",
       "repo_license": "MIT",
-      "citation_score": "91.5",
-      "citation_velocity_score": "83.9",
-      "github_score": "97.8",
+      "citation_score": "91.6",
+      "citation_velocity_score": "84.0",
+      "github_score": "97.5",
       "reproducibility_score": "100",
       "papers_with_code_score": "95.5",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "SeisBench \u2014 A Toolbox for Machine Learning in Seismology",
@@ -97,20 +97,20 @@
       "code_health": "Very High",
       "technical_relevance": "91",
       "venue_score": "90",
-      "citations": "325",
-      "citations_per_year": "65.0",
+      "citations": "333",
+      "citations_per_year": "66.6",
       "openalex_id": "https://openalex.org/W4220904918",
-      "repo_stars": "434",
-      "repo_forks": "121",
-      "repo_last_push": "2026-12-17T08:55:12Z",
+      "repo_stars": "436",
+      "repo_forks": "127",
+      "repo_last_push": "2026-12-22T15:23:12Z",
       "repo_license": "GPL-3.0",
-      "citation_score": "83.7",
-      "citation_velocity_score": "91.0",
-      "github_score": "91.6",
+      "citation_score": "84.0",
+      "citation_velocity_score": "91.5",
+      "github_score": "91.7",
       "reproducibility_score": "100",
-      "papers_with_code_score": "93.0",
+      "papers_with_code_score": "93.1",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "A framework for simulation and inversion in electromagnetics",
@@ -128,17 +128,17 @@
       "citations": "203",
       "citations_per_year": "20.3",
       "openalex_id": "https://openalex.org/W2529422904",
-      "repo_stars": "707",
-      "repo_forks": "307",
+      "repo_stars": "709",
+      "repo_forks": "308",
       "repo_last_push": "2026-12-08T20:27:02Z",
       "repo_license": "MIT",
       "citation_score": "76.9",
       "citation_velocity_score": "66.4",
-      "github_score": "97.8",
+      "github_score": "97.5",
       "reproducibility_score": "100",
-      "papers_with_code_score": "91.2",
+      "papers_with_code_score": "91.1",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "PyLops\u2014A linear-operator Python library for scalable algebra and optimization",
@@ -153,20 +153,20 @@
       "code_health": "Very High",
       "technical_relevance": "94",
       "venue_score": "86",
-      "citations": "155",
-      "citations_per_year": "22.14",
+      "citations": "156",
+      "citations_per_year": "22.29",
       "openalex_id": "https://openalex.org/W2994167575",
       "repo_stars": "546",
-      "repo_forks": "141",
-      "repo_last_push": "2026-12-19T22:33:27Z",
+      "repo_forks": "145",
+      "repo_last_push": "2026-12-23T13:13:17Z",
       "repo_license": "LGPL-3.0",
-      "citation_score": "73.0",
-      "citation_velocity_score": "68.2",
+      "citation_score": "73.1",
+      "citation_velocity_score": "68.4",
       "github_score": "93.7",
       "reproducibility_score": "100",
-      "papers_with_code_score": "89.5",
+      "papers_with_code_score": "89.6",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Deep-learning inversion: A next-generation seismic velocity model building method",
@@ -181,8 +181,8 @@
       "code_health": "High",
       "technical_relevance": "93",
       "venue_score": "94",
-      "citations": "738",
-      "citations_per_year": "92.25",
+      "citations": "739",
+      "citations_per_year": "92.38",
       "openalex_id": "https://openalex.org/W2912052494",
       "repo_stars": "223",
       "repo_forks": "56",
@@ -194,7 +194,7 @@
       "reproducibility_score": "88",
       "papers_with_code_score": "88.2",
       "metrics_status": "citation-ok:title:1.000;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "An open-source full 3D electromagnetic modeler for 1D VTI media in Python: empymod",
@@ -212,17 +212,17 @@
       "citations": "137",
       "citations_per_year": "13.7",
       "openalex_id": "https://openalex.org/W2626673453",
-      "repo_stars": "102",
+      "repo_stars": "104",
       "repo_forks": "25",
-      "repo_last_push": "2026-12-19T17:15:23Z",
+      "repo_last_push": "2026-12-25T10:38:14Z",
       "repo_license": "Apache-2.0",
       "citation_score": "71.3",
       "citation_velocity_score": "58.4",
-      "github_score": "76.6",
+      "github_score": "76.7",
       "reproducibility_score": "100",
       "papers_with_code_score": "86.6",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Mitigating local minima in full-waveform inversion by expanding the search space",
@@ -237,20 +237,20 @@
       "code_health": "High",
       "technical_relevance": "95",
       "venue_score": "92",
-      "citations": "427",
-      "citations_per_year": "30.5",
+      "citations": "429",
+      "citations_per_year": "30.64",
       "openalex_id": "https://openalex.org/W2331422999",
       "repo_stars": "6",
       "repo_forks": "1",
       "repo_last_push": "2019-08-28T01:06:27Z",
       "repo_license": "GPL-3.0",
-      "citation_score": "87.6",
-      "citation_velocity_score": "74.9",
+      "citation_score": "87.7",
+      "citation_velocity_score": "75.0",
       "github_score": "14.8",
       "reproducibility_score": "100",
       "papers_with_code_score": "83.8",
       "metrics_status": "citation-ok:title:1.000;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "PETGEM: A parallel code for 3D CSEM forward modeling using edge finite elements",
@@ -270,15 +270,15 @@
       "openalex_id": "https://openalex.org/W2883552943",
       "repo_stars": "50",
       "repo_forks": "19",
-      "repo_last_push": "2026-12-18T12:50:00Z",
+      "repo_last_push": "2026-12-24T21:28:23Z",
       "repo_license": "BSD-3-Clause",
       "citation_score": "66.9",
       "citation_velocity_score": "54.4",
-      "github_score": "71.2",
+      "github_score": "71.1",
       "reproducibility_score": "100",
       "papers_with_code_score": "83.3",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "3-D Bayesian variational full waveform inversion",
@@ -302,11 +302,11 @@
       "repo_license": "",
       "citation_score": "68.6",
       "citation_velocity_score": "73.5",
-      "github_score": "47.1",
+      "github_score": "46.8",
       "reproducibility_score": "88",
-      "papers_with_code_score": "81.5",
+      "papers_with_code_score": "81.4",
       "metrics_status": "citation-ok:title:1.000;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Quantitative imaging of water, ice, and air in permafrost systems through petrophysical joint inversion of seismic refraction and electrical resistivity data",
@@ -321,20 +321,20 @@
       "code_health": "High",
       "technical_relevance": "88",
       "venue_score": "92",
-      "citations": "151",
-      "citations_per_year": "18.88",
+      "citations": "152",
+      "citations_per_year": "19.0",
       "openalex_id": "https://openalex.org/W2971558820",
       "repo_stars": "29",
       "repo_forks": "11",
       "repo_last_push": "2024-07-03T19:35:26Z",
       "repo_license": "NOASSERTION",
-      "citation_score": "72.7",
-      "citation_velocity_score": "64.9",
+      "citation_score": "72.8",
+      "citation_velocity_score": "65.1",
       "github_score": "30.9",
       "reproducibility_score": "100",
       "papers_with_code_score": "80.8",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Measurement of intrinsic and scattering attenuation of shear waves in two sedimentary basins and comparison to crystalline sites in Germany",
@@ -358,11 +358,11 @@
       "repo_license": "MIT",
       "citation_score": "63.4",
       "citation_velocity_score": "45.6",
-      "github_score": "57.4",
+      "github_score": "57.1",
       "reproducibility_score": "100",
       "papers_with_code_score": "80.6",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Geophysical inversion and optimal transport",
@@ -386,11 +386,11 @@
       "repo_license": "",
       "citation_score": "51.8",
       "citation_velocity_score": "45.2",
-      "github_score": "64.8",
+      "github_score": "64.5",
       "reproducibility_score": "100",
-      "papers_with_code_score": "80.1",
+      "papers_with_code_score": "80.0",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Parallel 3-D marine controlled-source electromagnetic modelling using high-order tetrahedral N\u00e9d\u00e9lec elements",
@@ -410,15 +410,15 @@
       "openalex_id": "https://openalex.org/W2954264875",
       "repo_stars": "50",
       "repo_forks": "19",
-      "repo_last_push": "2026-12-18T12:50:00Z",
+      "repo_last_push": "2026-12-24T21:28:23Z",
       "repo_license": "BSD-3-Clause",
       "citation_score": "60.6",
       "citation_velocity_score": "48.0",
-      "github_score": "71.2",
+      "github_score": "71.1",
       "reproducibility_score": "88",
       "papers_with_code_score": "79.3",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Constrained non-linear AVO inversion based on the adjoint-state optimization",
@@ -442,11 +442,11 @@
       "repo_license": "MIT",
       "citation_score": "56.9",
       "citation_velocity_score": "52.1",
-      "github_score": "44.5",
+      "github_score": "44.1",
       "reproducibility_score": "100",
       "papers_with_code_score": "79.3",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "GPR-FWI-Py: Open-source Python software for multi-scale regularized full waveform inversion in Ground Penetrating Radar using random excitation sources",
@@ -470,11 +470,11 @@
       "repo_license": "",
       "citation_score": "56.0",
       "citation_velocity_score": "69.5",
-      "github_score": "33.2",
+      "github_score": "32.9",
       "reproducibility_score": "88",
-      "papers_with_code_score": "77.8",
+      "papers_with_code_score": "77.7",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Magma chamber detected beneath an arc volcano with full-waveform inversion of active-source seismic data",
@@ -502,7 +502,7 @@
       "reproducibility_score": "100",
       "papers_with_code_score": "75.2",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "VIP: Variational Inversion Package with example implementations of Bayesian tomographic imaging",
@@ -526,11 +526,11 @@
       "repo_license": "",
       "citation_score": "39.2",
       "citation_velocity_score": "37.7",
-      "github_score": "47.1",
+      "github_score": "46.8",
       "reproducibility_score": "100",
-      "papers_with_code_score": "74.7",
+      "papers_with_code_score": "74.6",
       "metrics_status": "citation-ok:title:1.000;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Downward continuation of marine seismic reflection data: an undervalued tool to improve velocity models",
@@ -554,11 +554,11 @@
       "repo_license": "GPL-3.0",
       "citation_score": "39.2",
       "citation_velocity_score": "29.0",
-      "github_score": "49.9",
+      "github_score": "49.6",
       "reproducibility_score": "100",
-      "papers_with_code_score": "74.5",
+      "papers_with_code_score": "74.4",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Full-waveform earthquake source inversion using simulation-based inference",
@@ -573,20 +573,20 @@
       "code_health": "High",
       "technical_relevance": "92",
       "venue_score": "92",
-      "citations": "12",
-      "citations_per_year": "6.0",
+      "citations": "13",
+      "citations_per_year": "6.5",
       "openalex_id": "https://openalex.org/W4408983431",
       "repo_stars": "15",
       "repo_forks": "0",
       "repo_last_push": "2026-11-09T15:24:55Z",
       "repo_license": "",
-      "citation_score": "37.1",
-      "citation_velocity_score": "42.3",
-      "github_score": "50.3",
+      "citation_score": "38.2",
+      "citation_velocity_score": "43.8",
+      "github_score": "49.9",
       "reproducibility_score": "88",
-      "papers_with_code_score": "73.5",
+      "papers_with_code_score": "73.8",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Design, implementation and application of the Marchenko plane-wave algorithm",
@@ -604,17 +604,17 @@
       "citations": "1",
       "citations_per_year": "0.33",
       "openalex_id": "https://openalex.org/W4393282094",
-      "repo_stars": "177",
+      "repo_stars": "178",
       "repo_forks": "67",
-      "repo_last_push": "2026-11-21T06:50:20Z",
+      "repo_last_push": "2026-12-24T13:05:14Z",
       "repo_license": "NOASSERTION",
       "citation_score": "10.0",
       "citation_velocity_score": "6.2",
-      "github_score": "82.5",
+      "github_score": "83.8",
       "reproducibility_score": "100",
-      "papers_with_code_score": "73.2",
+      "papers_with_code_score": "73.3",
       "metrics_status": "citation-ok:title:1.000;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Acoustic full waveform inversion for 2-D ambient noise source imaging",
@@ -642,7 +642,7 @@
       "reproducibility_score": "100",
       "papers_with_code_score": "70.5",
       "metrics_status": "citation-ok:title:1.000;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Implicit full waveform inversion imaging",
@@ -666,11 +666,11 @@
       "repo_license": "MIT",
       "citation_score": "10.0",
       "citation_velocity_score": "15.1",
-      "github_score": "54.6",
+      "github_score": "54.2",
       "reproducibility_score": "100",
-      "papers_with_code_score": "70.4",
+      "papers_with_code_score": "70.3",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "A Deep Learning-Based Time Shift Objective Function for Full Waveform Inversion",
@@ -694,11 +694,11 @@
       "repo_license": "",
       "citation_score": "10.0",
       "citation_velocity_score": "15.1",
-      "github_score": "34.6",
+      "github_score": "34.2",
       "reproducibility_score": "100",
-      "papers_with_code_score": "68.1",
+      "papers_with_code_score": "68.0",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "libEMMI MGFD: A program of marine controlled-source electromagnetic modelling and inversion using frequency-domain multigrid solver",
@@ -722,11 +722,11 @@
       "repo_license": "GPL-3.0",
       "citation_score": "20.0",
       "citation_velocity_score": "15.1",
-      "github_score": "53.2",
+      "github_score": "52.8",
       "reproducibility_score": "88",
       "papers_with_code_score": "67.7",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Supervised pre-training and prior-guided fine-tuning for deep learning-based scatter interpolation and geophysical inversion",
@@ -754,7 +754,7 @@
       "reproducibility_score": "100",
       "papers_with_code_score": "63.7",
       "metrics_status": "citation-ok:title:1.000;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Deep learning-based self-supervised multiparameter inversion",
@@ -778,11 +778,11 @@
       "repo_license": "MIT",
       "citation_score": "",
       "citation_velocity_score": "",
-      "github_score": "22.1",
+      "github_score": "21.8",
       "reproducibility_score": "100",
       "papers_with_code_score": "63.7",
       "metrics_status": "citation-unverified;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "InverseBench: Benchmarking Diffusion Models for Inverse Problems",
@@ -806,11 +806,11 @@
       "repo_license": "MIT",
       "citation_score": "",
       "citation_velocity_score": "",
-      "github_score": "69.9",
+      "github_score": "69.6",
       "reproducibility_score": "88",
       "papers_with_code_score": "63.3",
       "metrics_status": "citation-unverified;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "An iterative weighted least-square fitting method for crustal anisotropy using receiver functions",
@@ -838,7 +838,7 @@
       "reproducibility_score": "88",
       "papers_with_code_score": "60.0",
       "metrics_status": "citation-ok:doi;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Geophysical inversion software WAVE-Inversion and associated FWI/joint inversion studies",
@@ -866,7 +866,7 @@
       "reproducibility_score": "88",
       "papers_with_code_score": "59.9",
       "metrics_status": "citation-unverified;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Multi-Region Full Waveform Inversion for Ground Penetrating Radar Common-offset Data",
@@ -894,7 +894,7 @@
       "reproducibility_score": "88",
       "papers_with_code_score": "57.0",
       "metrics_status": "citation-unverified;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     },
     {
       "paper_title": "Frequency-Domain Adapt-Then-Combine Full Waveform Inversion",
@@ -918,11 +918,11 @@
       "repo_license": "",
       "citation_score": "",
       "citation_velocity_score": "",
-      "github_score": "23.7",
+      "github_score": "23.3",
       "reproducibility_score": "70",
-      "papers_with_code_score": "51.6",
+      "papers_with_code_score": "51.5",
       "metrics_status": "citation-unverified;github-ok",
-      "last_verified": "2026-12-20"
+      "last_verified": "2026-12-27"
     }
   ]
 }
